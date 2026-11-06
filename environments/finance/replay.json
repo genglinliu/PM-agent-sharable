@@ -1,0 +1,14 @@
+{
+  "seed_file": "data/finance/accounts.json",
+  "cashflows_file": "data/finance/cashflows.json",
+  "mode": "replay",
+  "provider": "alphavantage_demo",
+  "symbols": [
+    "IBM"
+  ],
+  "fed_events": true,
+  "refresh_seconds": 3600,
+  "max_price_age_seconds": 345600,
+  "replay_file": "data/finance/market_replay.json",
+  "replay_start_at": "2026-10-28T19:00:00+00:00"
+}

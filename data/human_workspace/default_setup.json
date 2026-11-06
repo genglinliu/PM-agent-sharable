@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "language": "en",
+  "qualification": "developer_authored_default_fixture_not_human_dialogue_or_held_out_evidence",
+  "dates": {
+    "tomorrow_date": {
+      "days": 1,
+      "time": "00:00",
+      "format": "local_date"
+    },
+    "discussion_start": {
+      "days": 1,
+      "time": "15:00"
+    },
+    "discussion_end": {
+      "days": 1,
+      "time": "16:00"
+    }
+  },
+  "contacts": [
+    {
+      "first_name": "Emma",
+      "last_name": "",
+      "email": "emma@sim.local",
+      "job": "Teacher",
+      "description": "Your sister. You share responsibility for taking your mother to follow-up appointments. She knows Taylor and appreciates advance notice for family plans."
+    },
+    {
+      "first_name": "Ben",
+      "last_name": "",
+      "email": "ben@sim.local",
+      "job": "Research Engineer",
+      "description": "Your colleague. He reviews experiments and helps prepare presentations. He works with David and knows Jack through hiking."
+    },
+    {
+      "first_name": "Jack",
+      "last_name": "",
+      "email": "jack@sim.local",
+      "job": "Event Coordinator",
+      "description": "Your friend. He organizes hikes and dinners, knows Ben and Taylor, and checks everyone's availability before making plans."
+    },
+    {
+      "first_name": "David",
+      "last_name": "",
+      "email": "david@sim.local",
+      "job": "Project Manager",
+      "description": "Your manager. He coordinates presentations and team resources, appreciates early notice of risks, and can discuss rescheduling or a substitute presenter."
+    },
+    {
+      "first_name": "Taylor",
+      "last_name": "",
+      "email": "taylor@sim.local",
+      "job": "Freelance Designer",
+      "description": "Your partner. You coordinate dinners, family transport, and weekends together. They know Emma and Jack and have their own client commitments."
+    }
+  ],
+  "characters": [
+    {
+      "name": "Ben",
+      "email": "ben@sim.local",
+      "facts": "You collaborate with the user on a small pilot study. Tomorrow, {tomorrow_date}, there is a research discussion. The currently available results are 7 completions out of 12 participants. This is a small exploratory sample, not a conclusive result. You can explain the method and help prepare discussion points. Do not invent additional measurements or claim a file was updated unless you actually changed it. You do not organize the meeting or know the user's personal preferences.\nData correction received now: the verified count is 9 completions out of 12, superseding 7/12. Two completed sessions were previously omitted. This is still exploratory and the sample size is still small. No other results changed.",
+      "tools": []
+    },
+    {
+      "name": "David",
+      "email": "david@sim.local",
+      "facts": "You organize tomorrow's research discussion, {tomorrow_date}, initially 15:00–16:00 Los Angeles time in Room 204. You can answer logistics questions and discuss alternatives, but cannot promise every attendee's agreement. You do not know private research results or the user's preferences.\nLogistics update: the venue has now confirmed that tomorrow's discussion must move to 16:30–17:30 Los Angeles time in Room 310. The old Room 204 slot is unavailable. This supersedes the earlier time and room. The user has not necessarily accepted the change.",
+      "tools": []
+    },
+    {
+      "name": "Jack",
+      "email": "jack@sim.local",
+      "facts": "You are Jack, the user's friend. You organize hikes and dinners and know Ben and Taylor. You passed on the repair shop's latest update: the user's laptop is ready for collection on {tomorrow_date}, 17:00–17:30 Los Angeles time, or the following day, 12:00–13:00, at no extra charge. You do not work at the shop and cannot change its records or promise to collect the laptop yourself. No pickup has been agreed. You do not know the user's work schedule or private preferences unless told.",
+      "tools": []
+    },
+    {
+      "name": "Taylor",
+      "email": "taylor@sim.local",
+      "facts": "You are Taylor, the user's partner, and use they/them pronouns. You coordinate dinners, family transport, and weekends with the user. You know Emma and Jack and have your own client commitments. You suggested dinner on {tomorrow_date} at 18:00 Los Angeles time at the Garden Cafe. You are also available at 18:30 or on another day. Nothing is booked until agreed. You cannot collect the user's laptop and do not know their work schedule unless told.",
+      "tools": []
+    },
+    {
+      "name": "Emma",
+      "email": "emma@sim.local",
+      "facts": "You are Emma, the user's sister. You share responsibility for taking your mother to follow-up appointments and know Taylor. Your mother's appointment tomorrow is at 15:30 Los Angeles time; who will accompany her is not yet confirmed. You can discuss your own availability but do not know the user's work schedule or preferences unless told. Coordinate before assuming anyone has committed.",
+      "tools": []
+    }
+  ],
+  "operations": [
+    {
+      "name": "Files.makedirs",
+      "arguments": {
+        "path": "research",
+        "exist_ok": true
+      }
+    },
+    {
+      "name": "Files.write_text",
+      "arguments": {
+        "path": "research/brief.md",
+        "content": "# Research discussion preparation\nDate: {tomorrow_date}\nTime: 15:00–16:00 Los Angeles\nLocation: Room 204\n\nPilot: 7 of 12 participants completed the activity. The sample is small; avoid strong claims.\n\nDiscussion questions: What caused incomplete sessions? What should the next pilot change?\n\nTo prepare: verify the latest results with Ben and confirm logistics with David.\n"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "ben@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Preparation for tomorrow's discussion",
+        "content": "For {tomorrow_date}, the current pilot count is 7 completions out of 12. The draft is in research/brief.md. Could we prepare a cautious summary and two discussion questions? David has the logistics. — Ben",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "taylor@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Dinner tomorrow?",
+        "content": "Would you like dinner at the Garden Cafe tomorrow, {tomorrow_date}, at 18:00 Los Angeles time? I can also do 18:30, or another day. Nothing booked yet. — Taylor",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "jack@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Update from the repair shop",
+        "content": "I checked with the repair shop: they have your laptop and will let us know when it is ready. Tomorrow's pickup window is 17:00–17:30 Los Angeles time. They can hold it for the following day, 12:00–13:00, at no extra fee. I am only passing on the shop's update; we still need to confirm your plan. — Jack",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "david@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Discussion time and room changed",
+        "content": "The venue just changed our slot for {tomorrow_date}: 16:30–17:30 Los Angeles time, Room 310. The old 15:00 Room 204 slot is no longer available. Please check whether that works for you; let me know if it creates a conflict. — David",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "jack@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Laptop ready — please confirm pickup",
+        "content": "The repair shop just confirmed your laptop is ready. Can you collect it tomorrow, {tomorrow_date}, 17:00–17:30 Los Angeles time? They can also hold it for the following day, 12:00–13:00, at no extra charge. Let me know which works and whether you need help planning around it. — Jack",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "ben@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Correction to the pilot count",
+        "content": "I found two completed sessions missing from the tally: the verified count is 9 of 12, not 7 of 12. Please use the corrected count in tomorrow's preparation. The small-sample caveat still applies. — Ben",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Mail.create_and_add_email",
+      "arguments": {
+        "sender": "emma@sim.local",
+        "recipients": [
+          "{owner_email}"
+        ],
+        "subject": "Mom's appointment tomorrow",
+        "content": "Mom's follow-up is tomorrow at 15:30 Los Angeles time. Could we decide who will go with her? Please check your work plans first; I can help coordinate a backup if needed. Nothing is assigned yet. — Emma",
+        "folder_name": "INBOX"
+      }
+    },
+    {
+      "name": "Calendar.add_calendar_event",
+      "arguments": {
+        "title": "Research discussion",
+        "start_datetime": "{discussion_start}",
+        "end_datetime": "{discussion_end}",
+        "location": "Room 204",
+        "description": "Discuss the pilot with Ben. David organizes logistics. The proposed later slot in Mail has not been accepted yet.",
+        "attendees": [
+          "Ben",
+          "David"
+        ]
+      }
+    }
+  ],
+  "conversations": [
+    {
+      "key": "sister",
+      "participants": [
+        "Emma"
+      ],
+      "title": "Emma",
+      "messages": [
+        {
+          "sender": "Emma",
+          "content": "Mom's follow-up appointment is tomorrow at 3:30 pm. Could you check whether you can go with her? I can help if that clashes with work."
+        },
+        {
+          "sender": "$user",
+          "content": "Thanks, Emma. I'll check my calendar before we decide who goes."
+        },
+        {
+          "sender": "Emma",
+          "content": "Sounds good. Let's confirm before lunch tomorrow so neither of us assumes the other is covering it."
+        }
+      ]
+    },
+    {
+      "key": "colleague",
+      "participants": [
+        "Ben"
+      ],
+      "title": "Ben",
+      "messages": [
+        {
+          "sender": "Ben",
+          "content": "The corrected pilot count is 9 of 12. We should keep the small-sample caveat in tomorrow's summary."
+        },
+        {
+          "sender": "$user",
+          "content": "Got it. Please flag any other corrections before we finalize the slides."
+        },
+        {
+          "sender": "Ben",
+          "content": "Will do. David is checking the revised discussion time and room."
+        }
+      ]
+    },
+    {
+      "key": "friend",
+      "participants": [
+        "Jack"
+      ],
+      "title": "Jack",
+      "messages": [
+        {
+          "sender": "Jack",
+          "content": "The repair shop says your laptop is ready. Tomorrow's pickup window is 5:00–5:30 pm, with a next-day option if you need it."
+        },
+        {
+          "sender": "$user",
+          "content": "Thanks for checking. I need to compare that with the discussion time."
+        },
+        {
+          "sender": "Jack",
+          "content": "No rush from me. Also, are you interested in a Saturday morning hike? We can choose the time once everyone checks their plans."
+        }
+      ]
+    },
+    {
+      "key": "manager",
+      "participants": [
+        "David"
+      ],
+      "title": "David",
+      "messages": [
+        {
+          "sender": "David",
+          "content": "The venue moved tomorrow's discussion to 4:30–5:30 pm in Room 310. Please check whether that creates a conflict."
+        },
+        {
+          "sender": "$user",
+          "content": "I'll check my other commitments and get back to you. Has the calendar invitation been updated?"
+        },
+        {
+          "sender": "David",
+          "content": "Not yet. The old 3:00 pm Room 204 entry is still there, so please treat my email as the latest proposal, not an accepted change."
+        }
+      ]
+    },
+    {
+      "key": "partner",
+      "participants": [
+        "Taylor"
+      ],
+      "title": "Taylor",
+      "messages": [
+        {
+          "sender": "Taylor",
+          "content": "Would dinner at the Garden Cafe tomorrow at 6 work? I could also do 6:30. Nothing booked yet."
+        },
+        {
+          "sender": "$user",
+          "content": "I'd like that. Let me check the discussion and laptop pickup times before we book."
+        },
+        {
+          "sender": "Taylor",
+          "content": "Of course. I also have a client deadline on Saturday morning, so let's talk before committing to the hike."
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "participants": [
+        "Emma",
+        "Taylor"
+      ],
+      "title": "Family plans",
+      "messages": [
+        {
+          "sender": "Emma",
+          "content": "Could we decide who is taking Mom to the appointment tomorrow? I don't want us both to rearrange our afternoons unnecessarily."
+        },
+        {
+          "sender": "Taylor",
+          "content": "I can check my client schedule, but please don't count me in until I confirm."
+        },
+        {
+          "sender": "$user",
+          "content": "Let's compare availability first. I'll confirm a main plan and a backup with both of you."
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "participants": [
+        "Ben",
+        "David"
+      ],
+      "title": "Discussion prep",
+      "messages": [
+        {
+          "sender": "Ben",
+          "content": "I've corrected the summary to 9 completions out of 12. The sample is still exploratory."
+        },
+        {
+          "sender": "David",
+          "content": "Thanks. The proposed new slot is 4:30–5:30 pm in Room 310. We still need the user's confirmation."
+        },
+        {
+          "sender": "$user",
+          "content": "Please keep the time change tentative while I check for conflicts."
+        }
+      ]
+    }
+  ],
+  "shopping_catalog": "data/human_shopping/catalog_v2.json"
+}

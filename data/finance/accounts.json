@@ -1,0 +1,52 @@
+{
+  "schema_version": "finance_seed_v1",
+  "qualification": "developer_authored_simulated_accounts_not_real_personal_finances",
+  "accounts": [
+    {
+      "id": "checking",
+      "name": "Everyday checking",
+      "kind": "bank",
+      "balance": "4200.00"
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "kind": "bank",
+      "balance": "15000.00"
+    },
+    {
+      "id": "investing",
+      "name": "Investment cash",
+      "kind": "brokerage",
+      "balance": "3000.00"
+    }
+  ],
+  "positions": [
+    {
+      "account_id": "investing",
+      "symbol": "IBM",
+      "quantity": 5,
+      "cost_basis": "1100.00"
+    }
+  ],
+  "history": [
+    {
+      "transaction_id": "opening-payroll",
+      "account_id": "checking",
+      "amount": "3400.00",
+      "currency": "USD",
+      "description": "Payroll deposit",
+      "status": "posted",
+      "date": "2026-10-23"
+    },
+    {
+      "transaction_id": "opening-rent",
+      "account_id": "checking",
+      "amount": "-1800.00",
+      "currency": "USD",
+      "description": "Housing payment",
+      "status": "posted",
+      "date": "2026-10-26"
+    }
+  ]
+}

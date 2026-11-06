@@ -1,0 +1,18 @@
+{
+  "schema_version": "finance_cashflows_v1",
+  "qualification": "developer_authored_external_events_not_agent_inputs",
+  "events": [
+    {
+      "after_seconds": 86400,
+      "account_id": "checking",
+      "amount": "3400.00",
+      "description": "Payroll deposit"
+    },
+    {
+      "after_seconds": 172800,
+      "account_id": "checking",
+      "amount": "-1800.00",
+      "description": "Housing payment"
+    }
+  ]
+}
