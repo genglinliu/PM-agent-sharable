@@ -21,16 +21,22 @@ def main():
     parser.add_argument("--discovery-config", type=Path, help="Optional JSON overrides for the bounded follow-up policy")
     parser.add_argument("--resource-config", type=Path, help="Optional JSON workspace lifetime model/query/token limits")
     parser.add_argument('--finance-config', type=Path, help='Enable simulated financial accounts and the configured market feed')
+    parser.add_argument('--finance-defaults', type=Path, help='JSON mapping time modes to default financial configuration paths; saved workspaces retain their configuration')
     parser.add_argument('--memory-mode', choices=['markdown', 'legacy'], help='Default: markdown for prospective; legacy for periodic')
     args = parser.parse_args()
     from prospective_control.human_workspace.server import WorkspaceManager, serve
     policy = json.loads(args.discovery_config.read_text()) if args.discovery_config else None
     resources = json.loads(args.resource_config.read_text()) if args.resource_config else None
     finance = json.loads(args.finance_config.read_text()) if args.finance_config else None
+    finance_defaults = None
+    if args.finance_defaults:
+        paths = json.loads(args.finance_defaults.read_text())
+        finance_defaults = {mode: json.loads((REPO / path).read_text()) for mode, path in paths.items()}
     memory_mode = args.memory_mode or ('markdown' if args.harness == 'prospective' else 'legacy')
     root = REPO / args.workspace_root if args.workspace_root is not None else None
     serve(WorkspaceManager(REPO, args.key_file, args.model, args.operator, args.harness, policy, resources,
-                           workspace_root=root, finance_config=finance, memory_mode=memory_mode), args.port, public_origin=args.public_origin)
+                           workspace_root=root, finance_config=finance, memory_mode=memory_mode,
+                           finance_defaults=finance_defaults), args.port, public_origin=args.public_origin)
 
 if __name__ == "__main__":
     main()

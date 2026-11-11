@@ -405,7 +405,7 @@ class ProspectiveControl:
         matters = matters[:32]
         refs = {r["event_id"] for r in history[-80:] + fresh}
         if getattr(self, 'memory_mode', 'legacy') == 'markdown':
-            refs.update(retained_read_observations(history, payload['tools']))
+            refs.update(retained_read_observations(history, payload['tools'], audit=self.audit))
         refs.update(attention.pending_observations)
         if getattr(self, 'memory_mode', 'legacy') == 'markdown':
             refs.update(self.turns.pending)
@@ -685,9 +685,11 @@ class ProspectiveControl:
             raise PermissionError("Inferred contact must use the prepared message and a linked matter")
         if result["message"] is None:
             return []
-        matters = [m for m in self.attention.rows.values() if key in m["task_keys"]]
+        matters = [m for m in self.attention.rows.values() if key in m["task_keys"]
+            and m["status"] not in {"resolved", "dismissed"}
+            and not (m["status"] == "snoozed" and timestamp(m["review_at"]) > now)]
         if not matters:
-            raise PermissionError("Inferred contact has no linked matter")
+            raise PermissionError("Inferred contact has no eligible linked matter")
         updates = []
         for matter in matters:
             update = {field: copy.deepcopy(matter[field]) for field in MATTER_UPDATE["properties"]

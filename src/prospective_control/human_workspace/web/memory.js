@@ -36,7 +36,7 @@ function renderMemoryControls() {
     const card = node('section', undefined, 'action-approval');
     card.append(node('h3', 'Review this action'), node('strong', toolLabel(proposal.tool)), node('p', proposal.reason));
     card.append(actionParameters(proposal.arguments));
-    const expired = state.now >= proposal.expires_at || state.world_version !== proposal.world_version;
+    const expired = proposal.valid_now !== true || state.now >= proposal.expires_at || state.world_version !== proposal.world_version;
     if (proposal.status === 'pending' && !expired) {
       card.append(node('small', 'This confirmation applies only to the details above.'));
       const actions = node('div', undefined, 'row');
@@ -46,7 +46,14 @@ function renderMemoryControls() {
         actions.append(button);
       }
       card.append(actions);
-    } else card.append(node('p', proposal.status === 'uncertain' ? 'The result is uncertain. Reconciliation is required before another attempt.' : 'This action expired or its context changed. A new proposal is required.', 'muted'));
+    } else {
+      card.append(node('p', proposal.status === 'uncertain' ? 'The result is uncertain. Reconciliation is required before another attempt.' : 'This action expired or your instructions or its context changed. A new proposal is required.', 'muted'));
+      if (proposal.status === 'pending') {
+        const dismiss = node('button', 'Dismiss'); dismiss.type = 'button';
+        dismiss.onclick = async () => {dismiss.disabled = true; try {await command('action_decision', {proposal_id: proposal.id, approved: false});} catch {dismiss.disabled = false;}};
+        card.append(dismiss);
+      }
+    }
     box.append(card);
   }
 }

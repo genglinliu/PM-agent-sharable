@@ -59,6 +59,48 @@ def _empty():
     return {"model_calls": 0, "queries": 0, "tokens": 0, "cost_usd": 0.0}
 
 
+def recover_model_resources(audit, saved, events):
+    """Restore generation accounting without retrying or applying a decision.
+
+    A saved outstanding reservation keeps its full envelope. Settlements already
+    in the journal replace it. Legacy requests without a matching reservation
+    are charged conservatively, including unknown cost, rather than forgiven.
+    """
+    if saved is None:
+        # Legacy workspaces are migrated by Resources.__init__ from raw events.
+        return None
+    state = copy.deepcopy(saved)
+    for event in events:
+        if event['kind'] in {'resource.reserved', 'resource.settled'}:
+            row = copy.deepcopy(event['data']['reservation'])
+            row['event_id'] = event['event_id']
+            state['reservations'][row['id']] = row
+
+    requests = {e['event_id'] for e in events if e['kind'] == 'model.request'}
+    outstanding = {}
+    for event in audit.index.values():
+        kind, actor = event['kind'], event['actor']
+        if kind == 'resource.reserved' and event['data']['reservation']['kind'] == 'model':
+            outstanding[actor] = event['data']['reservation']['id']
+        elif kind == 'model.request':
+            reservation = outstanding.pop(actor, None)
+            if event['event_id'] not in requests or reservation in state['reservations']:
+                continue
+            body = event['data']
+            category = ('character' if actor.startswith('character:') else
+                'discovery' if body.get('input', {}).get('responsibility', {}).get('review_due') else 'explicit')
+            totals = state['baseline']['by_category'][category]
+            totals['model_calls'] += 1
+            totals['tokens'] += request_token_reserve(body.get('input'), body.get('instructions', ''),
+                body.get('schema'), body.get('max_output_tokens', 8000))
+            state['baseline']['unknown_usage_calls'] += 1
+            state['baseline']['unknown_cost_calls'] += 1
+        elif kind == 'resource.settled':
+            if outstanding.get(actor) == event['data']['reservation']['id']:
+                outstanding.pop(actor)
+    return state
+
+
 class Resources:
     def __init__(self, audit, saved=None, config=None):
         self.audit, self.lock = audit, threading.RLock()

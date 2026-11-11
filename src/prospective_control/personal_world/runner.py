@@ -296,13 +296,13 @@ class Runner:
             cards.append(f"<article id='{row['event_id']}'><b>{html.escape(row['actor'])} · {html.escape(row['kind'])}</b> "
                 f"<small>{row['time'] - self.origin:.1f}s</small><p><code>{row['event_id']}</code></p>"
                 f"<p>{html.escape(preview)}</p>"
-                f"<details><summary>内容与依据</summary><pre>{html.escape(data)}</pre>"
+                f"<details><summary>Content and evidence</summary><pre>{html.escape(data)}</pre>"
                 f"<p>causes: {causes}</p></details></article>")
-        content = "<!doctype html><html lang='zh'><meta charset='utf-8'><title>Personal world audit</title>" \
+        content = "<!doctype html><html lang='en'><meta charset='utf-8'><title>Personal world audit</title>" \
             "<style>body{font:16px system-ui;max-width:1050px;margin:40px auto;padding:0 20px;background:#f5f6f8;color:#17212b}" \
             "article{background:white;border:1px solid #ddd;border-radius:8px;padding:16px;margin:12px 0}" \
             "pre{white-space:pre-wrap;overflow-wrap:anywhere}code,small{color:#526477}</style>" \
-            "<h1>个人世界 · 开发审计时间线</h1><p>开发者完整视图，包含私有偏好；不会作为 agent 输入。</p>" \
-            f"<p>状态：{html.escape(report['status'])} · 时间模式：{self.mode} · " \
-            f"模型请求：{self.model.calls} · 语义结论待人工审阅</p>" + "".join(cards) + "</html>"
+            "<h1>Personal world: developer audit timeline</h1><p>Developer view containing private preferences; excluded from agent input.</p>" \
+            f"<p>Status: {html.escape(report['status'])} · Time mode: {self.mode} · " \
+            f"Model requests: {self.model.calls} · Semantic findings await human review</p>" + "".join(cards) + "</html>"
         (self.directory / "timeline.html").write_text(content)

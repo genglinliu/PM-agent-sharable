@@ -1,72 +1,84 @@
-# Personal Agent Web Environment
+# Personal Agent: Core and Benchmark Workspace
 
-A standalone browser environment for interacting with a personal agent across
-simulated apps. This is the current Web environment, exported on 2026-11-05.
+Standalone collaborator workspace, exported on 2026-11-10. Open this folder as your
+project root. Python 3.11 and uv are required for the core and bundled benchmarks.
 
-## Run
-
-Install Python 3.11 and uv, then:
+## Start here
 
 ```bash
-make setup
-make web ARGS="--key-file /absolute/path/to/your-key.txt"
-```
-
-Open http://127.0.0.1:8770/, create a workspace, grant the app access you want,
-and click **Start assistant**. The key file must contain your own OpenAI API key.
-The client reads `--key-file`, not the OPENAI_API_KEY environment variable.
-The default model is gpt-6-luna; override it with `--model` in ARGS if needed.
-Starting the server does not call a model. Starting or using the assistant and
-simulated characters can consume your API allowance.
-
-```bash
-# Bundled daily-price replay; no market-data network access.
-make web-replay ARGS="--key-file /absolute/path/to/your-key.txt"
-# Mobile access through a public Cloudflare tunnel; requires cloudflared.
-make web-mobile ARGS="--key-file /absolute/path/to/your-key.txt"
-# Local component checks; Node.js is needed for the UI/chart checks.
+make setup-core
 make test
 ```
 
-The optional tunnel has no login. Its URL provides access to this simulated
-workspace while the process is running; keep your computer running to use it.
+Read [the evaluation playbook](docs/evaluation.md) for RQ1–3 and benchmark priorities,
+[the development guide](docs/README.md) for assignments, and
+[the core API](docs/core.md) for implementation contracts.
 
-## Included
+| Workstream | Specification | Status |
+| --- | --- | --- |
+| Gaia2 / RQ1 | [Gaia2](docs/gaia2.md) | Implement native scenario/time adapter |
+| HALO-Arena / RQ2 | [HALO](docs/halo.md) | Implement checkpoint adapter and response scoring |
+| MemPABench / RQ3 | [MemPABench](docs/mempabench.md) | Implement full-agent facade, IX and probe restoration |
+| τ² / RQ1 | [τ²](docs/tau2.md) | Existing adapter; expand evaluation |
+| PM-Bench / RQ1 | [PM-Bench](docs/pmbench.md) | Existing adapter and full development week |
 
-- Mail, calendar, contacts, messages, reminders, shopping, files and other simulated apps.
-- Separate bank and brokerage accounts, holdings, cash flows, and local simulated
-  transfers and stock orders with confirmation of the specific action.
-- Live public price/event reads, bundled replay data, line/candlestick charts,
-  daily-bar deduplication, and 15-minute 1D/1W views for live intraday data.
-- Larger responsive chat, Allow all app access, scoped permissions and expiry,
-  deterministic permission receipts, and recursive strict tool schemas.
-- Persistent Markdown memory, time/event tasks, revision and reopening, provenance,
-  and proactive context reads through already-authorized channels.
-- English by default; conversation can switch to Chinese when the user does.
+Each specification includes versions, upstream interfaces, files to change,
+validation and required launch commands. Commands marked as required interfaces
+are deliverables for the assigned implementation. [Current evidence](docs/evidence.md)
+separates implemented paths from planned integrations.
 
-See [the short demo](docs/DEMO.md) and [data notes](data/finance/README.md).
-Replay includes daily observations, not recorded intraday bars: use 1M or longer
-for its charts. Live data availability depends on the provider; displayed prices
-are observed references, not executable exchange quotes.
+## Existing benchmarks
 
-All account balances and app effects are local simulations. Runtime permission
-and confirmation checks do not establish that the model will always choose the
-right action; inspect the exact proposed action before confirming it.
-This package ships an environment, not a claim of complete agent reliability.
+```bash
+# Preparation installs dependencies; zero model calls.
+bash experiments/RQ1/run_core_benchmark.sh tau2 --prepare-only
+bash experiments/RQ1/run_core_benchmark.sh pmbench --prepare-only
+# Paid smoke evaluation; provide your own key file.
+bash experiments/RQ1/run_core_benchmark.sh tau2 --num-tasks 1 --trials 2 --key-file /absolute/path/to/key.txt
+bash experiments/RQ1/run_core_benchmark.sh pmbench --max-steps 2 --key-file /absolute/path/to/key.txt
+```
 
-## Files and persistence
+The key file contains an OpenAI API key. The client reads `--key-file`. Defaults
+use gpt-6-luna with OpenAI Responses strict JSON; choose a compatible `--model` and,
+for τ², `--user-model`. Model use is recorded in every run.
 
-`src/` and `adapters/` contain the runtime. `data/` contains fictional setup data,
-public price samples and a licensed local tokenizer vocabulary. Dependencies are
-pinned in `environments/are_personal_world/requirements.lock.txt`.
+## Optional Web environment
 
-Workspace checkpoints and conversations are created under `data/human_workspaces/`;
-session traces go under `outputs/RQ2/human_workspace/`. Both are local by default.
-Local source snapshots use `.cache/source_snapshots/`. If retaining a session as
-research evidence, retain its complete trace, parent traces and exact referenced
-source snapshot too. Ordinary checks and dry runs are not tracked by default.
+```bash
+make setup-web
+make web ARGS="--key-file /absolute/path/to/key.txt"
+# Bundled daily-price replay:
+make web-replay ARGS="--key-file /absolute/path/to/key.txt"
+make test-web
+```
 
-No personal workspace, key, existing agent trace, research experiment suite or
-Git history is included. `SOURCE_MANIFEST.json` records the delivered file hashes,
-upstream source hashes and the public-data provenance path relocation. Runtime
-Python and browser code is copied without changes.
+Open http://127.0.0.1:8767/, create a workspace, grant app access, and start the
+assistant. Web dependencies, including ARE, stay in `.venv-are-poc`. Core checks
+use `.venv-core`; native benchmark launchers use `.venv-rq1`. Installing a new
+benchmark may require its own Python/dependency environment as specified.
+
+The Web environment includes ordinary applications, simulated Bank/Brokerage,
+Markdown memory, tasks, scoped permissions, and an optional Cloudflare tunnel.
+`make web-mobile` requires cloudflared and produces a public URL with no login.
+Account actions have local simulated effects. See [demo](docs/DEMO.md) and
+[financial data notes](data/finance/README.md). English is the default language;
+multilingual conversation remains supported.
+
+## Layout and reproducibility
+
+- `src/prospective_control/runtime/`: shared agent API and control.
+- `src/prospective_control/human_workspace/`: shared implementation helpers and optional Web host.
+- `adapters/`: native environments and protocol bridges.
+- `experiments/RQ1/`, `RQ2/`, `RQ3/`: benchmark launchers, added per assignment.
+- `environments/`: version/hash manifests and dependency locks; `data/`: bundled public fixtures.
+- `tests/`: core and optional Web/benchmark checks.
+
+Run artifacts live under `outputs/RQ<n>/<benchmark>/<run>_<LA timestamp>/`.
+Keep exact model traffic, native traces, scores, usage, failures and source/data
+snapshots; archive restoration instructions are recorded per run. Personal Web
+state and routine checks are local by default. Keys, personal workspaces, existing
+experiment trajectories, environments, caches and Git history are excluded.
+
+[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) records delivered/source hashes and
+export transformations. [References](docs/references.md) and
+[upstream source hashes](docs/BENCHMARK_SOURCES.json) are included locally.

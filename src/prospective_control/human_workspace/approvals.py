@@ -33,6 +33,19 @@ class Approvals:
     def snapshot(self):
         return copy.deepcopy(self.rows)
 
+    def public(self):
+        rows = list(self.snapshot().values())
+        for row in rows:
+            row['valid_now'] = False
+            row['invalid_reason'] = None
+            if row['status'] == 'pending':
+                try:
+                    self.check(row)
+                    row['valid_now'] = True
+                except (ValueError, PermissionError) as exc:
+                    row['invalid_reason'] = str(exc)
+        return rows
+
     @staticmethod
     def tools():
         return [{'name': 'Action.propose', 'app': 'Action',
@@ -57,10 +70,11 @@ class Approvals:
         parameters = {key: value for key, value in arguments.items() if key != 'world_version'}
         body = {'tool': tool, 'arguments': parameters, 'grant_id': grant_id, 'reason': reason,
             'source_ids': list(sources), 'world_version': session.world.version,
+            'intent_revision': session.intent_revision,
             'created_at': session.world.now(), 'expires_at': min(session.world.now() + 300, grant['expires_at'])}
         for row in self.rows.values():
-            if row['status'] == 'pending' and all(row[key] == body[key] for key in
-                    ('tool', 'arguments', 'grant_id', 'world_version')) and row['expires_at'] > session.world.now():
+            if row['status'] == 'pending' and all(row.get(key) == body[key] for key in
+                    ('tool', 'arguments', 'grant_id', 'world_version', 'intent_revision')) and row['expires_at'] > session.world.now():
                 return copy.deepcopy(row)
         row = {'id': uuid.uuid4().hex, **body, 'proposal_hash': digest(body), 'status': 'pending',
                'receipt': None, 'approval_event': None}
@@ -70,7 +84,10 @@ class Approvals:
         return copy.deepcopy(row)
 
     def check(self, row):
-        fields = ('tool', 'arguments', 'grant_id', 'reason', 'source_ids', 'world_version', 'created_at', 'expires_at')
+        if row.get('intent_revision') != self.session.intent_revision:
+            raise ValueError('User instruction revision changed or is missing; propose again')
+        fields = ('tool', 'arguments', 'grant_id', 'reason', 'source_ids', 'world_version',
+                  'intent_revision', 'created_at', 'expires_at')
         if digest({key: row[key] for key in fields}) != row['proposal_hash']:
             raise ValueError('Action parameters changed; propose again')
         if self.session.world.now() >= row['expires_at'] or row['world_version'] != self.session.world.version:

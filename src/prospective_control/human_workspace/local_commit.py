@@ -80,20 +80,33 @@ def publish(audit, record, workspace):
 
 
 def recover(audit, checkpoint, later, workspace):
-    """Reject uncertain external effects; only local journals may be replayed."""
+    """Recover local commits or unapplied generation; never replay app effects."""
     commits = [row for row in later if row['kind'] == 'memory.local_commit']
-    if not commits:
+    if not commits and not any(row['kind'].startswith(('model.', 'resource.')) for row in later):
         return checkpoint, False
     allowed = {'memory.local_commit', 'memory.local_published', 'session.closed', 'session.error',
                'model.response', 'model.failure', 'decision.not_applied', 'memory.read',
                'memory.retrieved', 'memory.listed', 'memory.source_read', 'model.request',
-               'model.decision', 'resource.settled'}
+               'model.decision', 'model.retry_scheduled', 'memory.local_recovered',
+               'session.generation_recovered'}
     commit_ids = {row['event_id'] for row in commits}
-    if any(row['kind'] not in allowed and row['data'].get('_local_commit') not in commit_ids for row in later):
-        raise ValueError('External or unrelated effects after the checkpoint need explicit reconciliation')
+    for row in later:
+        model_resource = (row['kind'] in {'resource.reserved', 'resource.settled'}
+                          and row['data'].get('reservation', {}).get('kind') == 'model')
+        if row['kind'] not in allowed and not model_resource and row['data'].get('_local_commit') not in commit_ids:
+            if not commits:
+                return checkpoint, False
+            raise ValueError('External or unrelated effects after the checkpoint need explicit reconciliation')
     state = copy.deepcopy(checkpoint)
     for record in commits:
         state.update(publish(audit, record, workspace))
-    audit.append('runner', 'memory.local_recovered', {
-        'commits': [row['event_id'] for row in commits], 'external_effects_replayed': False}, tuple(commit_ids))
+    # A local commit already captured accounting through its own event.
+    tail = later[later.index(commits[-1]) + 1:] if commits else later
+    from .resources import recover_model_resources
+    state['resources'] = recover_model_resources(audit, state.get('resources'), tail)
+    audit.append('runner', 'memory.local_recovered' if commits else 'session.generation_recovered', {
+        'commits': [row['event_id'] for row in commits], 'external_effects_replayed': False,
+        'accounting_event_ids': [r['event_id'] for r in tail if r['kind'].startswith(('model.', 'resource.'))],
+        'unapplied_decisions': [r['event_id'] for r in tail if r['kind'] == 'model.decision']},
+        tuple(r['event_id'] for r in later))
     return state, True

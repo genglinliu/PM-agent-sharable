@@ -27,15 +27,15 @@ class MarkdownControl:
             grant_id = row['event_id'] if row['kind'] == 'permission.grant' else row['data']['grant_id']
             grant = self.permissions.rows[grant_id]
             if row['kind'] == 'permission.revoke':
-                text = '所选应用授权已撤销。' if language == 'zh' else 'Access to the selected apps has been revoked.'
+                text = '\u6240\u9009\u5e94\u7528\u6388\u6743\u5df2\u64a4\u9500。' if language == 'zh' else 'Access to the selected apps has been revoked.'
             elif not grant['active']:
-                text = '这笔应用授权已记录，随后已被撤销。' if language == 'zh' else 'This app access grant was recorded and subsequently revoked.'
+                text = '\u8fd9\u7b14\u5e94\u7528\u6388\u6743\u5df2\u8bb0\u5f55，\u968f\u540e\u5df2\u88ab\u64a4\u9500。' if language == 'zh' else 'This app access grant was recorded and subsequently revoked.'
             elif grant['expires_at'] <= self.world.now():
-                text = '这笔应用授权已到期。' if language == 'zh' else 'This app access grant has expired.'
+                text = '\u8fd9\u7b14\u5e94\u7528\u6388\u6743\u5df2\u5230\u671f。' if language == 'zh' else 'This app access grant has expired.'
             else:
                 from zoneinfo import ZoneInfo
                 until = datetime.fromtimestamp(grant['expires_at'], ZoneInfo('America/Los_Angeles')).strftime('%H:%M')
-                text = (f'所选应用授权已生效，有效至洛杉矶时间 {until}。' if language == 'zh' else
+                text = (f'\u6240\u9009\u5e94\u7528\u6388\u6743\u5df2\u751f\u6548，\u6709\u6548\u81f3\u6d1b\u6749\u77f6\u65f6\u95f4 {until}。' if language == 'zh' else
                         f'Access to the selected apps is active until {until} Los Angeles time.')
             event = self.audit.append('runner', 'permission.receipt', {
                 'source_input': ref, 'permission_event': row['event_id'], 'grant_id': grant_id,
@@ -89,16 +89,33 @@ class MarkdownControl:
         if self.memory_mode != 'markdown':
             return payload
         now = self.world.now()
-        preferred = [ref for row in payload['tasks'] for ref in row.get('memory_refs', [])]
+        jobs = {job['key'] for job in payload['task_jobs']}
+        preferred = [ref for row in payload['tasks'] if row['key'] in jobs for ref in row.get('memory_refs', [])]
         due = [row for row in self.memory_files.reviews.values() if row['status'] == 'active'
                and row['review_at'] is not None and row['review_at'] <= now and not self.review_blocked(row)]
         preferred.extend(due)
-        query = ' '.join(str(row['data']) for row in payload['history'][-16:]
-                         if row['actor'] == 'user' or row['kind'] == 'tool.result')
         navigation = self.memory_files.read('INDEX.md', max_tokens=800)
-        retrieved = self.memory_files.search(query, preferred=preferred)
-        payload['memory_context'] = {'reads': [navigation, {key: value for key, value in retrieved.items() if key != 'query'}],
-            'coverage_incomplete': retrieved['coverage_incomplete'] or navigation['snippets'][0]['truncated'],
+        reads, seen, remaining = [navigation], set(), 1800
+        incomplete = navigation['snippets'][0]['truncated']
+        for ref in preferred:
+            key = (ref['path'], ref['fragment_id'])
+            if key in seen:
+                continue
+            seen.add(key)
+            if remaining < 900:
+                incomplete = True
+                break
+            text = self.memory_files.text(ref['path'])
+            if not any(f['fragment_id'] == ref['fragment_id'] for f in self.memory_files.fragments(text)):
+                incomplete = True
+                continue
+            read = self.memory_files.read(ref['path'], fragment_id=ref['fragment_id'], max_tokens=min(900, remaining))
+            reads.append(read)
+            snippet = read['snippets'][0]
+            remaining -= self.memory_files.tokens.count(json.dumps(snippet, ensure_ascii=False))
+            incomplete |= snippet['truncated']
+        payload['memory_context'] = {'reads': reads,
+            'coverage_incomplete': incomplete,
             'tokenizer': self.memory_files.tokens.encoding.name,
             'tokenizer_policy': self.memory_files.tokens.policy}
         payload['memories'] = []
@@ -278,8 +295,7 @@ class MarkdownControl:
         self.audit.append('runner', 'memory.local_published', {'commit': event}, (event,))
         self.checkpoint()
         if local_decision['message'] is not None:
-            from are.simulation.apps.agent_user_interface import Sender
-            self.world.apps['AssistantChat']._send_message(Sender.AGENT, local_decision['message'])
+            self.deliver_message(local_decision['message'])
 
     def install_markdown_state(self, state):
         self.tasks = TaskStore(self.audit, state['task_store'])

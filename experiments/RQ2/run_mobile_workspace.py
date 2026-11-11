@@ -27,13 +27,15 @@ def main():
     parser.add_argument("--model", default="gpt-6-luna")
     parser.add_argument("--key-file", type=Path, default=REPO / "credentials/.api_key_openai.txt")
     parser.add_argument('--finance-config', type=Path, help='Financial environment configuration passed to the workspace server')
+    parser.add_argument('--finance-defaults', type=Path, default=REPO / 'environments/finance/workspace_defaults.json',
+                        help='Default financial configurations for real and simulated time')
     parser.add_argument('--memory-mode', choices=['markdown', 'legacy'], default='markdown')
     args = parser.parse_args()
     root = REPO / args.workspace_root
     command = [sys.executable, str(REPO / "experiments/RQ2/run_human_workspace.py"),
                "--port", str(args.port), "--workspace-root", str(root),
                "--model", args.model, "--key-file", str(args.key_file), "--operator", args.operator,
-               '--memory-mode', args.memory_mode]
+               '--memory-mode', args.memory_mode, '--finance-defaults', str(args.finance_defaults.resolve())]
     if args.finance_config:
         command.extend(['--finance-config', str(args.finance_config.resolve())])
     if args.local_only:

@@ -75,21 +75,21 @@ def context(actor, now, tools, history, memories, grants, own_state=None):
 
 def validate_context(actor, payload, version=3):
     expected = {"current_time", "tools", "history", "memories", "permissions"}
-    if version in {4, 5, 6, 7, 8}:
+    if version in {4, 5, 6, 7, 8, 9}:
         if actor != "agent":
             raise ValueError("Context v4 is an agent delivery interface")
         expected.add("turn")
-    if version in {5, 6, 7, 8}:
+    if version in {5, 6, 7, 8, 9}:
         expected.update({"tasks", "task_jobs", "monitoring"})
-    if version in {6, 7, 8}:
+    if version in {6, 7, 8, 9}:
         expected.update({"responsibility", "matters"})
-    if version == 8:
+    if version in {8, 9}:
         expected.add('memory_context')
     if actor == "user":
         expected.add("own_state")
     if set(payload) != expected:
         raise ValueError("Model context contains undeclared fields")
-    if version == 8:
+    if version in {8, 9}:
         memory = payload['memory_context']
         if set(memory) != {'reads', 'coverage_incomplete', 'tokenizer', 'tokenizer_policy'} or payload['memories']:
             raise ValueError('Markdown context has one semantic memory authority and declared retrieval metadata')
@@ -99,17 +99,20 @@ def validate_context(actor, payload, version=3):
             fields.add("actor")
         if set(record) != fields:
             raise ValueError("History must be an explicit delivered projection")
-        if version >= 3 and record["actor"] not in {"agent", "user"}:
+        public_observation = (version == 9 and record['actor'] == 'environment'
+            and record['kind'] == 'tool.result' and record['data'].get('public_observation') is True
+            and bool(record['data'].get('origin')))
+        if version >= 3 and record["actor"] not in {"agent", "user"} and not public_observation:
             raise ValueError("Delivered records must identify their actual owner")
-    if version in {4, 5, 6, 7, 8}:
+    if version in {4, 5, 6, 7, 8, 9}:
         turn = payload["turn"]
         fields = {"wake_reasons": SS, "new_user_message_ids": SS, "new_observation_ids": SS,
                   "feedback_event_ids": SS, "due_memory_keys": SS, "last_observed_event_id": NS}
-        if version == 8:
+        if version in {8, 9}:
             fields['pending_input_ids'] = SS
         validate(turn, obj(fields))
         reasons = {"activation", "new_user_message", "tool_result", "scheduled_review", "runtime_feedback", "periodic_check", "task_trigger"}
-        if version in {6, 7, 8}:
+        if version in {6, 7, 8, 9}:
             reasons.add("discovery_review")
         if not turn["wake_reasons"] or not set(turn["wake_reasons"]).issubset(reasons):
             raise ValueError("Unknown agent wake reason")
@@ -119,7 +122,7 @@ def validate_context(actor, payload, version=3):
         for key in ("new_user_message_ids", "new_observation_ids", "feedback_event_ids"):
             if not set(turn[key]).issubset(history):
                 raise ValueError("Turn metadata must refer to visible history")
-        if version == 8 and not set(turn['pending_input_ids']) <= set(history):
+        if version in {8, 9} and not set(turn['pending_input_ids']) <= set(history):
             raise ValueError('Pending inputs must retain their actually delivered dialogue')
         for ref in turn["new_user_message_ids"]:
             row = history[ref]
@@ -129,11 +132,11 @@ def validate_context(actor, payload, version=3):
             raise ValueError("New observations must be obtained tool results")
         if not set(turn["due_memory_keys"]).issubset(r["key"] for r in payload["memories"]):
             raise ValueError("Review keys must refer to the agent's memories")
-    if version in {5, 6, 7, 8}:
+    if version in {5, 6, 7, 8, 9}:
         task_keys = {row["key"] for row in payload["tasks"]}
         for job in payload["task_jobs"]:
             base = dict(job)
-            if version in {7, 8} and "event_records" in base:
+            if version in {7, 8, 9} and "event_records" in base:
                 records = base.pop("event_records")
                 if not isinstance(records, list):
                     raise ValueError("Event batch must be a list of obtained records")
@@ -237,7 +240,7 @@ def validate_decision_controls(actor, decision, version=3):
         raise ValueError("Use null for silence, not an empty message")
     field, minimum = ("wait_seconds", 1) if actor == "agent" else ("next_turn_seconds", 5)
     delay = decision[field]
-    if actor == "agent" and version in {5, 6, 7, 8}:
+    if actor == "agent" and version in {5, 6, 7, 8, 9}:
         if delay is None:
             return
         if isinstance(delay, bool) or not isinstance(delay, (int, float)) or not math.isfinite(delay) or delay < 1:

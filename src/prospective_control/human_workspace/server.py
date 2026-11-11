@@ -14,11 +14,12 @@ from .session import HumanSession
 
 class WorkspaceManager:
     def __init__(self, repo, key_file, model="gpt-6-luna", input_origin="human_browser", harness="prospective", discovery_config=None,
-                 resource_config=None, workspace_root=None, finance_config=None, memory_mode=None):
+                 resource_config=None, workspace_root=None, finance_config=None, memory_mode=None, finance_defaults=None):
         self.repo, self.key_file, self.model = Path(repo), Path(key_file), model
         self.discovery_config = discovery_config
         self.resource_config = resource_config
         self.finance_config = finance_config
+        self.finance_defaults = finance_defaults
         self.memory_mode = memory_mode
         self.input_origin = input_origin
         self.harness = harness
@@ -56,7 +57,8 @@ class WorkspaceManager:
             try:
                 session = HumanSession(self.repo, workspace, profile, data["mode"], self.key_file, self.model,
                                        input_origin=self.input_origin, harness=self.harness, discovery_config=self.discovery_config,
-                                       resource_config=self.resource_config, finance_config=self.finance_config, memory_mode=self.memory_mode)
+                                       resource_config=self.resource_config, finance_config=self.finance_config, memory_mode=self.memory_mode,
+                                       finance_defaults=self.finance_defaults)
                 if profile.get("setup") == "default_v1" and not session.default_setup:
                     from .setup import initialize
                     initialize(session)

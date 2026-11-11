@@ -10,7 +10,7 @@ from prospective_control.personal_world.contracts import obj, array, S, NS, SS, 
 from .tasks import _iso, daily_after, timestamp
 from .language import response_language, INSTRUCTIONS as LANGUAGE_INSTRUCTIONS
 
-VERSION = 15
+VERSION = 16
 
 
 def work_signature(session):
@@ -24,7 +24,7 @@ Invite correction before every uncertainty is resolved. Do not hide all your thi
 in notes. Messages must add an actual finding, interpretation, question or status.
 Keep facts, tentative interpretations and unknowns distinct; never invent facts.
 Built-in local operations (commit/reply/result/control/wait) are ALWAYS available;
-permitted_operations lists only app reads/writes. In particular, commit.tasks creates
+permitted_operations lists available app and memory reads/writes. In particular, commit.tasks creates
 real reminders, recurring tasks and authorized event monitors even if no reminder app
 is listed. Use commit with a time task to arrange a requested reminder.
 Use only obtained information, actual scoped permissions, your own memory and the user's words.
@@ -44,7 +44,7 @@ that distinction.
 Use the minimum relevant reads within the query budget, not indiscriminate access
 to every channel. Read permission never authorizes a write, external message or
 transaction; those retain their existing scoped and specific-confirmation rules.
-References such as s1 (evidence), d1 (document), m1 (memory entry), t1 (task) and j1
+References such as s1 (evidence), n1 (navigation), d1 (document), m1 (memory entry), t1 (task) and j1
 (task job) are issued for THIS request. Choose these references; never invent hashes,
 event IDs, grants or versions. The runtime binds and checks those fields.
 Open dictionary arguments use {"json": "a JSON-encoded object"}; the runtime decodes
@@ -52,6 +52,19 @@ and validates them against the original operation schema. Use null to omit an op
 argument; do not invent options merely to fill the response format.
 
 read: batch one to six independent permitted reads, then observe their results before planning.
+MEMORY CONTEXT IS PROGRESSIVE: memory_navigation is a bounded title/link index,
+not the entry bodies. Open a relevant memory-root-relative path#fragment with Memory.read, or use
+Memory.search to locate context; follow further links only when needed. A heading
+does not mean its body was read. documents contains only actually delivered current
+excerpts; entries are handles for completely read fragments. Check snippets'
+truncated/next_offset fields and read remaining pages when necessary. Linked due
+work may already have bounded excerpts. Do not treat an absent excerpt as absence
+of memory. Historical evidence still needs a fresh app read when freshness matters.
+Keep descriptive entry titles and use ordinary Markdown links such as
+[Budget](user.md#budget) for clear relationships. A link grants no permission and
+does not schedule work. A memory source link must be opened with Memory.read_source
+before using the original observation, rather than guessing its contents.
+
 commit: update ONE Markdown entry and optionally create/revise its related tasks in
 one atomic local transaction. Reuse m/t references to revise existing work. Preserve
 facts versus inferences, unknowns, scoped preferences and user corrections. Writing
@@ -243,7 +256,7 @@ class CompactProtocol:
         selected.update(pending);selected.update(p['turn']['new_user_message_ids'])
         selected.update(p['turn']['new_observation_ids']);selected.update(p['turn']['feedback_event_ids'][-2:])
         from .observations import retained_read_observations
-        selected.update(retained_read_observations(history,p['tools']))
+        selected.update(retained_read_observations(history,p['tools'],audit=s.audit))
         evidence=[]
         for row in history:
             if row['event_id'] not in selected:continue
@@ -261,29 +274,41 @@ class CompactProtocol:
             else:value={'error':data.get('error'),'effects_applied':data.get('effects_applied',False)}
             evidence.append({'ref':key,'actor':row['actor'],'kind':row['kind'],'time':row['time'],**value})
         reads=list(s.delivered_memory(p))
-        # Present the small authoritative documents once, instead of duplicating snippets.
-        for path in ['user.md','intentions.md']:
-            read=s.memory_files.read(path,max_tokens=3000)
-            p['memory_context']['reads'].append(read);reads.append(read)
-        paths=sorted({snip['path'] for read in reads for snip in read.get('snippets',[]) if snip['path']!='INDEX.md'})
+        navigation_read=p['memory_context']['reads'][0]
+        navigation=navigation_read['snippets'][0]
+        self.sources['n1']=navigation_read['read_event_id']
+        paths=sorted({'user.md','intentions.md'} | {snip['path'] for read in reads
+            for snip in read.get('snippets',[]) if snip['path']!='INDEX.md'})
         documents=[]
         for path in paths:
             text=s.memory_files.text(path);meta=s.memory_files.docs[path]
-            parts=sorted((x['start'],x['end'],x['text'],read['read_event_id']) for read in reads for x in read.get('snippets',[])
-                         if x['path']==path and x['content_hash']==meta['content_hash'])
-            covered=0;body='';read_id=None
+            parts=sorted({(x['start'],x['end'],x['text'],read['read_event_id']) for read in reads for x in read.get('snippets',[])
+                         if x['path']==path and x['content_hash']==meta['content_hash']})
+            covered=0
             for start,end,part,event in parts:
                 if start>covered:break
-                if end>covered:body+=part[covered-start:];covered=end;read_id=event
+                covered=max(covered,end)
+            read_id=parts[0][3] if parts else None
             key='d'+str(len(documents)+1)
             self.documents[key]={'path':path,'content':text,'hash':meta['content_hash'],'read_id':read_id,'complete':covered>=len(text)}
-            self.sources[key]=read_id or meta['event_id']
-            documents.append({'ref':key,'document':path,'content':body,'complete':covered>=len(text)})
+            if read_id:self.sources[key]=read_id
+            excerpts={}
+            for read in reads:
+                for snippet in read.get('snippets',[]):
+                    if snippet['path']==path and snippet['content_hash']==meta['content_hash']:
+                        excerpts[(snippet['start'],snippet['end'])]={k:snippet[k] for k in
+                            ('fragment_id','start','end','text','truncated','next_offset') if k in snippet}
+            documents.append({'ref':key,'document':path,'snippets':list(excerpts.values()),'complete':covered>=len(text)})
             for fragment in s.memory_files.fragments(text):
-                if fragment['end']>covered:continue
+                end=fragment['start'];anchor=None
+                for start,stop,part,event in parts:
+                    if start>end:break
+                    if stop>end:
+                        end=stop;anchor=event
+                if fragment['end']>end:continue
                 ref='m'+str(len(self.entries)+1)
-                self.entries[ref]={**self.documents[key],'fragment':fragment,'document_ref':key}
-                self.sources[ref]=read_id
+                self.entries[ref]={**self.documents[key],'fragment':fragment,'document_ref':key,'read_id':anchor}
+                self.sources[ref]=anchor
         tasks=[]
         for row in p['tasks']:
             key='t'+str(len(tasks)+1);self.tasks[key]=row;self.sources[key]=row['event_id']
@@ -313,6 +338,7 @@ class CompactProtocol:
             self.capabilities[cap['name']]=cap;self.grants[cap['name']]=grant
         read_apps=sorted({c['app'] for c in self.capabilities.values() if not c['write'] and c['app'] not in {'Memory','Capabilities'}})
         return {'current_time':p['current_time'],'current_time_unix':s.world.now(),'evidence':evidence,'documents':documents,
+            'memory_navigation':{'ref':'n1',**{key:navigation[key] for key in ('text','truncated','next_offset')}},
             'response_language':response_language(s.audit),
             'context_acquisition':{'proactive_reads_expected':True,'currently_authorized_read_channels':read_apps,
                 'policy':'Obtain relevant facts through permitted reads before asking the user for factual context. Ask only for missing access or genuinely unknown user intentions. Historical observations are not automatically current.'},

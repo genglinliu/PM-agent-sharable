@@ -16,6 +16,7 @@ let fetchImpl=async()=>({ok:true,json:async()=>[]}),poll;
 const context=vm.createContext({document:{getElementById:get,createElement:tag=>new Element(tag)},fetch:(...args)=>fetchImpl(...args),setInterval:fn=>poll=fn,setTimeout:()=>{},console});
 get('workspace-token').content='offline-browser-token';
 vm.runInContext(fs.readFileSync(path.join(path.dirname(process.argv[2]),'app.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(path.dirname(process.argv[2]),'memory.js'),'utf8'),context);
 // Native app views are unchanged; isolate the shell and authorization behavior here.
 vm.runInContext('resetNativeApps=()=>{};renderNativeApps=()=>{}',context);
 const read={name:'Mail.list_emails',app:'Mail',write:false,requires_permission:true};
@@ -96,9 +97,24 @@ function show(s){context.fixture=s;vm.runInContext('state=fixture;render()',cont
  vm.runInContext('state=null;render()',context);
  for(const id of ['matterList','taskList','resourceState','attentionState'])assert.equal(get(id).textContent,'');
  show(fixture('second'));
+ // A changed instruction invalidates confirmation even when time/world version stay fixed.
+ const proposal={id:'action-1',tool:'Mail.send_email',arguments:{content:'Reviewed update'},reason:'Send the update',
+  status:'pending',world_version:3,expires_at:100,valid_now:true};
+ current={...fixture('approvals'),world_version:3,approvals:[proposal]};show(current);
+ assert.ok(flatten(get('actionApprovals')).some(x=>x.tagName==='button'&&x.textContent==='Confirm & execute'));
+ current={...current,approvals:[{...proposal,valid_now:false,invalid_reason:'User instruction revision changed'}]};show(current);
+ assert.ok(!flatten(get('actionApprovals')).some(x=>x.tagName==='button'&&x.textContent==='Confirm & execute'));
+ assert.ok(get('actionApprovals').textContent.includes('instructions'));
+ fetchImpl=async(path,options)=>{calls.push({path,body:JSON.parse(options.body)});current={...current,approvals:[{...proposal,status:'rejected',valid_now:false}]};return {ok:true,json:async()=>current}};
+ await flatten(get('actionApprovals')).find(x=>x.tagName==='button'&&x.textContent==='Dismiss').click();
+ assert.equal(calls.at(-1).path,'/api/command/action_decision');assert.equal(calls.at(-1).body.approved,false);
+ assert.ok(get('actionApprovals').classList.contains('hidden'));
+ show({...current,approvals:[{...proposal,status:'uncertain',valid_now:false}]});
+ assert.ok(!flatten(get('actionApprovals')).some(x=>x.tagName==='button'));
+ show(fixture('second'));assert.equal(get('actionApprovals').textContent,'');
  // Responses from an old poll cannot overwrite a newly opened workspace.
  let resolve;fetchImpl=()=>new Promise(r=>resolve=r);const pending=poll();
  fetchImpl=async()=>({ok:true,json:async()=>fixture('new')});await get('open').click();
  resolve({ok:true,json:async()=>current});await pending;assert.equal(get('identity').textContent,'new');
- console.log('Passed: feedback, scoped grants, sourced matter controls, pending review and quota visibility, task waits, workspace isolation, stale polls.');
+ console.log('Passed: feedback, scoped grants, sourced matter controls, pending review and quota visibility, task waits, stale approvals, workspace isolation, stale polls.');
 })().catch(e=>{console.error(e);process.exitCode=1});

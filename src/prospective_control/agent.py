@@ -52,8 +52,12 @@ class OpenAIClient:
                 # Preserves malformed/truncated generated text for newer runners.
                 "raw_response": result,
             })
+        messages = [output for output in result.get('output', []) if output.get('type') == 'message']
+        finals = [output for output in messages if output.get('phase') == 'final_answer']
+        if not finals:
+            finals = [output for output in messages if output.get('phase') is None]
         text = "".join(
-            content["text"] for output in result.get("output", []) if output.get("type") == "message"
+            content["text"] for output in finals
             for content in output.get("content", []) if content.get("type") == "output_text"
         )
         if not text:

@@ -13,16 +13,34 @@ from datetime import datetime
 from prospective_control.personal_world.audit import digest
 
 
-def retained_read_observations(history, capabilities, limit=8):
-    """Bounded latest successful observations, selected only from public history."""
+def retained_read_observations(history, capabilities, limit=8, *, audit=None):
+    """Latest successful public observations per tool and canonical query.
+
+    History omits causes; use the audit only to resolve the originating query
+    of an already public result. Unknown legacy queries stay distinct.
+    """
+    if limit <= 0:
+        return []
     reads = {cap['name'] for cap in capabilities if not cap['write']
              and cap['app'] not in {'Memory', 'Capabilities', 'System', 'AssistantChat'}}
     selected, seen = [], set()
     for row in reversed(history):
         data = row['data']; name = data.get('tool')
         if (row['actor'] == 'agent' and row['kind'] == 'tool.result'
-                and data.get('status') == 'ok' and name in reads and name not in seen):
-            selected.append(row['event_id']); seen.add(name)
+                and data.get('status') == 'ok' and name in reads):
+            arguments = data.get('arguments')
+            if audit is not None:
+                original = audit.index.get(row['event_id'], row)
+                for cause in original.get('causes', []):
+                    call = audit.index.get(cause, {})
+                    if (call.get('kind') == 'tool.call' and call.get('actor') == 'agent'
+                            and call['data'].get('name') == name):
+                        arguments = call['data'].get('arguments')
+                        break
+            query = (name, digest(arguments)) if isinstance(arguments, dict) else (name, row['event_id'])
+            if query in seen:
+                continue
+            selected.append(row['event_id']); seen.add(query)
             if len(selected) >= limit:break
     return selected
 

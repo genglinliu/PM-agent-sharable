@@ -17,7 +17,7 @@ class WorkspaceLanguageTests(unittest.TestCase):
             self.assertEqual(response_language(audit), 'en')
             message('human.permission', 'I authorize these application operations.')
             self.assertEqual(response_language(audit), 'en')
-            message('human.chat', '我想看看 IBM。')
+            message('human.chat', '\u6211\u60f3\u770b\u770b IBM。')
             for _ in range(100):
                 message('human.permission', 'I authorize these application operations.')
                 message('model.decision', 'Here is a finding.', 'agent')
