@@ -42,6 +42,40 @@ The key file contains an OpenAI API key. The client reads `--key-file`. Defaults
 use gpt-6-luna with OpenAI Responses strict JSON; choose a compatible `--model` and,
 for τ², `--user-model`. Model use is recorded in every run.
 
+### Claude models on AWS Bedrock
+
+The backend is chosen from each model ID. IDs containing `anthropic.` (for
+example `global.anthropic.claude-sonnet-5-5` or `us.anthropic.claude-opus-5-5`)
+and `arn:aws:bedrock:` ARNs use the Bedrock Converse API. Every other ID uses
+OpenAI. Agent and τ² user models may mix backends. `--key-file` is read only when
+an OpenAI model is used.
+
+AWS credentials and region come from the machine's standard AWS chain:
+`AWS_PROFILE`, `AWS_REGION`/`AWS_DEFAULT_REGION`, `~/.aws/config`, or the
+instance/IAM role. Nothing account-specific is stored in this repository.
+Select a named profile per command with, for example, `AWS_PROFILE=research bash ...`.
+`.venv-rq1` already includes boto3. For other environments, install the
+optional extra with `uv pip install -e ".[bedrock]"`.
+
+```bash
+bash experiments/RQ1/run_core_benchmark.sh pmbench --max-steps 2 \
+  --model global.anthropic.claude-sonnet-5-5
+bash experiments/RQ1/run_core_benchmark.sh tau2 --num-tasks 1 --trials 2 \
+  --model global.anthropic.claude-sonnet-5-5 --user-model gpt-6-luna \
+  --key-file /absolute/path/to/key.txt
+```
+
+Bedrock calls use Converse native structured output (`outputConfig.textFormat`
+with the requested JSON schema). Bedrock compiles enforced schemas into a
+size-limited grammar, and the core agent's compact protocol schema exceeds it
+("The compiled grammar is too large", or more than 16 union-typed parameters). For such schemas the client offers the
+schema as one non-strict tool with tool choice `auto` (current Claude models do
+not support forced tool choice). Every reply is still validated with jsonschema,
+and invalid replies go through the core's existing rejection-and-repair loop.
+`reasoning_effort` (default `low`) is sent as `outputConfig.effort`. Each
+`model.response` records `provider` and `structured_output`
+(`enforced` or `unenforced_tool_schema_too_complex`).
+
 ## Optional Web environment
 
 ```bash
