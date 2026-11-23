@@ -16,6 +16,12 @@ def main():
     parser.add_argument('--trials', type=int, default=1)
     parser.add_argument('--model', default='gpt-6-luna')
     parser.add_argument('--user-model', default='gpt-6-luna')
+    parser.add_argument('--user-transport', choices=['responses_json', 'native'], default='responses_json',
+                        help="'native' runs the unmodified tau2 user simulator through LiteLLM chat completions")
+    parser.add_argument('--user-reasoning-effort', choices=['low', 'medium', 'high', 'none'], default='low',
+                        help="'none' omits the parameter, as required by non-reasoning user models such as gpt-4.1")
+    parser.add_argument('--user-temperature', type=float, default=None,
+                        help='Sampling temperature for the user simulator; omitted when unset')
     parser.add_argument('--key-file', type=Path, default=ROOT / 'credentials/.api_key_openai.txt')
     parser.add_argument('--max-steps', type=int, default=80)
     parser.add_argument('--max-calls', type=int, default=200)
@@ -31,11 +37,28 @@ def main():
     from prospective_control.personal_world.audit import save_json
     from prospective_control.artifacts import seal_run
     from adapters.tau2.agent import TauCoreAgent
-    from adapters.tau2.user import ResponsesUser
+    from adapters.tau2.user import NativeUser, ResponsesUser
+    native_user = args.user_transport == 'native'
+    user_model, user_arguments = args.user_model, None
+    if native_user:
+        from tau2.config import DEFAULT_LLM_TEMPERATURE_USER
+        user_arguments = {'temperature': DEFAULT_LLM_TEMPERATURE_USER if args.user_temperature is None
+                          else args.user_temperature}
+        # LiteLLM reads its key from the process environment and routes by model prefix.
+        key = args.key_file.read_text().strip() if args.key_file.exists() else ''
+        if key.startswith('sk-or-'):
+            os.environ['OPENROUTER_API_KEY'] = key
+            user_model = user_model if user_model.startswith('openrouter/') else 'openrouter/' + user_model
+        elif key:
+            os.environ['OPENAI_API_KEY'] = key
     tasks = [(domain, task) for domain in args.domains for task in get_tasks(domain, num_tasks=args.num_tasks)]
     config = {'benchmark': 'tau2_v0.2.0', 'commit': 'f8de30c298689cbe0117d76a378e7315a17e5bd8',
-        'model': args.model, 'user_model': args.user_model, 'user_transport': 'responses_json_user_v1',
-        'user_policy': 'native_UserSimulator_system_prompt_role_flip_tools_and_stop',
+        'model': args.model, 'user_model': args.user_model,
+        **({'user_transport': 'native_litellm_chat_completions', 'user_litellm_model': user_model,
+            'user_llm_args': user_arguments, 'user_policy': 'unmodified_native_UserSimulator'} if native_user else
+           {'user_transport': 'responses_json_user_v1', 'user_reasoning_effort': args.user_reasoning_effort,
+            'user_temperature': args.user_temperature,
+            'user_policy': 'native_UserSimulator_system_prompt_role_flip_tools_and_stop'}),
         'selection': [{'domain': d, 'task_id': t.id, 'task_sha256': __import__('hashlib').sha256(t.model_dump_json().encode()).hexdigest()} for d,t in tasks],
         'trials': args.trials, 'environment_seed': args.seed, 'max_steps': args.max_steps,
         'max_errors': 10, 'max_core_calls_per_episode': args.max_calls, 'evaluation_type': 'ALL',
@@ -50,9 +73,13 @@ def main():
     logger.remove();logger.add(str(directory / 'native.log'), level='DEBUG')
     registry.register_agent(TauCoreAgent, 'personal_core')
     registry.register_user(ResponsesUser, 'responses_user')
+    registry.register_user(NativeUser, 'native_audited_user')
+    NativeUser.directory, NativeUser.instances = directory, []
     TauCoreAgent.output_root, TauCoreAgent.key_file = directory / 'core', args.key_file
     TauCoreAgent.instances, TauCoreAgent.max_core_calls = [], args.max_calls
     ResponsesUser.directory, ResponsesUser.key_file, ResponsesUser.instances = directory, args.key_file, []
+    ResponsesUser.reasoning_effort = None if args.user_reasoning_effort == 'none' else args.user_reasoning_effort
+    ResponsesUser.temperature = args.user_temperature
     rows = []
     started = time.monotonic()
     try:
@@ -60,8 +87,10 @@ def main():
             for trial in range(args.trials):
                 before = len(TauCoreAgent.instances)
                 try:
-                    simulation = run_task(domain=domain, task=task, agent='personal_core', user='responses_user',
-                        llm_agent=args.model, llm_user=args.user_model, max_steps=args.max_steps,
+                    simulation = run_task(domain=domain, task=task, agent='personal_core',
+                        user='native_audited_user' if native_user else 'responses_user',
+                        llm_agent=args.model, llm_user=user_model, llm_args_user=user_arguments,
+                        max_steps=args.max_steps,
                         max_errors=10, evaluation_type=EvaluationType.ALL, seed=args.seed + trial)
                     target = directory / f'{domain}_{task.id}_{trial}.json'
                     target.write_text(simulation.model_dump_json(indent=2))

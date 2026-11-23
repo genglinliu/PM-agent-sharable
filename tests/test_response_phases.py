@@ -43,4 +43,30 @@ class ResponsePhaseTests(unittest.TestCase):
                         'content': [{'type': 'output_text', 'text': '{"ok":true}'}]}])
 
 
+class EndpointSelectionTests(unittest.TestCase):
+    def test_key_type_and_override_select_the_endpoint(self):
+        from prospective_control.agent import responses_endpoint
+        with patch.dict('os.environ', {}, clear=False) as environment:
+            environment.pop('MODEL_API_URL', None)
+            self.assertEqual(responses_endpoint('offline-test-key'), 'https://api.openai.com/v1/responses')
+            self.assertEqual(responses_endpoint('sk-or-v1-offline'), 'https://openrouter.ai/api/v1/responses')
+            environment['MODEL_API_URL'] = 'http://127.0.0.1:9/v1/responses'
+            self.assertEqual(responses_endpoint('sk-or-v1-offline'), 'http://127.0.0.1:9/v1/responses')
+
+    def test_reasoning_is_omitted_and_temperature_sent_when_configured(self):
+        with tempfile.TemporaryDirectory() as directory:
+            key = Path(directory) / 'test-key'
+            key.write_text('offline-test-key')
+            client = OpenAIClient('test-model', key)
+            client.reasoning_effort, client.temperature = None, 0.0
+            response = {'status': 'completed', 'output': [
+                {'type': 'message', 'content': [{'type': 'output_text', 'text': '{"ok":true}'}]}]}
+            with patch('urllib.request.urlopen', return_value=io.StringIO(json.dumps(response))) as opened:
+                JSON_TRANSPORT(client, 'test', {}, 'test', {})
+            body = json.loads(opened.call_args.args[0].data)
+            self.assertNotIn('reasoning', body)
+            self.assertEqual(body['temperature'], 0.0)
+            self.assertNotIn('provider', body)
+
+
 if __name__ == '__main__': unittest.main()

@@ -39,7 +39,7 @@ not execute them. Internal memory and task operations remain your responsibility
 '''
 
     def __init__(self, directory, environment, key_file, model='gpt-6-luna',
-                 public_context=None, max_calls=200, model_factory=Model):
+                 public_context=None, max_calls=200, model_factory=Model, resource_limits=None):
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
         self.workspace = self.directory / 'workspace'
@@ -66,7 +66,8 @@ not execute them. Internal memory and task operations remain your responsibility
         self.memories = Memories(self.audit, 'agent')
         self.permissions = Permissions(self.audit)
         self.attention = Attention(self.audit, config={'enabled': False})
-        self.resources = Resources(self.audit, config={'max_model_calls': max_calls})
+        # resource_limits may raise max_tokens/max_queries for long persistent sessions.
+        self.resources = Resources(self.audit, config={'max_model_calls': max_calls, **(resource_limits or {})})
         self.init_tasks(None, 'prospective')
         self.turns = AgentTurns(self.audit, self.session_event)
         self.init_markdown(None)

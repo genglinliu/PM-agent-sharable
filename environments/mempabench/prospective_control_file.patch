@@ -1,0 +1,83 @@
+diff --git a/harness/checkpoint.py b/harness/checkpoint.py
+index 74d08fa..a6598c6 100644
+--- a/harness/checkpoint.py
++++ b/harness/checkpoint.py
+@@ -55,7 +55,7 @@ BRANCH_NAMESPACE_FILENAME = "branch_namespace.json"
+ # Conditions whose whole memory state lives inside the run directory, so a
+ # directory copy is already a complete, independent clone.
+ LOCAL_MEMORY_CONDITIONS = frozenset(
+-    {"nanobot_file_memory", "no_memory", "oracle_preference"}
++    {"nanobot_file_memory", "no_memory", "oracle_preference", "prospective_control_file"}
+ )
+ MEM0_CONDITIONS = frozenset({"mem0", "simple_rag"})
+ MEMOS_CONDITION = "memos"
+diff --git a/harness/memory_runtime.py b/harness/memory_runtime.py
+index 85ad425..c1f3631 100644
+--- a/harness/memory_runtime.py
++++ b/harness/memory_runtime.py
+@@ -23,6 +23,7 @@ class MemoryRuntimeCapabilities:
+ _BACKEND_CAPABILITIES: dict[str, MemoryRuntimeCapabilities] = {
+     "nanobot_file_memory": MemoryRuntimeCapabilities(True, True, "scope_clone"),
+     "no_memory": MemoryRuntimeCapabilities(True, True, "none"),
++    "prospective_control_file": MemoryRuntimeCapabilities(True, True, "scope_clone"),
+     "mem0": MemoryRuntimeCapabilities(True, True, "scope_clone"),
+     "simple_rag": MemoryRuntimeCapabilities(True, True, "scope_clone"),
+     "memos": MemoryRuntimeCapabilities(True, True, "scope_clone"),
+diff --git a/harness/orchestrator.py b/harness/orchestrator.py
+index 9e60e19..38396ff 100644
+--- a/harness/orchestrator.py
++++ b/harness/orchestrator.py
+@@ -1546,6 +1546,23 @@ class Orchestrator:
+             memory_adapter = OraclePreferenceAdapter(
+                 step.target_cell, step.target_setting
+             )
++        elif self.plan.memory_condition == "prospective_control_file":
++            # State-in-files condition: the branch copy of its directory is the
++            # cut point's memory. Without this arm the probe PA would silently
++            # fall back to Nanobot file memory.
++            from adapters.mempabench.memory import ProspectiveControlFileAdapter
++
++            memory_adapter = ProspectiveControlFileAdapter(
++                state_dir=self._branch_workspace(branch_dir) / "prospective_control_file",
++                model=self.plan.pa_model,
++            )
++            await MemoryRuntime(
++                memory_adapter,
++                run_id=self.memory_runtime.scope.run_id,
++                persona_id=self.memory_runtime.scope.persona_id,
++                agent_id=self.memory_runtime.scope.agent_id or "nanobot",
++                backend_namespace=branch_namespace,
++            ).apply_mode("read_only", reason=step.step_id)
+         else:
+             # An external backend keeps its memory outside the
+             # branch directory, so the directory copy leaves the probe with
+diff --git a/memory/registry.py b/memory/registry.py
+index eb8a8e5..da001f3 100644
+--- a/memory/registry.py
++++ b/memory/registry.py
+@@ -84,4 +84,11 @@ def default_registry() -> MemoryAdapterRegistry:
+     reg.register("mem0", Mem0Adapter, kind="backend")
+     reg.register("simple_rag", _simple_rag_factory, kind="condition")
+     reg.register("memos", MemOSAdapter, kind="backend")
++    try:
++        # External condition: registered only when its package is importable.
++        from adapters.mempabench.memory import ProspectiveControlFileAdapter
++    except ImportError:
++        pass
++    else:
++        reg.register("prospective_control_file", ProspectiveControlFileAdapter, kind="condition")
+     return reg
+diff --git a/scripts/run_orchestrator.py b/scripts/run_orchestrator.py
+index ac8ed55..f9c9c95 100644
+--- a/scripts/run_orchestrator.py
++++ b/scripts/run_orchestrator.py
+@@ -2060,6 +2060,9 @@ async def _execute_benchmark_run(args: argparse.Namespace, *, shared_probe_memor
+             memory_dir = workspace / "memory"
+             memory_dir.mkdir(parents=True, exist_ok=True)
+             memory_adapter_options["memory_dir"] = memory_dir
++        if args.memory_condition == "prospective_control_file":
++            memory_adapter_options["state_dir"] = workspace / "prospective_control_file"
++            memory_adapter_options["model"] = plan.pa_model
+         if args.memory_condition in {MEM0_CONDITION, "simple_rag"}:
+             if shared_probe_memory_owner is None:
+                 _validate_mem0_backend_state(

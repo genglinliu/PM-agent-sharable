@@ -252,7 +252,8 @@ class CompactProtocol:
     def prepare(self):
         p=self.payload;s=self.s
         pending=set(p['turn'].get('pending_input_ids',[]))
-        history=p['history'];selected={r['event_id'] for r in history[-10:]}
+        # Recent history shown as evidence; a session may widen it for long multi-step tool work.
+        history=p['history'];selected={r['event_id'] for r in history[-getattr(s,'evidence_window',10):]}
         selected.update(pending);selected.update(p['turn']['new_user_message_ids'])
         selected.update(p['turn']['new_observation_ids']);selected.update(p['turn']['feedback_event_ids'][-2:])
         from .observations import retained_read_observations

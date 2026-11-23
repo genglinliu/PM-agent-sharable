@@ -19,8 +19,13 @@ def main():
                 parts = Path(member.name).parts[1:]
                 if not parts:
                     continue
-                if member.issym() or member.islnk() or '..' in parts:
+                if '..' in parts:
                     raise ValueError('Unexpected archive member')
+                if member.issym() or member.islnk():
+                    # The pinned archive links web/leaderboard task data to data/tau2;
+                    # links are never extracted, and pinned files are verified below.
+                    print('Skipped archive link: ' + '/'.join(parts))
+                    continue
                 path = destination.joinpath(*parts)
                 if member.isdir():
                     path.mkdir(parents=True, exist_ok=True)

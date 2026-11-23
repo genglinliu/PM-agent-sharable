@@ -71,5 +71,35 @@ class BenchmarkBridgeTests(unittest.TestCase):
                 self.assertNotIn('$ref', json.dumps(schema))
                 Draft202012Validator.check_schema(schema)
 
+    @unittest.skipUnless(importlib.util.find_spec('tau2'), 'Optional native tau2 environment')
+    def test_native_user_keeps_native_generation_and_records_each_exchange(self):
+        import tempfile
+        from unittest.mock import patch
+        root = Path(__file__).resolve().parents[1]
+        os.environ.setdefault('TAU2_DATA_DIR', str(root / '.cache/benchmarks/tau2_v020/data'))
+        os.environ.setdefault('LITELLM_LOCAL_MODEL_COST_MAP', 'True')
+        from tau2.data_model.message import AssistantMessage
+        from adapters.tau2.user import NativeUser
+        reply = AssistantMessage(role='assistant', content='###STOP###', cost=None,
+                                 usage={'prompt_tokens': 7, 'completion_tokens': 2}, raw_data={'finish_reason': 'stop'})
+        with tempfile.TemporaryDirectory() as directory:
+            NativeUser.directory, NativeUser.instances = Path(directory), []
+            user = NativeUser(tools=None, instructions='Ask for help.', llm='offline-model',
+                              llm_args={'temperature': 0.0})
+            state = user.get_init_state()
+            incoming = AssistantMessage(role='assistant', content='Hi! How can I help you today?')
+            # The native call path is kept; only the model call itself is replaced offline.
+            with patch('tau2.user.user_simulator.generate', return_value=reply) as generated:
+                message, state = user.generate_next_message(incoming, state)
+            self.assertEqual(generated.call_args.kwargs['model'], 'offline-model')
+            self.assertEqual(generated.call_args.kwargs['temperature'], 0.0)
+            self.assertEqual(message.content, '###STOP###')
+            self.assertTrue(NativeUser.is_stop(message))
+            kinds = [row['kind'] for row in user.audit.records]
+            self.assertEqual(kinds, ['model.request', 'model.response'])
+            request, response = (row['data'] for row in user.audit.records)
+            self.assertEqual(request['messages'][-1], {'role': 'user', 'content': 'Hi! How can I help you today?'})
+            self.assertEqual(response['usage'], {'input_tokens': 7, 'output_tokens': 2})
+
 
 if __name__ == '__main__': unittest.main()
