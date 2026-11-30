@@ -71,6 +71,8 @@ class ProspectiveCoreAgent(BaseAgent):
 
     def setup(self, workspace, conn_info):
         self._workspace = workspace
+        # Same root the OpenClaw agent creates in setup; tasks upload their files under it.
+        workspace.shell.exec('mkdir -p /terrarium/openclaw && chmod 1777 /terrarium/openclaw', user='root')
 
     def add_mcp_server(self, config):
         if config.transport != 'streamable-http':

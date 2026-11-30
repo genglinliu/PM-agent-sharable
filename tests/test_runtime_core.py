@@ -199,4 +199,25 @@ class DictionaryArgumentTests(unittest.TestCase):
                 self.clean(text)
 
 
+class UntypedArgumentTests(unittest.TestCase):
+    """An empty (any-value) argument schema is strict-valid and its JSON text is decoded."""
+    schema = {'type': 'object', 'properties': {'title': {}, 'parent': {'type': 'string'}}, 'required': ['parent']}
+
+    def test_strict_schema_has_no_empty_branch(self):
+        from prospective_control.human_workspace.compact_protocol import strict_arguments
+        title = strict_arguments(self.schema)['properties']['title']
+        self.assertNotIn({}, title['anyOf'])
+        self.assertEqual(title['anyOf'][0]['properties'], {'json': {'type': 'string'}})
+
+    def test_any_json_value_is_decoded(self):
+        from prospective_control.human_workspace.compact_protocol import cleaned_arguments
+        for text, value in [('[{"text": {"content": "Loans"}}]', [{'text': {'content': 'Loans'}}]),
+                            ('"Loans"', 'Loans'), ('3', 3)]:
+            self.assertEqual(cleaned_arguments({'parent': 'p', 'title': {'json': text}}, self.schema),
+                             {'parent': 'p', 'title': value})
+        self.assertEqual(cleaned_arguments({'parent': 'p', 'title': None}, self.schema), {'parent': 'p'})
+        with self.assertRaises(ValueError):
+            cleaned_arguments({'parent': 'p', 'title': {'json': 'not json'}}, self.schema)
+
+
 if __name__ == '__main__': unittest.main()

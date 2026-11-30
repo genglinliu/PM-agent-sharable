@@ -103,17 +103,17 @@ def main():
     parser.add_argument('--vlb-root', type=Path, default=Path(os.environ.get('VLB_ROOT', '/local/gzkang/VibeLifeBench')))
     parser.add_argument('--model', default='z-ai/glm-5.2', help='OpenRouter model id for the core')
     parser.add_argument('--key-file', type=Path, default=Path.home() / 'keys/openrouter.txt')
-    parser.add_argument('--reasoning-effort', default='high', choices=['low', 'medium', 'high'])
+    parser.add_argument('--reasoning-effort', default='low', choices=['low', 'medium', 'high'])
     parser.add_argument('--tasks', nargs='*', default=None, help='eval_set task ids; default all 20')
     parser.add_argument('--attempts', type=int, default=1)
     parser.add_argument('--concurrent', type=int, default=4)
-    parser.add_argument('--timeout', type=int, default=14400, help='Per-trial agent execution timeout (s)')
-    parser.add_argument('--max-decisions', type=int, default=60, help='Core decisions per delivered event')
+    parser.add_argument('--timeout', type=int, default=28800, help='Per-trial agent execution timeout (s)')
+    parser.add_argument('--max-decisions', type=int, default=20, help='Core decisions per delivered event')
     parser.add_argument('--max-calls', type=int, default=10000, help='Core model calls per trial')
-    parser.add_argument('--evidence-window', type=int, default=30)
+    parser.add_argument('--evidence-window', type=int, default=15)
     parser.add_argument('--max-output-tokens', type=int, default=8000,
                         help='Core decision output limit incl. reasoning (core default 4000)')
-    parser.add_argument('--retained-reads', type=int, default=40,
+    parser.add_argument('--retained-reads', type=int, default=20,
                         help='Earlier distinct read results kept in the core context (core default 8)')
     parser.add_argument('--transport', choices=['tools', 'json_schema'], default='tools',
                         help='Core decision transport: one native tool call (default) or one strict JSON object')
@@ -121,7 +121,7 @@ def main():
                         help='Core time: timestamp in each event header (default) or host wall clock')
     parser.add_argument('--stop-after-message', action='store_true',
                         help='End each event at the first sent message (default: continue ready work)')
-    parser.add_argument('--provider-order', default='deepinfra/fp4,baseten/fp8',
+    parser.add_argument('--provider-order', default='deepinfra/fp4/flex,deepinfra/fp4,baseten/fp8',
                         help='Pinned OpenRouter providers, no fallback; empty string uses default routing')
     parser.add_argument('--prepare-only', action='store_true', help='Preflight only; no model calls')
     args = parser.parse_args()
@@ -145,7 +145,7 @@ def main():
         'task_prompt': 'not passed, same as the OpenClaw baseline (upstream task.py does not inject PROMPT)',
         'public_context': 'adapter PROTOCOL plus OpenClaw bootstrap files present at the workspace root',
         'baseline_for_comparison': 'native OpenClaw, same model/tasks/images, reasoning_effort=xhigh',
-        'deviations_from_baseline': ['reasoning_effort high (core maximum) instead of xhigh',
+        'deviations_from_baseline': [f'reasoning_effort {args.reasoning_effort} (baseline xhigh)',
             'OpenRouter provider pinned (baseline used default routing; its providers are not recorded)',
             *(['core clock follows event header timestamps; OpenClaw reads its container wall clock'] if args.clock == 'event' else []),
             'file tools are read/list/write/append under the workspace; no shell exec tool',
@@ -160,7 +160,13 @@ def main():
             'core: compact-protocol max_output_tokens session attribute (default 4000); 8000 here after truncated decisions (2026-11-25)',
             'launcher: provider order deepinfra/fp4 then baseten/fp8 for cost (2026-11-29)',
             'core: optional native tool-call decision transport (same protocol schema and validation); used here '
-            'because GLM-5.2 and DeepSeek-V4-Pro failed the strict JSON transport (2026-11-29)'],
+            'because GLM-5.2 and DeepSeek-V4-Pro failed the strict JSON transport (2026-11-29)',
+            'launcher cost settings: reasoning low, evidence window 15, retained reads 20, 20 decisions per event, '
+            'timeout 8h, DeepInfra flex first (2026-11-29)',
+            'adapter: setup creates /terrarium/openclaw (mode 1777) as the OpenClaw agent setup does; tasks '
+            'upload files there and failed with NotFound without it (2026-11-30)',
+            'core: untyped ({}) tool argument schemas travel as JSON-encoded text; OpenAI strict schemas '
+            'rejected the empty schema with HTTP 400 (2026-11-30)'],
         'preflight': preflight}
     if args.prepare_only or preflight['problems']:
         print(json.dumps(config, indent=2, ensure_ascii=False))

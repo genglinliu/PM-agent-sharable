@@ -176,6 +176,10 @@ def strict_arguments(schema):
         if key in schema:schema[key]=[strict_arguments(branch) for branch in schema[key]]
     for key in ('$defs','definitions'):
         if key in schema:schema[key]={name:strict_arguments(value) for name,value in schema[key].items()}
+    if untyped(schema):
+        # Strict structured output rejects an empty schema; any JSON value travels as text.
+        return {**obj({'json':S}), 'description':schema.get('description','') +
+                ' Provide the value as JSON-encoded text in json (any JSON value).'}
     if open_dictionary(schema):
         return {**obj({'json':S}), 'description':schema.get('description','') +
                 ' Provide the original dictionary as a JSON-encoded object in json; keys and values are preserved.'}
@@ -189,6 +193,12 @@ def strict_arguments(schema):
     elif schema.get('type')=='array':schema['items']=strict_arguments(schema['items'])
     for key in ['default','title']:schema.pop(key,None)
     return schema
+
+
+def untyped(schema):
+    """A schema that accepts any JSON value (e.g. {} or {"description": ...})."""
+    return not any(key in schema for key in ('type','anyOf','oneOf','allOf','$ref','enum','const',
+                                             'properties','items','not'))
 
 
 def open_dictionary(schema):
@@ -216,6 +226,11 @@ def cleaned_arguments(arguments, original):
                 except ValidationError:continue
                 return clean(value,branch)
             raise ValueError('Argument does not match any declared alternative')
+        if untyped(schema):
+            if not isinstance(value,dict) or set(value)!={'json'} or not isinstance(value['json'],str):
+                raise ValueError('Untyped argument requires JSON-encoded text in json')
+            try:return json.JSONDecoder().raw_decode(value['json'].lstrip())[0]
+            except ValueError as exc:raise ValueError('Untyped argument JSON is invalid: '+str(exc)) from exc
         if open_dictionary(schema):
             if not isinstance(value,dict) or set(value)!={'json'} or not isinstance(value['json'],str):
                 raise ValueError('Dictionary argument requires a JSON-encoded object')
