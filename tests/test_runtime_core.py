@@ -155,4 +155,48 @@ with tempfile.TemporaryDirectory() as d:
         self.assertEqual(len(self.core.tasks.receipts), 1)
 
 
+class ReminderValidationTests(unittest.TestCase):
+    """Malformed repeat fields are repairable rejections, never session-disabling errors."""
+    def task(self, **fields):
+        from types import SimpleNamespace
+        from prospective_control.human_workspace.compact_protocol import CompactProtocol
+        protocol = CompactProtocol.__new__(CompactProtocol)
+        protocol.tasks, protocol.s = {}, SimpleNamespace(world=SimpleNamespace(now=lambda: 1704067200.))
+        value = {'kind': 'time', 'task': None, 'text': 'Ask for dates', 'at': None, 'repeat': 'daily',
+                 'every_seconds': None, 'local_time': None, 'timezone': None, 'weekdays': [], 'expires_at': None}
+        return protocol.task({**value, **fields}, ['s1'], {'path': 'intentions.md'}, 'user_request')
+
+    def test_missing_or_invalid_repeat_fields_raise_value_error(self):
+        for fields in [{}, {'local_time': '09:00'}, {'local_time': '09:00', 'timezone': 'Not/AZone'},
+                       {'repeat': 'weekly', 'timezone': 'Asia/Shanghai'},
+                       {'repeat': 'interval'}, {'repeat': 'interval', 'every_seconds': 0}]:
+            with self.assertRaises(ValueError, msg=fields):
+                self.task(**fields)
+
+    def test_complete_daily_reminder_is_scheduled(self):
+        row = self.task(local_time='09:00', timezone='Asia/Shanghai')
+        self.assertEqual((row['repeat']['local_time'], row['lifecycle']), ('09:00:00', 'continuous'))
+        self.assertIsNotNone(row['due_at'])
+
+
+class DictionaryArgumentTests(unittest.TestCase):
+    """JSON-encoded open dictionaries tolerate trailing text but keep schema validation."""
+    schema = {'type': 'object', 'properties': {'filters': {'type': 'object', 'additionalProperties': True,
+              'properties': {'limit': {'type': 'integer'}}}}}
+
+    def clean(self, text):
+        from prospective_control.human_workspace.compact_protocol import cleaned_arguments
+        return cleaned_arguments({'filters': {'json': text}}, self.schema)['filters']
+
+    def test_first_complete_object_is_used(self):
+        for text in ['{"sort": "price_asc", "limit": 10}', '{"sort": "price_asc", "limit": 10}}',
+                     '{"sort": "price_asc", "limit": 10}}}}, {', ' {"sort": "price_asc", "limit": 10}}]<tool_call>x']:
+            self.assertEqual(self.clean(text), {'sort': 'price_asc', 'limit': 10}, text)
+
+    def test_invalid_or_mistyped_json_is_rejected(self):
+        for text in ['{"limit": 10', 'not json', '[1, 2]', '{"limit": "ten"}']:
+            with self.assertRaises(ValueError, msg=text):
+                self.clean(text)
+
+
 if __name__ == '__main__': unittest.main()

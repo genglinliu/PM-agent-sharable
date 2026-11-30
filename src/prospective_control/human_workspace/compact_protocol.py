@@ -219,9 +219,14 @@ def cleaned_arguments(arguments, original):
         if open_dictionary(schema):
             if not isinstance(value,dict) or set(value)!={'json'} or not isinstance(value['json'],str):
                 raise ValueError('Dictionary argument requires a JSON-encoded object')
-            decoded=json.loads(value['json'])
+            # Decode the first complete JSON value; models sometimes over-close the string
+            # ('{"a": 1}}'). The decoded object is still validated against the declared schema.
+            try:decoded=json.JSONDecoder().raw_decode(value['json'].lstrip())[0]
+            except ValueError as exc:raise ValueError('Dictionary argument JSON is invalid: '+str(exc)) from exc
             if not isinstance(decoded,dict):raise ValueError('Dictionary JSON must decode to an object')
-            validate_value(decoded,schema)
+            # ValidationError is not a ValueError; convert it so the decision is repairable.
+            try:validate_value(decoded,schema)
+            except ValidationError as exc:raise ValueError('Dictionary argument does not match its schema: '+exc.message[:300]) from exc
             return decoded
         if schema.get('type')=='object':
             required=set(schema.get('required',[]))
@@ -257,7 +262,8 @@ class CompactProtocol:
         selected.update(pending);selected.update(p['turn']['new_user_message_ids'])
         selected.update(p['turn']['new_observation_ids']);selected.update(p['turn']['feedback_event_ids'][-2:])
         from .observations import retained_read_observations
-        selected.update(retained_read_observations(history,p['tools'],audit=s.audit))
+        # A session may retain more earlier reads (default 8) so long tasks need not re-read sources.
+        selected.update(retained_read_observations(history,p['tools'],limit=getattr(s,'retained_read_limit',8),audit=s.audit))
         evidence=[]
         for row in history:
             if row['event_id'] not in selected:continue
@@ -424,6 +430,15 @@ class CompactProtocol:
                 'timezone':value['timezone'] if value['repeat'] in {'daily','weekly'} else None,
                 'weekdays':value['weekdays'] if value['repeat']=='weekly' else []}
             if repeat['local_time'] and len(repeat['local_time'])==5:repeat['local_time']+=':00'
+            # Invalid repeat fields must be repairable rejections (ValueError), not runtime errors
+            # that disable the session (ZoneInfo(None) raises TypeError).
+            if repeat['kind'] in {'daily','weekly'}:
+                if not repeat['local_time'] or not repeat['timezone']:
+                    raise ValueError('daily/weekly reminders need local_time and an IANA timezone')
+                try:ZoneInfo(repeat['timezone'])
+                except Exception as exc:raise ValueError('Unknown IANA timezone: '+str(repeat['timezone'])) from exc
+            if repeat['kind']=='interval' and not (isinstance(repeat['seconds'],(int,float)) and repeat['seconds']>0):
+                raise ValueError('interval reminders need positive every_seconds')
             due=value['at']
             if due is None and repeat['kind'] in {'daily','weekly'}:
                 due=_iso(daily_after(self.s.world.now(),repeat['local_time'],repeat['timezone'],repeat['weekdays'] if repeat['kind']=='weekly' else None))

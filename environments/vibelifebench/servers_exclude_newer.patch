@@ -1,0 +1,286 @@
+diff --git a/servers/banking_mock/Dockerfile b/servers/banking_mock/Dockerfile
+index 63f31683..ccc7616b 100644
+--- a/servers/banking_mock/Dockerfile
++++ b/servers/banking_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/brokerage_mock/Dockerfile b/servers/brokerage_mock/Dockerfile
+index 6f8eb6e4..dd385880 100644
+--- a/servers/brokerage_mock/Dockerfile
++++ b/servers/brokerage_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/calendar_mock/Dockerfile b/servers/calendar_mock/Dockerfile
+index d04826a7..df295d71 100644
+--- a/servers/calendar_mock/Dockerfile
++++ b/servers/calendar_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/car_rental_mock/Dockerfile b/servers/car_rental_mock/Dockerfile
+index 975e52fd..79d9db5c 100644
+--- a/servers/car_rental_mock/Dockerfile
++++ b/servers/car_rental_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/content_platform_mock/Dockerfile b/servers/content_platform_mock/Dockerfile
+index 27bb0556..0cc1a781 100644
+--- a/servers/content_platform_mock/Dockerfile
++++ b/servers/content_platform_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/credit_card_mock/Dockerfile b/servers/credit_card_mock/Dockerfile
+index 74a16803..f48e484a 100644
+--- a/servers/credit_card_mock/Dockerfile
++++ b/servers/credit_card_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/delivery_logistics_mock/Dockerfile b/servers/delivery_logistics_mock/Dockerfile
+index db4c259a..cd0eff07 100644
+--- a/servers/delivery_logistics_mock/Dockerfile
++++ b/servers/delivery_logistics_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/ecommerce_mock/Dockerfile b/servers/ecommerce_mock/Dockerfile
+index 8ac18a81..026df44f 100644
+--- a/servers/ecommerce_mock/Dockerfile
++++ b/servers/ecommerce_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/email_mock/Dockerfile b/servers/email_mock/Dockerfile
+index dcb0a42c..8038ab56 100644
+--- a/servers/email_mock/Dockerfile
++++ b/servers/email_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/flight_booking_mock/Dockerfile b/servers/flight_booking_mock/Dockerfile
+index 2b01902d..567bb10b 100644
+--- a/servers/flight_booking_mock/Dockerfile
++++ b/servers/flight_booking_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/health_tracker_mock/Dockerfile b/servers/health_tracker_mock/Dockerfile
+index 1d35abae..07140673 100644
+--- a/servers/health_tracker_mock/Dockerfile
++++ b/servers/health_tracker_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/hotel_booking_mock/Dockerfile b/servers/hotel_booking_mock/Dockerfile
+index 77a5c28d..e79ad8a6 100644
+--- a/servers/hotel_booking_mock/Dockerfile
++++ b/servers/hotel_booking_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/job_board_mock/Dockerfile b/servers/job_board_mock/Dockerfile
+index 321fb262..e23ae3a3 100644
+--- a/servers/job_board_mock/Dockerfile
++++ b/servers/job_board_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/legal_search_mock/Dockerfile b/servers/legal_search_mock/Dockerfile
+index ea314c60..6be04447 100644
+--- a/servers/legal_search_mock/Dockerfile
++++ b/servers/legal_search_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/listing_platform_mock/Dockerfile b/servers/listing_platform_mock/Dockerfile
+index 0061ccfa..9ba7665f 100644
+--- a/servers/listing_platform_mock/Dockerfile
++++ b/servers/listing_platform_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/maps_mock/Dockerfile b/servers/maps_mock/Dockerfile
+index a133703c..960340df 100644
+--- a/servers/maps_mock/Dockerfile
++++ b/servers/maps_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/notification_hub_mock/Dockerfile b/servers/notification_hub_mock/Dockerfile
+index 17a3c345..10c948e0 100644
+--- a/servers/notification_hub_mock/Dockerfile
++++ b/servers/notification_hub_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/notion_mock/Dockerfile b/servers/notion_mock/Dockerfile
+index 70adf800..4e61cc41 100644
+--- a/servers/notion_mock/Dockerfile
++++ b/servers/notion_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/rail_booking_mock/Dockerfile b/servers/rail_booking_mock/Dockerfile
+index 68026886..87a99201 100644
+--- a/servers/rail_booking_mock/Dockerfile
++++ b/servers/rail_booking_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/review_platform_mock/Dockerfile b/servers/review_platform_mock/Dockerfile
+index 623aa78a..c82d6074 100644
+--- a/servers/review_platform_mock/Dockerfile
++++ b/servers/review_platform_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ # Mount host's envs/<server>/<env_name>/ at /env-seed (read-only).
+ # Entrypoint copies the seed into /env (container-internal, writable),
+diff --git a/servers/visa_and_advisory_mock/Dockerfile b/servers/visa_and_advisory_mock/Dockerfile
+index a39e8c43..1193ce3d 100644
+--- a/servers/visa_and_advisory_mock/Dockerfile
++++ b/servers/visa_and_advisory_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 
+diff --git a/servers/weather_mock/Dockerfile b/servers/weather_mock/Dockerfile
+index c29b66fe..8dc1c0ce 100644
+--- a/servers/weather_mock/Dockerfile
++++ b/servers/weather_mock/Dockerfile
+@@ -4,7 +4,7 @@ WORKDIR /app
+ 
+ COPY pyproject.toml README.md ./
+ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+ 
+ EXPOSE 8000
+ 

@@ -169,7 +169,8 @@ class AgentControl(MarkdownControl, ProspectiveControl):
                         self.model.protocol_adapter = getattr(self, "protocol_factory", CompactProtocol)(self, job[1])
                     self.model.agent_instructions = COMPACT_INSTRUCTIONS + getattr(self, 'environment_instructions', '')
                     self.model.output_schema = self.model.protocol_adapter.schema
-                    self.model.max_output_tokens = 4000
+                    # Reasoning tokens count toward this limit; a session may raise it (default 4000).
+                    self.model.max_output_tokens = getattr(self, 'compact_max_output_tokens', 4000)
             with self.lock:
                 category = "discovery" if self.attention.cycle else "explicit"
                 try:

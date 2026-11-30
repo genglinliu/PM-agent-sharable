@@ -145,11 +145,14 @@ class Model:
             "schema": schema, "reasoning_effort": self.reasoning_effort, "max_output_tokens": output_limit,
             "context_contract_version": getattr(protocol,'version',10) if protocol else context_version,
             "model_seed": None, "model_seed_support": "unsupported_or_unconfirmed_not_sent",
-            "transport_timeout_seconds": 60, "retries": 0})
+            "transport_timeout_seconds": 60, "retries": 0,
+            "transport": "tools" if protocol and getattr(self, "transport", "json_schema") == "tools" else "json_schema"})
         self.calls += 1
         start = time.monotonic()
         try:
-            decision = self.client._json("personal_world_" + actor, schema, instructions, wire_input, output_limit)
+            # Optional native tool-call transport for the compact protocol (default: strict JSON schema).
+            transport = self.client._tools if protocol and getattr(self, "transport", "json_schema") == "tools" else self.client._json
+            decision = transport("personal_world_" + actor, schema, instructions, wire_input, output_limit)
             wire_decision = None
             if protocol:
                 from jsonschema import validate as validate_wire
