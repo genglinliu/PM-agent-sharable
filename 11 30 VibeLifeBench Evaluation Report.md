@@ -70,7 +70,3 @@ Nov 25, 2026 · @gege
 | 2. Required work not done | 把 AGENTS.md 的要求转成 standing tasks；每个 event 回复前做 completion check；持续性工作写进用户指定的位置，intentions.md 只记 index | adapter 提取清单，core 做检查（通用规则，不针对具体题目） |
 | 3. Internal overhead | 用 native tool calls 代替 strict JSON；validator 不通过时 auto-read 补齐，而不是 reject；benchmark 会推送提醒时关闭 self-scheduled tasks | transport 和 scheduling 开关在 adapter / launcher；auto-read 改 core |
 | 4. Limited evidence window | read digest：移出 evidence window 的读取保留摘要；same-event read cache（已做） | read digest 改 core；read cache 在 adapter |
-
-验证方式：在 office\_fitout 和 private\_lending 两题上逐项加入，每项各跑一次（每次约 $3），确认哪项有效后再跑全部 5 题。已完成的两项**小改动**（read cache、final-reply reserve）只提高了 0.03–0.05，所以要动的是上表这几处。
-
-改 core 的几项会改变它的设计取向，可能影响其他 benchmark 的结果。
