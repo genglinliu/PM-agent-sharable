@@ -63,7 +63,7 @@ class ProspectiveCoreAgent(BaseAgent):
         return 'prospective_core'
 
     def version(self):
-        return 'core-v16-protocol17'
+        return 'core-v17-protocol17'
 
     @classmethod
     def workspace_config(cls):

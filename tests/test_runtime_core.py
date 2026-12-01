@@ -75,6 +75,23 @@ class RuntimeCoreTests(unittest.TestCase):
         self.assertEqual(requests[0]['data']['context_contract_version'], 17)
         self.assertTrue(self.core.audit.verify()['valid'])
 
+    def test_reply_notice_near_decision_limit(self):
+        self.core.observe('Find the public value')
+        seen = []
+        def build(p):
+            seen.append(p['environment'].get('decision_budget'))
+            if p['environment'].get('decision_budget'):
+                return {'kind': 'reply', 'text': 'Partial answer', 'disposition': 'answered',
+                        'sources': p['pending_inputs'] or [p['evidence'][-1]['ref']], 'reason': 'Budget nearly used'}
+            return {'kind': 'read', 'calls': [{'tool': 'Source.read', 'arguments': {'query': 'value'}}],
+                    'sources': p['pending_inputs'] or [p['evidence'][-1]['ref']], 'reason': 'Keep reading'}
+        self.core.model = model_for(self.core, build)
+        self.core.run_ready(max_decisions=5)
+        self.assertEqual(seen[:2], [None, None])
+        self.assertEqual(seen[2]['decisions_remaining'], 3)
+        self.assertEqual(self.env.messages, ['Partial answer'])
+        self.assertNotIn('decision_budget', self.core.public_context)
+
     def test_shared_control_used_by_web(self):
         # Inspect ancestry in an ARE-enabled process only; standalone core imports never require it.
         import importlib.util

@@ -166,7 +166,11 @@ def main():
             'adapter: setup creates /terrarium/openclaw (mode 1777) as the OpenClaw agent setup does; tasks '
             'upload files there and failed with NotFound without it (2026-11-30)',
             'core: untyped ({}) tool argument schemas travel as JSON-encoded text; OpenAI strict schemas '
-            'rejected the empty schema with HTTP 400 (2026-11-30)'],
+            'rejected the empty schema with HTTP 400 (2026-11-30)',
+            'adapter: an identical read within one delivery returns the recorded result without a service call; '
+            'luna trials repeated 50-64% of calls in the heaviest events (2026-11-30)',
+            'core: with 3 decisions left in a delivery and no message sent, the context tells the model to reply; '
+            'luna trials ended key events with no reply after the budget ran out (2026-11-30)'],
         'preflight': preflight}
     if args.prepare_only or preflight['problems']:
         print(json.dumps(config, indent=2, ensure_ascii=False))

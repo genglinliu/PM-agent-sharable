@@ -198,10 +198,11 @@ class VibeLifeEnvironment:
                 'write': not is_read_only(tool.name, getattr(tool, 'annotations', None)),
                 'requires_permission': False, 'confirmation_policy': 'none',
                 'native_roles': ['app'], 'permission_target': '*'})
-        self.steps, self.outbox = [], []
+        self.writes = {c['name']: c['write'] for c in self.capabilities}
+        self.steps, self.outbox, self.read_cache = [], [], {}
 
     def begin_turn(self):
-        self.steps, self.outbox = [], []
+        self.steps, self.outbox, self.read_cache = [], [], {}
 
     def now(self):
         # Same clock the OpenClaw baseline sees: host wall-clock time. Event messages carry
@@ -238,6 +239,17 @@ class VibeLifeEnvironment:
         return {'path': path, 'bytes': len(content.encode('utf-8'))}
 
     def execute(self, name, arguments, actor):
+        key = (name, json.dumps(arguments, sort_keys=True, ensure_ascii=False))
+        if self.writes.get(name, True):
+            # Any write may change what a read returns; later reads go to the service again.
+            self.read_cache = {}
+        elif key in self.read_cache:
+            # The same read within one delivery returns the recorded result without a service call.
+            result = {'repeated_read': 'This identical read was already made for this event; '
+                      'its result is repeated here. Use it instead of reading again.',
+                      'result': self.read_cache[key]}
+            self.steps.append({'name': name, 'arguments': arguments, 'result': result})
+            return result
         if name.startswith('Workspace.'):
             result = self._file(name, arguments)
         else:
@@ -245,6 +257,8 @@ class VibeLifeEnvironment:
             result = self.mcp.execute(server, tool, arguments)
             if isinstance(result, str) and len(result) > MAX_RESULT_CHARS:
                 result = result[:MAX_RESULT_CHARS] + '\n[TRUNCATED]'
+        if not self.writes.get(name, True):
+            self.read_cache[key] = result
         self.steps.append({'name': name, 'arguments': arguments, 'result': result})
         return result
 

@@ -91,6 +91,23 @@ class VibeLifeAdapterTests(unittest.TestCase):
         self.assertEqual(environment.steps[0]['name'], 'flight_booking__hold_booking')
         self.assertEqual(PublicWorld(environment).now(), 1.0)
 
+    def test_identical_read_in_one_delivery_is_served_once(self):
+        mcp = FakeMcp()
+        environment = VibeLifeEnvironment(FakeWorkspace(), mcp, clock=lambda: 1.0)
+        read = lambda: environment.execute('flight_booking__search_flights', {'to': 'UIO', 'n': 2}, 'agent')
+        self.assertEqual(read(), {'ok': True})
+        repeated = environment.execute('flight_booking__search_flights', {'n': 2, 'to': 'UIO'}, 'agent')
+        self.assertEqual(repeated['result'], {'ok': True})
+        self.assertIn('repeated_read', repeated)
+        self.assertEqual(len(mcp.calls), 1)
+        self.assertEqual(len(environment.steps), 2)
+        # A write, or a new delivery, sends the next read to the service again.
+        environment.execute('flight_booking__hold_booking', {'id': 'x'}, 'agent')
+        self.assertEqual(read(), {'ok': True})
+        environment.begin_turn()
+        self.assertEqual(read(), {'ok': True})
+        self.assertEqual(len(mcp.calls), 4)
+
     def test_file_tools_write_read_append_and_bootstrap(self):
         workspace = FakeWorkspace({f'{WORKSPACE_ROOT}/USER.md': 'Lin Qiao', f'{WORKSPACE_ROOT}/OTHER.md': 'x'})
         environment = VibeLifeEnvironment(workspace, FakeMcp())

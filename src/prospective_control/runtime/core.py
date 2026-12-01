@@ -166,12 +166,31 @@ not execute them. Internal memory and task operations remain your responsibility
             'resources': self.resources.snapshot(), 'approvals': self.approvals.snapshot(),
             'compact_blocked': self.compact_blocked, 'error': self.error, **self.task_snapshot()}
 
+    # Decisions kept at the end of a delivery for a reply when none has been sent.
+    final_reply_reserve = 3
+
     def run_ready(self, max_decisions=30, stop_after_message=False):
         """Run only currently eligible work; the host owns future clock advancement."""
         delivered = sum(r['kind'] == 'transport.delivered' for r in self.audit.records)
-        for _ in range(max_decisions):
+        try:
+            return self._run_ready(max_decisions, stop_after_message, delivered)
+        finally:
+            self.public_context.pop('decision_budget', None)
+
+    def _run_ready(self, max_decisions, stop_after_message, delivered):
+        for index in range(max_decisions):
             if self.stopping.is_set() or not self.enabled:
                 break
+            # Near the per-delivery limit with no message sent yet: tell the model to reply now,
+            # so the delivery never ends silently when the budget runs out.
+            remaining = max_decisions - index
+            replied = sum(r['kind'] == 'transport.delivered' for r in self.audit.records) > delivered
+            if remaining <= self.final_reply_reserve and not replied:
+                self.public_context['decision_budget'] = {'decisions_remaining': remaining,
+                    'instruction': 'Decision budget for this event is nearly used up and no message has been sent. '
+                                   'Reply to the user now with the results obtained so far and what remains open.'}
+            else:
+                self.public_context.pop('decision_budget', None)
             if getattr(self.world.environment, 'can_service_tasks', lambda: True)():
                 self.service_tasks()
             if self.next_markdown_review() is not None and self.next_markdown_review() <= self.world.now():
