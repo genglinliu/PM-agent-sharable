@@ -1,7 +1,5 @@
 # 12/2  VibeLifeBench Trace Report
 
-Nov 25, 2026 · @gege
-
 我们在 eval\_set 第 14 题 - “wheelchair\_student\_accessible\_rental” 上用我们的 agent（gpt-6-luna）跑了一次并保存了 full trace：得分 **0.02**（58 项 rubric check 只过 1 项）。trace 印证了全部 4 个原因，还暴露了一个更严重的 harness bug：event 14 的一次 provider 失败之后，agent 不再处理剩下的 9 个 event。
 
 | 项目 | 值 |
@@ -15,7 +13,7 @@ Nov 25, 2026 · @gege
 
 Trace 按时间顺序记录每个 event 的原文、每次 model call 的完整 request（system prompt、evidence、schema，约 23.6 万字符）和 response（reasoning summary 和 decision JSON）、每个 tool call 的参数和返回、被拒决策的原因，以及每条回复。Full trace：`outputs/RQ1/vibelifebench/core_2026_12_02_17_05_43/full_trace_task14_Dec_2.md`；原始 audit.jsonl 在 raven 的 archive 中。
 
-Trace File：[full\_trace\_task14\_Dec\_2.md（2.5 MB](https://github.com/genglinliu/PM-agent-sharable/blob/feat/pibench-tau2-mempabench/outputs/RQ1/vibelifebench/core_2026_12_02_17_05_43/full_trace_task14_Dec_2.md)，24 个 event、632 次 model call 的完整时间线）
+Trace File：[full\_trace\_task14\_Dec\_2.md（2.5 MB](https://github.com/genglinliu/PM-agent-sharable/tree/feat/pibench-tau2-mempabench/outputs/vibelifebench/12_2_task_14)，24 个 event、632 次 model call 的完整时间线）
 
 ### 每个 event 的处理情况
 
