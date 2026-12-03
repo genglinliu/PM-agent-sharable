@@ -1,4 +1,4 @@
-# 12/2  VibeLifeBench Trace 分析
+# 12/2  VibeLifeBench Trace Report
 
 Nov 25, 2026 · @gege
 
