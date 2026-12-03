@@ -48,6 +48,11 @@ class OpenAIClient:
         effort = getattr(self, "reasoning_effort", "low")
         if effort is not None:
             body["reasoning"] = {"effort": effort}
+            # A readable reasoning summary is returned alongside the encrypted reasoning and kept
+            # in raw_response; None omits it for providers that reject the field.
+            summary = getattr(self, "reasoning_summary", "auto")
+            if summary is not None:
+                body["reasoning"]["summary"] = summary
         temperature = getattr(self, "temperature", None)
         if temperature is not None:
             body["temperature"] = temperature
