@@ -161,7 +161,7 @@ class SessionTests(unittest.TestCase):
                 captured.append(payload)
                 self.hook({"fixture": "offline mechanical response"})
                 return {"message": "Room 204", "reply_delay_seconds": 0, "actions": [], "summary": "A reply"}
-        with patch("prospective_control.human_workspace.characters.OpenAIClient", FixtureClient):
+        with patch("prospective_control.human_workspace.characters.make_client", FixtureClient):
             respond(self.session, job)
         event = self.session.events.pop()
         apply_event(self.session, event)
