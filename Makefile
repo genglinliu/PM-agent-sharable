@@ -23,3 +23,7 @@ test-web:
 .PHONY: training-gym
 training-gym:
 	$(WEB_PYTHON) experiments/RQ2/run_training_gym.py $(ARGS)
+
+.PHONY: training-gym-one
+training-gym-one:
+	$(MAKE) -C benchmark-suite training-gym-one ARGS='$(ARGS)'

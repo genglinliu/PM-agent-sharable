@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-agent-prospective-control"
+version = "0.1.0"
+description = "Shared personal-agent core and native benchmark adapters"
+requires-python = ">=3.11"
+dependencies = ["jsonschema==4.26.0", "tiktoken==0.14.0"]
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["prospective_control*", "adapters*"]
+namespaces = true

@@ -1,0 +1,154 @@
+diff --git a/servers/banking_mock/Dockerfile b/servers/banking_mock/Dockerfile
+index 63f31683a3013e7f55b8b61c0a5919cda9cf9202..ccc7616bc6162d64bb7e8db3c5155093f7a281e8 100644
+--- a/servers/banking_mock/Dockerfile
++++ b/servers/banking_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/brokerage_mock/Dockerfile b/servers/brokerage_mock/Dockerfile
+index 6f8eb6e43994574ff4cd8be9f99c7f4dbac7f05a..dd385880145b6cc9c2a4449a969c6d060bb3d1d3 100644
+--- a/servers/brokerage_mock/Dockerfile
++++ b/servers/brokerage_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/calendar_mock/Dockerfile b/servers/calendar_mock/Dockerfile
+index d04826a76b5186db3b3a272ca69e55d5edbe9e92..df295d712ae705a50ea785c2b37f0dfec681a41b 100644
+--- a/servers/calendar_mock/Dockerfile
++++ b/servers/calendar_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/car_rental_mock/Dockerfile b/servers/car_rental_mock/Dockerfile
+index 975e52fda3f4587fb8061626dd3ca98ece133101..79d9db5c052f704c09ba309f3505927922f7a2a8 100644
+--- a/servers/car_rental_mock/Dockerfile
++++ b/servers/car_rental_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/content_platform_mock/Dockerfile b/servers/content_platform_mock/Dockerfile
+index 27bb05563596daf94630577dcc821273621c4ca3..0cc1a7817a0ef6e14ba40f58a9d79d750c11ed29 100644
+--- a/servers/content_platform_mock/Dockerfile
++++ b/servers/content_platform_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/credit_card_mock/Dockerfile b/servers/credit_card_mock/Dockerfile
+index 74a16803a1e9cd0a194925989722f5ad467af3ee..f48e484a5ad626ef4d8b8bec5a8f4cc2a4677f32 100644
+--- a/servers/credit_card_mock/Dockerfile
++++ b/servers/credit_card_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/delivery_logistics_mock/Dockerfile b/servers/delivery_logistics_mock/Dockerfile
+index db4c259ad6542bb179dc29ba700ed0f809cb60a8..cd0eff071f66b84c4ff165bb65946ff3246c466a 100644
+--- a/servers/delivery_logistics_mock/Dockerfile
++++ b/servers/delivery_logistics_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/ecommerce_mock/Dockerfile b/servers/ecommerce_mock/Dockerfile
+index 8ac18a812d4eacb082df5dd0ba7baf5b8454eb32..026df44f93f8fababf030d0b94979ab93ad79084 100644
+--- a/servers/ecommerce_mock/Dockerfile
++++ b/servers/ecommerce_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/email_mock/Dockerfile b/servers/email_mock/Dockerfile
+index dcb0a42c681fdcfd7d5319e0aa23b9d70e8aabb4..8038ab5655d962209d4da8daa3b10a6c4c222e65 100644
+--- a/servers/email_mock/Dockerfile
++++ b/servers/email_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/flight_booking_mock/Dockerfile b/servers/flight_booking_mock/Dockerfile
+index 2b01902dadb216bfaf4b6ec964d89a89e702dc25..567bb10bad0ea79560b88c5eb447b8dc1637731b 100644
+--- a/servers/flight_booking_mock/Dockerfile
++++ b/servers/flight_booking_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/health_tracker_mock/Dockerfile b/servers/health_tracker_mock/Dockerfile
+index 1d35abaeb89b9f48a19c5d06fa7c077f7ee44e5b..07140673e9ae8568a2f2d8599c42f4b40bd23a4b 100644
+--- a/servers/health_tracker_mock/Dockerfile
++++ b/servers/health_tracker_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/hotel_booking_mock/Dockerfile b/servers/hotel_booking_mock/Dockerfile
+index 77a5c28d3df69632b4d6f3fd157afbd0df862bd0..e79ad8a64a660444f60cd9341957ef451c27b679 100644
+--- a/servers/hotel_booking_mock/Dockerfile
++++ b/servers/hotel_booking_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/job_board_mock/Dockerfile b/servers/job_board_mock/Dockerfile
+index 321fb262a6dedd04c7083cb395e7feea7223514a..e23ae3a3286867959751edadc6ea8c215b84664a 100644
+--- a/servers/job_board_mock/Dockerfile
++++ b/servers/job_board_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/legal_search_mock/Dockerfile b/servers/legal_search_mock/Dockerfile
+index ea314c605e064d27dc7f836a7a91286720c59587..6be044477c9059804501a45f2c1ac4ee2e13ec85 100644
+--- a/servers/legal_search_mock/Dockerfile
++++ b/servers/legal_search_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/listing_platform_mock/Dockerfile b/servers/listing_platform_mock/Dockerfile
+index 0061ccfaa399cd24581f722bd882c24593652de8..9ba7665f12e655b6dedee65d0e057a1a31456de6 100644
+--- a/servers/listing_platform_mock/Dockerfile
++++ b/servers/listing_platform_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/maps_mock/Dockerfile b/servers/maps_mock/Dockerfile
+index a133703cc38c0af67adcce60587c3ba12f595bb9..960340df2217850a38d1277d434111787f1a954c 100644
+--- a/servers/maps_mock/Dockerfile
++++ b/servers/maps_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/notification_hub_mock/Dockerfile b/servers/notification_hub_mock/Dockerfile
+index 17a3c345ffba95e41a97ff18296c7e3229aaef4e..10c948e0b0cdb87008ccdceb575c8f032b05eb45 100644
+--- a/servers/notification_hub_mock/Dockerfile
++++ b/servers/notification_hub_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/notion_mock/Dockerfile b/servers/notion_mock/Dockerfile
+index 70adf800e6c2984ca9eb5e82dfeabeb2e232f050..4e61cc4170c333cf48248999aa007f6dbf5f07a1 100644
+--- a/servers/notion_mock/Dockerfile
++++ b/servers/notion_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/rail_booking_mock/Dockerfile b/servers/rail_booking_mock/Dockerfile
+index 6802688603fded88f31d2b7048f2d9295582e2f8..87a992014058a2d066f5573b5557d1bc1ce683fa 100644
+--- a/servers/rail_booking_mock/Dockerfile
++++ b/servers/rail_booking_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/review_platform_mock/Dockerfile b/servers/review_platform_mock/Dockerfile
+index 623aa78a931e286ab35ce995f63ab7896805d384..c82d607429ae68d63e7e116046719a766033455d 100644
+--- a/servers/review_platform_mock/Dockerfile
++++ b/servers/review_platform_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/visa_and_advisory_mock/Dockerfile b/servers/visa_and_advisory_mock/Dockerfile
+index a39e8c43a4687705862f403bee9c555b7a0f9072..1193ce3dbe2995e74cd646b5865b2d65cbe308f1 100644
+--- a/servers/visa_and_advisory_mock/Dockerfile
++++ b/servers/visa_and_advisory_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .
+diff --git a/servers/weather_mock/Dockerfile b/servers/weather_mock/Dockerfile
+index c29b66fee8867a595938285298de39b88532db7d..8dc1c0ce023ca2dec3392ebd7d881fbb9a62e303 100644
+--- a/servers/weather_mock/Dockerfile
++++ b/servers/weather_mock/Dockerfile
+@@ -7 +7 @@ COPY src ./src
+-RUN pip install --no-cache-dir .
++RUN pip install --no-cache-dir uv==0.13.4 && uv pip install --system --no-cache --exclude-newer 2026-07-31T10:22:54Z .

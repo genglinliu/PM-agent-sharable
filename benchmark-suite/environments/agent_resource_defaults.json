@@ -1,0 +1,6 @@
+{
+  "max_model_calls": 10000,
+  "max_queries": 100000,
+  "max_tokens": 20000000,
+  "max_cost_usd": null
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "profile": "native-training-rollouts-v1",
+  "model": "gpt-6-luna",
+  "entries": [
+    {
+      "id": "pmbench",
+      "name": "PM-Bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/pmbench_core",
+      "scope": "2 distinct scored scenes in the pinned week prefix",
+      "args": [
+        "--max-steps",
+        "2",
+        "--max-calls",
+        "60"
+      ],
+      "benchmark": "pmbench"
+    },
+    {
+      "id": "tau2",
+      "name": "τ²-bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/tau2_core",
+      "scope": "2 native retail tasks",
+      "args": [
+        "--domains",
+        "retail",
+        "--num-tasks",
+        "2",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ],
+      "benchmark": "tau2"
+    },
+    {
+      "id": "gaia2",
+      "name": "Gaia2",
+      "rq": 1,
+      "native_output": "outputs/RQ1/gaia2_core",
+      "scope": "2 distinct Gaia2 mini execution tasks",
+      "args": [
+        "--categories",
+        "execution",
+        "--num-tasks",
+        "2"
+      ],
+      "benchmark": "gaia2"
+    },
+    {
+      "id": "vibelifebench",
+      "name": "VibeLifeBench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/vibelifebench_core",
+      "scope": "2 complete native tasks, at most 8 decisions per delivery",
+      "args": [
+        "--tasks",
+        "cross_city_remote_viewing_rental",
+        "wheelchair_student_accessible_rental",
+        "--concurrent",
+        "2",
+        "--max-decisions",
+        "8",
+        "--max-calls",
+        "300"
+      ],
+      "benchmark": "vibelifebench"
+    },
+    {
+      "id": "halo",
+      "name": "HALO",
+      "rq": 2,
+      "native_output": "outputs/RQ2/halo_core",
+      "scope": "First checkpoint of each of 2 native items",
+      "args": [
+        "--num-scenarios",
+        "2",
+        "--checkpoints",
+        "1",
+        "--jobs",
+        "2"
+      ],
+      "benchmark": "halo"
+    },
+    {
+      "id": "proact",
+      "name": "ProActEval",
+      "rq": 2,
+      "native_output": "outputs/RQ2/proact_core",
+      "scope": "2 native scenarios",
+      "args": [
+        "--num-scenarios",
+        "2"
+      ],
+      "benchmark": "proact"
+    },
+    {
+      "id": "pibench",
+      "name": "π-Bench",
+      "rq": 2,
+      "native_output": "outputs/RQ2/pibench_core",
+      "scope": "2 independently scored researcher tasks",
+      "args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_013",
+        "researcher_task_019"
+      ],
+      "benchmark": "pibench"
+    },
+    {
+      "id": "mempabench",
+      "name": "MemPABench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/mempabench_core",
+      "scope": "Persona A native sessions 14 and 15 and eligible probes",
+      "args": [
+        "--persona-id",
+        "user_a",
+        "--acc-range",
+        "14-15"
+      ],
+      "benchmark": "mempabench"
+    },
+    {
+      "id": "dcbench",
+      "name": "DC-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/dcbench_core",
+      "scope": "2 scenarios, each with native control and treatment",
+      "args": [
+        "--scenarios",
+        "basic_format_table",
+        "temporal_evolving_preference",
+        "--runs",
+        "1"
+      ],
+      "benchmark": "dcbench"
+    },
+    {
+      "id": "vitabench",
+      "name": "VitaBench 2.0",
+      "rq": 3,
+      "native_output": "outputs/RQ3/vitabench_core",
+      "scope": "First native subtask of each of 2 distinct users",
+      "args": [
+        "--num-users",
+        "2",
+        "--max-subtasks",
+        "1",
+        "--jobs",
+        "2"
+      ],
+      "benchmark": "vitabench"
+    },
+    {
+      "id": "jarvisbench",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/jarvisbench",
+      "scope": "Official questionnaire item 1, independent three-day replay",
+      "args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay",
+        "--questions",
+        "1"
+      ],
+      "benchmark": "jarvisbench"
+    },
+    {
+      "id": "jarvisbench-q2",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/jarvisbench",
+      "scope": "Official questionnaire item 2, independent three-day replay",
+      "args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay",
+        "--questions",
+        "2"
+      ],
+      "benchmark": "jarvisbench"
+    }
+  ]
+}

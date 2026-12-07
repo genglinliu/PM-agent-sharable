@@ -3,6 +3,20 @@
 Standalone collaborator workspace, exported on 2026-11-10. Open this folder as your
 project root. Python 3.11 and uv are required for the core and bundled benchmarks.
 
+## Collect trajectories across ten benchmarks
+
+The [standalone benchmark suite](benchmark-suite/README.md) provides the native rollout runners and preserves the original ARE gym entry point. Preview the configured candidate order without calling a model.
+
+```bash
+make training-gym-one ARGS="--plan --samples-per-benchmark 2 --sampling-seed 42"
+```
+
+To collect trajectories, supply an absolute key-file path. The default target is one scored trajectory per benchmark. The suite advances to the next candidate after a failure and records candidates and final coverage under `benchmark-suite/outputs/`.
+
+```bash
+make training-gym-one ARGS="--key-file /absolute/path/to/key.txt --jobs 4 --samples-per-benchmark 2 --sampling-seed 42"
+```
+
 ## Start here
 
 ```bash

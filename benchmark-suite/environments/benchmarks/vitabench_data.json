@@ -1,0 +1,13 @@
+{
+  "benchmark": "vitabench",
+  "dataset_revision": "a4553e13ec081be65cc37b48845da5819692d438",
+  "files": [
+    {
+      "benchmark": "vitabench",
+      "path": "data/vitabench/personalization/tasks.json",
+      "url": "https://huggingface.co/datasets/meituan-longcat/VitaBench-2.0/resolve/a4553e13ec081be65cc37b48845da5819692d438/tasks.json",
+      "sha256": "3a05f7e2742f204ae28b71db95b14e2daa94c9ff354f510a7d9c707564c7466e",
+      "bytes": 131234835
+    }
+  ]
+}

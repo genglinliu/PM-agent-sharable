@@ -1,0 +1,28 @@
+{
+  "seed_file": "data/finance/accounts.json",
+  "cashflows_file": "data/finance/cashflows.json",
+  "mode": "replay",
+  "provider": "yahoo_chart",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "SPCX",
+    "META",
+    "AVGO",
+    "TSLA",
+    "LLY",
+    "IBM"
+  ],
+  "fed_events": true,
+  "refresh_seconds": 3600,
+  "max_price_age_seconds": 345600,
+  "history_range": "1y",
+  "instruments_file": "data/finance/instruments.json",
+  "replay_file": "data/finance/market_portfolio.json",
+  "replay_start_at": "2026-11-04T04:14:15.472986+00:00"
+}

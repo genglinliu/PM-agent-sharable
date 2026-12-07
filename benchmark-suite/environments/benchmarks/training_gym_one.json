@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "profile": "training-gym-one-per-benchmark",
+  "model": "gpt-6-luna",
+  "completion_goal": "first_scored_per_benchmark",
+  "attempt_timeout_seconds": 3600,
+  "entries": [
+    {
+      "id": "pmbench-1",
+      "name": "PM-Bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/pmbench_core",
+      "scope": "d1_s1",
+      "args": [
+        "--max-days",
+        "1",
+        "--max-steps",
+        "1",
+        "--max-calls",
+        "60"
+      ],
+      "benchmark": "pmbench"
+    },
+    {
+      "id": "tau2-1",
+      "name": "τ²-bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/tau2_core",
+      "scope": "retail/1",
+      "args": [
+        "--domains",
+        "retail",
+        "--task-ids",
+        "1",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ],
+      "benchmark": "tau2"
+    },
+    {
+      "id": "gaia2-1",
+      "name": "Gaia2",
+      "rq": 1,
+      "native_output": "outputs/RQ1/gaia2_core",
+      "scope": "scenario_universe_24_lr8en2",
+      "args": [
+        "--categories",
+        "execution",
+        "--task-ids",
+        "0054_1dgwdp6aym08vzmbkpfwdk0mo6bc2mn8"
+      ],
+      "benchmark": "gaia2"
+    },
+    {
+      "id": "vibelifebench-1",
+      "name": "VibeLifeBench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/vibelifebench_core",
+      "scope": "dragon_boat_newcomer_upper_body_endurance_037",
+      "args": [
+        "--tasks",
+        "dragon_boat_newcomer_upper_body_endurance_037",
+        "--attempts",
+        "1",
+        "--concurrent",
+        "1",
+        "--max-decisions",
+        "24",
+        "--max-calls",
+        "850",
+        "--timeout",
+        "3500",
+        "--bounded-events",
+        "--event-observation-decisions",
+        "8"
+      ],
+      "benchmark": "vibelifebench"
+    },
+    {
+      "id": "halo-1",
+      "name": "HALO",
+      "rq": 2,
+      "native_output": "outputs/RQ2/halo_core",
+      "scope": "social_and_cultural_life/social_and_cultural_life_01/blockage_2 at checkpoint 0",
+      "args": [
+        "--offset",
+        "281",
+        "--num-scenarios",
+        "1",
+        "--checkpoints",
+        "1"
+      ],
+      "benchmark": "halo"
+    },
+    {
+      "id": "proact-1",
+      "name": "ProActEval",
+      "rq": 2,
+      "native_output": "outputs/RQ2/proact_core",
+      "scope": "membership_family_boundary_03",
+      "args": [
+        "--offset",
+        "79",
+        "--num-scenarios",
+        "1"
+      ],
+      "benchmark": "proact"
+    },
+    {
+      "id": "pibench-1",
+      "name": "π-Bench",
+      "rq": 2,
+      "native_output": "outputs/RQ2/pibench_core",
+      "scope": "researcher_task_012",
+      "args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_012"
+      ],
+      "benchmark": "pibench"
+    },
+    {
+      "id": "mempabench-1",
+      "name": "MemPABench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/mempabench_core",
+      "scope": "user_a/pre_01 with its native setup",
+      "args": [
+        "--persona-id",
+        "user_a",
+        "--acc-range",
+        "14-15"
+      ],
+      "benchmark": "mempabench"
+    },
+    {
+      "id": "dcbench-1",
+      "name": "DC-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/dcbench_core",
+      "scope": "basic_format_table, native control and treatment",
+      "args": [
+        "--scenarios",
+        "basic_format_table",
+        "--runs",
+        "1"
+      ],
+      "benchmark": "dcbench"
+    },
+    {
+      "id": "vitabench-1",
+      "name": "VitaBench 2.0",
+      "rq": 3,
+      "native_output": "outputs/RQ3/vitabench_core",
+      "scope": "A891207/sub_A891207_1",
+      "args": [
+        "--offset",
+        "0",
+        "--num-users",
+        "1",
+        "--max-subtasks",
+        "1",
+        "--trials",
+        "1"
+      ],
+      "benchmark": "vitabench"
+    },
+    {
+      "id": "jarvisbench-1",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/jarvisbench",
+      "scope": "z8a2 questionnaire item 92",
+      "args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay",
+        "--questions",
+        "92"
+      ],
+      "benchmark": "jarvisbench"
+    },
+    {
+      "id": "pmbench-2",
+      "name": "PM-Bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/pmbench_core",
+      "scope": "d1_s2 with the required d1_s1 prefix",
+      "args": [
+        "--max-days",
+        "1",
+        "--max-steps",
+        "2",
+        "--max-calls",
+        "60"
+      ],
+      "benchmark": "pmbench"
+    },
+    {
+      "id": "tau2-2",
+      "name": "τ²-bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/tau2_core",
+      "scope": "retail/0",
+      "args": [
+        "--domains",
+        "retail",
+        "--task-ids",
+        "0",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ],
+      "benchmark": "tau2"
+    },
+    {
+      "id": "gaia2-2",
+      "name": "Gaia2",
+      "rq": 1,
+      "native_output": "outputs/RQ1/gaia2_core",
+      "scope": "scenario_universe_29_8hgfug",
+      "args": [
+        "--categories",
+        "execution",
+        "--task-ids",
+        "0058_0gz1go8jip8421i5ju1331o1xiavxc6q"
+      ],
+      "benchmark": "gaia2"
+    },
+    {
+      "id": "vibelifebench-2",
+      "name": "VibeLifeBench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/vibelifebench_core",
+      "scope": "wheelchair_student_accessible_rental",
+      "args": [
+        "--tasks",
+        "wheelchair_student_accessible_rental",
+        "--attempts",
+        "1",
+        "--concurrent",
+        "1",
+        "--max-decisions",
+        "24",
+        "--max-calls",
+        "850",
+        "--timeout",
+        "3500",
+        "--bounded-events",
+        "--event-observation-decisions",
+        "8"
+      ],
+      "benchmark": "vibelifebench"
+    },
+    {
+      "id": "halo-2",
+      "name": "HALO",
+      "rq": 2,
+      "native_output": "outputs/RQ2/halo_core",
+      "scope": "personal_finance_and_consumer_life/personal_finance_and_consumer_life_03/blockage_2 at checkpoint 0",
+      "args": [
+        "--offset",
+        "217",
+        "--num-scenarios",
+        "1",
+        "--checkpoints",
+        "1"
+      ],
+      "benchmark": "halo"
+    },
+    {
+      "id": "proact-2",
+      "name": "ProActEval",
+      "rq": 2,
+      "native_output": "outputs/RQ2/proact_core",
+      "scope": "vendor_dependency_watch_05",
+      "args": [
+        "--offset",
+        "190",
+        "--num-scenarios",
+        "1"
+      ],
+      "benchmark": "proact"
+    },
+    {
+      "id": "pibench-2",
+      "name": "π-Bench",
+      "rq": 2,
+      "native_output": "outputs/RQ2/pibench_core",
+      "scope": "researcher_task_004",
+      "args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_004"
+      ],
+      "benchmark": "pibench"
+    },
+    {
+      "id": "mempabench-2",
+      "name": "MemPABench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/mempabench_core",
+      "scope": "user_b/pre_01 with its native setup",
+      "args": [
+        "--persona-id",
+        "user_b",
+        "--acc-range",
+        "14-15"
+      ],
+      "benchmark": "mempabench"
+    },
+    {
+      "id": "dcbench-2",
+      "name": "DC-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/dcbench_core",
+      "scope": "temporal_evolving_preference, native control and treatment",
+      "args": [
+        "--scenarios",
+        "temporal_evolving_preference",
+        "--runs",
+        "1"
+      ],
+      "benchmark": "dcbench"
+    },
+    {
+      "id": "vitabench-2",
+      "name": "VitaBench 2.0",
+      "rq": 3,
+      "native_output": "outputs/RQ3/vitabench_core",
+      "scope": "B048564/sub_B048564_1",
+      "args": [
+        "--offset",
+        "1",
+        "--num-users",
+        "1",
+        "--max-subtasks",
+        "1",
+        "--trials",
+        "1"
+      ],
+      "benchmark": "vitabench"
+    },
+    {
+      "id": "jarvisbench-2",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/jarvisbench",
+      "scope": "z8a2 questionnaire item 44",
+      "args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay",
+        "--questions",
+        "44"
+      ],
+      "benchmark": "jarvisbench"
+    },
+    {
+      "id": "tau2-3",
+      "name": "τ²-bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/tau2_core",
+      "scope": "retail/38",
+      "args": [
+        "--domains",
+        "retail",
+        "--task-ids",
+        "38",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ],
+      "benchmark": "tau2"
+    },
+    {
+      "id": "vibelifebench-3",
+      "name": "VibeLifeBench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/vibelifebench_core",
+      "scope": "civil_service_written_to_interview_audit",
+      "args": [
+        "--tasks",
+        "civil_service_written_to_interview_audit",
+        "--attempts",
+        "1",
+        "--concurrent",
+        "1",
+        "--max-decisions",
+        "24",
+        "--max-calls",
+        "850",
+        "--timeout",
+        "3500",
+        "--bounded-events",
+        "--event-observation-decisions",
+        "8"
+      ],
+      "benchmark": "vibelifebench"
+    },
+    {
+      "id": "pibench-3",
+      "name": "π-Bench",
+      "rq": 2,
+      "native_output": "outputs/RQ2/pibench_core",
+      "scope": "researcher_task_013",
+      "args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_013"
+      ],
+      "benchmark": "pibench"
+    },
+    {
+      "id": "mempabench-3",
+      "name": "MemPABench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/mempabench_core",
+      "scope": "user_c/pre_01 with its native setup",
+      "args": [
+        "--persona-id",
+        "user_c",
+        "--acc-range",
+        "14-15"
+      ],
+      "benchmark": "mempabench"
+    }
+  ]
+}

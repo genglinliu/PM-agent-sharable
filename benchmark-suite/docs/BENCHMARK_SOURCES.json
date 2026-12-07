@@ -1,0 +1,819 @@
+{
+  "research_date": "2026-11-10",
+  "timezone": "America/Los_Angeles",
+  "repositories": {
+    "tau2": {
+      "repo": "sierra-research/tau2-bench",
+      "commit": "c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4"
+    },
+    "tau2_v101": {
+      "repo": "sierra-research/tau2-bench",
+      "commit": "fc0055dc4e0a316c3f83133267fbd6faaa770992",
+      "tag": "v1.0.1"
+    },
+    "gaia2": {
+      "repo": "facebookresearch/meta-agents-research-environments",
+      "commit": "a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4"
+    },
+    "halo": {
+      "repo": "CedricPei/HALO",
+      "commit": "6efbf354154666055b58592095b750232f86f6fd"
+    },
+    "mempa": {
+      "repo": "mempabench/mempabench",
+      "commit": "45dea874cc5cf9dad4bec5646cd2456eaab5bc3a"
+    },
+    "tau2_v020": {
+      "repo": "sierra-research/tau2-bench",
+      "commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+      "tag": "v0.2.0",
+      "package_metadata_version": "0.2.1-dev"
+    }
+  },
+  "retrieved_sources": [
+    {
+      "benchmark": "tau2",
+      "path": "README.md",
+      "sha256": "7ae047a745ef93b311edb0da5d74fbc2bd784a35ce285a73ab3af8b6aed3e34b",
+      "bytes": 14718,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/README.md"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "pyproject.toml",
+      "sha256": "80c3918930e23f14de11c948eec41c698c91ad10ddf61f0853f2c031beb4c525",
+      "bytes": 2815,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/pyproject.toml"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/agent/base_agent.py",
+      "sha256": "97f1033723d03da99f3338ff7a12ed60114a55ed293928ff4ca0bdace6851b4d",
+      "bytes": 6331,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/agent/base_agent.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/agent/README.md",
+      "sha256": "6b8ff0946d53ed2e7712f9bf3b9c32f07880bdcecf44f0990c1304788ff79005",
+      "bytes": 9576,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/agent/README.md"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/registry.py",
+      "sha256": "808a23490b25e32dd2589b09be33c493c9a4a7322cf0fd8ac31c2b96cde319bf",
+      "bytes": 13347,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/registry.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/data_model/message.py",
+      "sha256": "18bd315dfc9b15a03870dc001b714273028f74fd80ad9a7701ce5cfdeb9ade5a",
+      "bytes": 30048,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/data_model/message.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/data_model/simulation.py",
+      "sha256": "39115f67b9a76cc0483c3b17829c9b95605614ae15b3f170bb8a36ba2d209d9d",
+      "bytes": 57003,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/data_model/simulation.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/data_model/tasks.py",
+      "sha256": "99f67ed89291a3d378406ebfb0e3bb5f12a522eefe1d69c235d6af233e788e85",
+      "bytes": 23194,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/data_model/tasks.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/orchestrator/orchestrator.py",
+      "sha256": "f85cc90d188418c74f1d782e5d25cc1a96cd2a5ad40c3d5d0382febe2addee89",
+      "bytes": 43759,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/orchestrator/orchestrator.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/run.py",
+      "sha256": "d65d9e0918f8fcfb82b1924cf17c3f8773f9c7500f9d11693f15b90157d09973",
+      "bytes": 10132,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/run.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "examples/agents/minimal_text_agent.py",
+      "sha256": "7ad3d52c581bf141b910c2f221643111582bb4cc28b648533a65b7cb0fec4d47",
+      "bytes": 5140,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/examples/agents/minimal_text_agent.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "examples/agents/custom_agent_eval.py",
+      "sha256": "35fcdbf8952485faaa97ff15ee79fe1fa90abfa2c033b4ea1f90c1be0cfb57df",
+      "bytes": 5963,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/examples/agents/custom_agent_eval.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/runner/build.py",
+      "sha256": "c54c8383da51a435b777c934f9e4fab73204381f5cf9443616f637fa1e0a4086",
+      "bytes": 32781,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/runner/build.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "src/tau2/runner/simulation.py",
+      "sha256": "a13e1dbe225d245f82d240b41db989778184cb9d6ca36f3912c20ca69bf409e9",
+      "bytes": 6546,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/src/tau2/runner/simulation.py"
+    },
+    {
+      "benchmark": "tau2",
+      "path": "docs/evaluation.md",
+      "sha256": "2fa0e2bc5c996b0bce0fc2fb77533394126f1c7368c92f8adef142dcd43aae06",
+      "bytes": 13634,
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4/docs/evaluation.md"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "README.md",
+      "sha256": "913ac57be8563acaf0511c9e7bd203107586bcc9e3208c61ca06b25e8116f8e1",
+      "bytes": 13179,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/README.md"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "pyproject.toml",
+      "sha256": "a989ab576027633a91bdc0b2d1724cb967a8f58419018f1ba819aad6acabbd65",
+      "bytes": 2543,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/pyproject.toml"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/are_simulation_agent.py",
+      "sha256": "0c4373bc81d089ce461e48aab3b356ef194923236c2afad8f1e7dd7846e241d1",
+      "bytes": 1315,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/are_simulation_agent.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/agent_builder.py",
+      "sha256": "577cac3094c0d42538ea1abc99b418587ca86e49e086ff87653751095a8a0d93",
+      "bytes": 6893,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/agent_builder.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/agent_config_builder.py",
+      "sha256": "0884e385b481439e7b56f0284eb56cb26a0d2b589063ce9fd42fd8f599d6bb0d",
+      "bytes": 2330,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/agent_config_builder.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/are_simulation_agent_config.py",
+      "sha256": "67c26475d5ebf1e553a2def001b143ba265cef185110837a0a14fb081072ae18",
+      "bytes": 2813,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/are_simulation_agent_config.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/scenario_runner.py",
+      "sha256": "39335f838840989a3b3d0159b0b45ebf0e5ecc5606d4af374fe1fc023d2c5043",
+      "bytes": 14173,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/scenario_runner.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/multi_scenario_runner.py",
+      "sha256": "9de64236e3ea550529a57f0b7daed9c7c414a8bf1fa8869a84a5ad26a8610bd6",
+      "bytes": 16944,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/multi_scenario_runner.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/environment.py",
+      "sha256": "742348ce375a39a88cab123ee25383220781d089814c56afa24e74defd69fc96",
+      "bytes": 45461,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/environment.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "docs/user_guide/gaia2_evaluation.rst",
+      "sha256": "38a8200fa5676c9bfc39e24bc5fa5e4f3a126df47e876de55cad9a5173e09144",
+      "bytes": 16483,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/docs/user_guide/gaia2_evaluation.rst"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "gaia2-cli/runner/README.md",
+      "sha256": "61fe6e509d632f727532b1a3b60a0a209e4e78513a395fae0c89aae784ed242c",
+      "bytes": 14210,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/gaia2-cli/runner/README.md"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "gaia2-cli/runner/gaia2_runner/config.py",
+      "sha256": "726b220758db037a537f45e5a3e3a6f76564c823a195a29073bc20a87b41f860",
+      "bytes": 20750,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/gaia2-cli/runner/gaia2_runner/config.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "gaia2-cli/runner/gaia2_runner/runner.py",
+      "sha256": "f99a2376a1cc9275a6afa9ef5264ea4eb94d35bd1e3603ec68c4e411bd2e7b10",
+      "bytes": 43324,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/gaia2-cli/runner/gaia2_runner/runner.py"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "gaia2-cli/runner/TRACE_FORMAT.md",
+      "sha256": "fbb7a82fc1ee8e81756c3d9c867ca5de9db1e7d6d8ef008ea963f348d66766f3",
+      "bytes": 4277,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/gaia2-cli/runner/TRACE_FORMAT.md"
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "gaia2-cli/shared/AGENTS_TEMPLATE.md",
+      "sha256": "e8f7b2aea605dbb5f34eb96396e78cf7c042387143580ec502ac64625665ef36",
+      "bytes": 2750,
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/gaia2-cli/shared/AGENTS_TEMPLATE.md"
+    },
+    {
+      "benchmark": "halo",
+      "path": "README.md",
+      "sha256": "46b5108f813a56d5cfbd4ecd217cfaa0e3d97a9e7df898c7f50dd97c08575666",
+      "bytes": 4228,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/README.md"
+    },
+    {
+      "benchmark": "halo",
+      "path": "requirements.txt",
+      "sha256": "a07cc830ed9a90925fe95856243bcc2d21398a15e5c185d052afa68b73757074",
+      "bytes": 64,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/requirements.txt"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/runner.py",
+      "sha256": "3c266f99c8611141962da7d97b763345a8a47e07c7358473ecfd6afcec162685",
+      "bytes": 26331,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/runner.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/prompt.py",
+      "sha256": "f0769ad36bc8eacf4bedc7f8f79fb657dbf574945403b5e381b1c1c0ba31a51f",
+      "bytes": 3979,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/prompt.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/export.py",
+      "sha256": "2b48e405c95129de219fc8bfd64fa84a941eb60304b9079bd2b80283d1beb94a",
+      "bytes": 3978,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/export.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/validate.py",
+      "sha256": "b1c183f21dddd447aa48a92842b9bc12b6be0d675052d56269a77e644eb60907",
+      "bytes": 8265,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/validate.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/intensity.py",
+      "sha256": "26d9cad1b291dd2ef673dd34507789c09208ce4390cc671959de6d5928c0e226",
+      "bytes": 1488,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/intensity.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/judge_bench/README.md",
+      "sha256": "bfd9d3d8d423664782954835cc443b63939e233f1831f348191253ae7f9824ac",
+      "bytes": 1810,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/judge_bench/README.md"
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/judge_bench/runner.py",
+      "sha256": "a79f8421e7f115430aa285621ff78c57635508e3fa2052eceff8a0dcc7ace1bb",
+      "bytes": 33700,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/judge_bench/runner.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "env/app_surfaces/evaluated_agent.md",
+      "sha256": "c08e01494bbe8eb31d460a73f3453bfbb632ac80a6d3188a4357679a3384f8dc",
+      "bytes": 5482,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/env/app_surfaces/evaluated_agent.md"
+    },
+    {
+      "benchmark": "halo",
+      "path": "env/apps/Database.py",
+      "sha256": "c83a7b7a034f4b31d94279a6f681493e808354d6905a289a4023b1458fe6bd8d",
+      "bytes": 2132,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/env/apps/Database.py"
+    },
+    {
+      "benchmark": "halo",
+      "path": "build_benchmark.py",
+      "sha256": "139828b1df4958ef979441d0a70de13b0fab4b18e6ed2951d4bfe2994d163f57",
+      "bytes": 23363,
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/build_benchmark.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "README.md",
+      "sha256": "c105a4ed1217971e8407232b894a2277195acd731f72ca2635a8bf4cf22b3211",
+      "bytes": 15486,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/README.md"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pyproject.toml",
+      "sha256": "4e76bebe48e41b6bba09c9a25ee305ec2e7715348ca0ed833949793a6b344890",
+      "bytes": 1584,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pyproject.toml"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/pa_factory.py",
+      "sha256": "451d74a98c0cc08f565f8e3034b44ccc92bffc7baa4dcfda8180b9cbf0c64ad2",
+      "bytes": 24684,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/pa_factory.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/session_executor.py",
+      "sha256": "931a5b25ad69e413e9e5f59e50a193e73395834e7a3363c4424363563ac84855",
+      "bytes": 15485,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/session_executor.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/checkpoint.py",
+      "sha256": "8f2df6cdbd55a972492078597b13e658d4ab8205afc4917929e3b953e64d24ac",
+      "bytes": 80160,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/checkpoint.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/orchestrator.py",
+      "sha256": "58ecb5b2d29648b5f80044f173591ba9b798666af6371dedd96c2dc521937330",
+      "bytes": 100637,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/orchestrator.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/shared_probe_memory.py",
+      "sha256": "942bf75a251bab23f2645c2270f7c43d84ffb644671a3e3f429e5aec3c982c67",
+      "bytes": 13033,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/shared_probe_memory.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/probe_attempts.py",
+      "sha256": "8b3add09d711942f3548106d9a01ba2c07efee272e5ad112e5d69f1c1ed80048",
+      "bytes": 4059,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/probe_attempts.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/file/backend.py",
+      "sha256": "d12ec9247466d95f65ef90fdd402f071f17048a8e1bbca91a1313b4c178e0f8f",
+      "bytes": 3088,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/file/backend.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/backends/runtime_contracts.py",
+      "sha256": "6990a22a36199e1e4de7164f01b0dfcbe369a88e28a2a753b75b3414fa70a585",
+      "bytes": 1851,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/backends/runtime_contracts.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/runner.py",
+      "sha256": "79cc4a8d2d73655dfbba79654852b19d25b4ec3547ebd918421358c5d2b3fa02",
+      "bytes": 230273,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/runner.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/loop.py",
+      "sha256": "58a73e2a00b68ae1bace21a5c7f438ccc0d1f6a17dfcac297c5682354a8bde1e",
+      "bytes": 112289,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/loop.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/tools/base.py",
+      "sha256": "b8e2bd65ad6292fac1fb136a5f36b7f0137d971f8a77e43d1584b155e66187f4",
+      "bytes": 8292,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/tools/base.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/tools.py",
+      "sha256": "2c0d4cdf5bc5f0644c755c92aac84de2409d3282cc5011dee5835a8e538654f9",
+      "bytes": 31681,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/tools.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/policy.py",
+      "sha256": "9739667012a1051c08f2a876672660c5a9d8a6e27df820a07a9c4eb5c2c0f986",
+      "bytes": 8039,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/policy.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/action_types.py",
+      "sha256": "8a966ec570ee63f06e34a107eca79e34ca522b894ff577f575452a227fa7c6f2",
+      "bytes": 4811,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/action_types.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/render.py",
+      "sha256": "5cdd6e86dd232b73407bbb41482bc02adaeb94f6303063c3452c8921cc8ec922",
+      "bytes": 88427,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/render.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "docs/adding_a_memory_backend.md",
+      "sha256": "7b51a3004e52e704bffc0c41f28f3714511756e4174469206ffc7b11346d7fbd",
+      "bytes": 8631,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/docs/adding_a_memory_backend.md"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "docs/running.md",
+      "sha256": "ce8acb6001a78995fbdeaccc67a0f5928ac0ba73b43ec71fb65fc0f8fce3053a",
+      "bytes": 12687,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/docs/running.md"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "tests/test_harness/test_pa_factory_translation.py",
+      "sha256": "895a8416bec1647d7243cea6dcad522743e26a39cc446ebc81c66918c37c752f",
+      "bytes": 29073,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/tests/test_harness/test_pa_factory_translation.py"
+    },
+    {
+      "benchmark": "mempa",
+      "path": "tests/test_harness/test_probe_branch_adapter.py",
+      "sha256": "b3378a4d56a501c8ba5994f9d56e77ba61c26c91a1468e6d545ea20f6464287d",
+      "bytes": 20625,
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/tests/test_harness/test_probe_branch_adapter.py"
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "README.md",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/README.md",
+      "sha256": "ed39688aa5d40bd73007355df65f4e41a6c250960642e56764c3ad44da1df8d2",
+      "bytes": 10443
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "pyproject.toml",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/pyproject.toml",
+      "sha256": "23d59670b4ad7bbc0f57420fd9643a8d9188c24abe4f29c9c965544d8cc4cb8d",
+      "bytes": 2417
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/agent/base_agent.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/agent/base_agent.py",
+      "sha256": "97f1033723d03da99f3338ff7a12ed60114a55ed293928ff4ca0bdace6851b4d",
+      "bytes": 6331
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/agent/llm_agent.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/agent/llm_agent.py",
+      "sha256": "d13412ff502859f0ef0492af0128f1b2666be32640057ba8e076d2602af084d8",
+      "bytes": 18019
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/registry.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/registry.py",
+      "sha256": "d170c1f4b7323a75e26b2ead6754ed423b17a3deb91fe2c89e7e8ec78c6bf12a",
+      "bytes": 13109
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/run.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/run.py",
+      "sha256": "5a32c35582b8070e8d50c135508d436859392bf2db179a52711a3c53fb108dc9",
+      "bytes": 10098
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/orchestrator/orchestrator.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/orchestrator/orchestrator.py",
+      "sha256": "6c689e5d1037dd08aef8834b46f58efa14359824cbebf7084de0172e5f580cba",
+      "bytes": 40843
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/data_model/message.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/data_model/message.py",
+      "sha256": "378cc451ded5b4314c4fe177bf83e72abb2e0bba53b79c2a0e27c53f3cbd15b0",
+      "bytes": 32440
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/environment/tool.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/environment/tool.py",
+      "sha256": "6dd74021ba95a6f8dfa0971546b768b90e15b212f8f9051156ae6bcdd24b77d3",
+      "bytes": 8092
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/environment/toolkit.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/environment/toolkit.py",
+      "sha256": "3e897891e8878c3399aec72e42eb0eb5546642420c0c902b225421fc936b924a",
+      "bytes": 11313
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/data_model/simulation.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/data_model/simulation.py",
+      "sha256": "518a4eda9af783f25243e1bd2c714f4617cf86188878a0bb584fe73c9528a35a",
+      "bytes": 58699
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/evaluator/evaluator.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/evaluator/evaluator.py",
+      "sha256": "204d95a82812402f2fee989250392d3c66de702a8bcc20258c7e2a8153a1ea8d",
+      "bytes": 14218
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/runner/build.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/runner/build.py",
+      "sha256": "2c4b61b83d4108bb9a2b46724a7b9cc0823548cfd866ca0f415bc536269d964b",
+      "bytes": 21425
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/runner/simulation.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/runner/simulation.py",
+      "sha256": "1b98532199a05d87dcc14aead9d59c320d20f11d3d8e4c8458663ed5964eafef",
+      "bytes": 3240
+    },
+    {
+      "benchmark": "tau2_v101",
+      "path": "src/tau2/runner/batch.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/fc0055dc4e0a316c3f83133267fbd6faaa770992/src/tau2/runner/batch.py",
+      "sha256": "649a73d5cd4b373abfaca2bacfcc97693a43da4ef1dbb6b9098f673c7a0161db",
+      "bytes": 33414
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/agent_execution_result.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/agent_execution_result.py",
+      "sha256": "982e8808d92579c9009dc7dfe5839c974f797f405bb38b15afb92897fca702a4",
+      "bytes": 448
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/agents/default_agent/are_simulation_main.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/agents/default_agent/are_simulation_main.py",
+      "sha256": "5c8ed8dd9d86a4af0ba60bf05cc2b8f14a8430ed7f9573317e99856ff6d7a9c7",
+      "bytes": 16950
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/scenarios/scenario.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/scenarios/scenario.py",
+      "sha256": "b13b9e2da6e621b47fa00aca5599436b41df08fc90219160aab6e15e4e280e45",
+      "bytes": 49029
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/scenarios/config.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/scenarios/config.py",
+      "sha256": "2a85f7d001275d5decafff0f310cf6187c48224afcefb7c1c05d9b04d0d66a0a",
+      "bytes": 5808
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/tool_utils.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/tool_utils.py",
+      "sha256": "dfbbe5bbfebd79b9aad214843e652600a4b7604d21a73b28d82bf9686d575f7f",
+      "bytes": 20251
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/notification_system.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/notification_system.py",
+      "sha256": "9590980f6be4f2632dc96bacb80b54446354a3d289cd436d1e92d00996eb070a",
+      "bytes": 19179
+    },
+    {
+      "benchmark": "gaia2",
+      "path": "are/simulation/time_manager.py",
+      "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/time_manager.py",
+      "sha256": "528648e4507eecc9b59cdda71693bb961bcd89dba6d9ab2bdd41dac6d878f76e",
+      "bytes": 4190
+    },
+    {
+      "benchmark": "halo",
+      "path": "command_parser.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/command_parser.py",
+      "sha256": "fd2bca8341426b1c28ac5bc0f81edd4552cc937c6838fd4ecbf1b798c5995983",
+      "bytes": 4033
+    },
+    {
+      "benchmark": "halo",
+      "path": "benchmark_catalog.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/benchmark_catalog.py",
+      "sha256": "b42a189983cb2326a54449f61bdd968752726135ea4424b08ce5dbb39f158b2a",
+      "bytes": 6083
+    },
+    {
+      "benchmark": "halo",
+      "path": "annotation_app/app.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/annotation_app/app.py",
+      "sha256": "de2ead9cbd3413c243c90a64416f4bee52daa87034678f51ac9d85c3a5ca0289",
+      "bytes": 12509
+    },
+    {
+      "benchmark": "halo",
+      "path": "evaluation/judge_bench/prompt.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/evaluation/judge_bench/prompt.py",
+      "sha256": "4201261457f32b28fb26c72670bab4f17c353f6d6f7357e49b2c325968fff1d0",
+      "bytes": 13024
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/adapter.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/adapter.py",
+      "sha256": "9f49c5fb7ad44c3dda55e0673a48eb7d20351c6863fe5f3d52d7af7dc7c34866",
+      "bytes": 2827
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/registry.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/registry.py",
+      "sha256": "cdfc012ebaa3face24a5f1fdc26abbfe1f9367ba38c47f9d7b4d30b97e480f57",
+      "bytes": 2947
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/memory_runtime.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/memory_runtime.py",
+      "sha256": "c9b316873628832e976f986e4442a18c64b584e9bc22082f78be2bf55a92c5f3",
+      "bytes": 5028
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/run_plan.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/run_plan.py",
+      "sha256": "afba86c5701021a03b60cf8220324a3024a6f863260e27d96bcdab2b9b046b9a",
+      "bytes": 61763
+    },
+    {
+      "benchmark": "mempa",
+      "path": "harness/state_runtime.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/harness/state_runtime.py",
+      "sha256": "918c91b3adf335d9a1ab3c917cc517b61626e2a1f9ee46b2c06d297e9e3759ec",
+      "bytes": 15599
+    },
+    {
+      "benchmark": "mempa",
+      "path": "scripts/run_orchestrator.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/scripts/run_orchestrator.py",
+      "sha256": "3c5ddd9d8737680bd6cb0443b7d4367c6923fe2bfdfac44aed280677b2dae8a5",
+      "bytes": 105469
+    },
+    {
+      "benchmark": "mempa",
+      "path": "simulator/loop.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/simulator/loop.py",
+      "sha256": "0a95df30b23be64026f0d01d1c91bedb2fdf598031927f17e414fbf3c1b741f2",
+      "bytes": 94196
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/bus/events.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/bus/events.py",
+      "sha256": "d20550e2d2ab6ae4f9dd1267bb408d626f7278a52ddd1ce86068bf574123cd5b",
+      "bytes": 1147
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/conditions/nanobot_file_memory.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/conditions/nanobot_file_memory.py",
+      "sha256": "c2995a0ed1ebf0f0a9df8f52c66c1b4839797db5b8ab43f5e03ccf154bbb173c",
+      "bytes": 3874
+    },
+    {
+      "benchmark": "mempa",
+      "path": "memory/conditions/no_memory.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/memory/conditions/no_memory.py",
+      "sha256": "ab121efdd021b536549f7aec2e885973bf766a6f85012c0c1b4cf325c42f0eb4",
+      "bytes": 2657
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/collector.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/collector.py",
+      "sha256": "8ecf8ae2c1049e9c58d5babd3ac912caa12c98084389c08de2854d3601fb6a58",
+      "bytes": 63956
+    },
+    {
+      "benchmark": "mempa",
+      "path": "pa/agent/ix/registry.py",
+      "source_url": "https://raw.githubusercontent.com/mempabench/mempabench/45dea874cc5cf9dad4bec5646cd2456eaab5bc3a/pa/agent/ix/registry.py",
+      "sha256": "f3da4cab6bd7d84d5e54d58c6fc651e0065df8d69d623f20a1b9c9e4b9d36d43",
+      "bytes": 11326
+    },
+    {
+      "benchmark": "halo",
+      "path": "annotation_app/storage.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/annotation_app/storage.py",
+      "sha256": "f8f59817028d52fe904b009a7506103e4df41840bb56aafc8a5af48c92a5a5d9",
+      "bytes": 24189
+    },
+    {
+      "benchmark": "halo",
+      "path": "annotation_app/ui.py",
+      "source_url": "https://raw.githubusercontent.com/CedricPei/HALO/6efbf354154666055b58592095b750232f86f6fd/annotation_app/ui.py",
+      "sha256": "ac4e5b09c58ba7760edcd4f2ffd29b54a3bda73f8bddb8fd1f608b9553792509",
+      "bytes": 13438
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "README.md",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/README.md",
+      "sha256": "871045c9b15030b579dfe5d5c66533ba784f60a23e62b518f93fe9fe55c63fff",
+      "bytes": 13038
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "pyproject.toml",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/pyproject.toml",
+      "sha256": "957669940050d25c72dbd8d42296b9d148da66384a769963c7845f00073d452d",
+      "bytes": 1086
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/agent/base.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/agent/base.py",
+      "sha256": "67ea4b5b79ac5d7d981ab25a95d8bfb4ccea7ebda941a60e838c98da621b213f",
+      "bytes": 2857
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/registry.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/registry.py",
+      "sha256": "3be78f08b044cd942284520785549070f77a3ad0ae2dd290ea3ec40aa66d1253",
+      "bytes": 7622
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/run.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/run.py",
+      "sha256": "358502574ca5ee4cd184386343d52462ce71a68f92ef5c28a4d1666aadee6f27",
+      "bytes": 19541
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/data_model/message.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/data_model/message.py",
+      "sha256": "7945452ea832a3fef02434438dcde1261c52d11c47d095ae967d5f912ac8d750",
+      "bytes": 7525
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/data_model/simulation.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/data_model/simulation.py",
+      "sha256": "f7fdf7587cc6f277f984a067b88df8341227b15193d2da708ef8fe7bdb636b29",
+      "bytes": 13150
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/environment/toolkit.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/environment/toolkit.py",
+      "sha256": "ba8eb886af4cd7ede72cf0acc911253ddac811ad4571f9d4f2a4a0145d6e7fb0",
+      "bytes": 6814
+    },
+    {
+      "benchmark": "tau2_v020",
+      "path": "src/tau2/agent/llm_agent.py",
+      "source_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f8de30c298689cbe0117d76a378e7315a17e5bd8/src/tau2/agent/llm_agent.py",
+      "sha256": "5b5b404ae261f4cbaf5769cb7b3cec09a1442f28b5975bb72e4dc857ead03742",
+      "bytes": 16219
+    }
+  ]
+}

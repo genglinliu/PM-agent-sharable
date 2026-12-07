@@ -1,0 +1,13 @@
+{
+  "benchmark": "pibench",
+  "dataset_revision": "116ae739261d7e1ca048eb83bab4cf48db90f992",
+  "files": [
+    {
+      "benchmark": "pibench",
+      "path": "data/pibench/tasks.jsonl",
+      "url": "https://huggingface.co/datasets/zzzhr97/Pi-Bench/resolve/116ae739261d7e1ca048eb83bab4cf48db90f992/data/tasks.jsonl",
+      "sha256": "95807131f24d3aab380d2ebe606ba178f85eab66397fdd3e14de40c30ed4da49",
+      "bytes": 728245
+    }
+  ]
+}

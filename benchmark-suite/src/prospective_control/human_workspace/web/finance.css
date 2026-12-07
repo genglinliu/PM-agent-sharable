@@ -1,0 +1,47 @@
+/* Independent bank and brokerage views; charts use local SVG and real OHLCV. */
+#bankApp .finance-accounts{grid-template-columns:repeat(2,minmax(0,1fr))}
+#brokerageApp .finance-accounts{grid-template-columns:1fr}
+#bankApp .finance-forms{grid-template-columns:minmax(0,1fr)}
+#brokerageApp .finance-account{background:#f7faf8;border-color:#e8eeea;padding:18px 22px}
+#brokerageApp .finance-account strong{font-size:30px}
+#brokerageApp .finance-notice{font-size:11px;background:#f7faf8;border:0;color:#66736a;padding:10px 14px;margin-bottom:12px}
+#brokerageApp .finance-notice p{display:inline;margin-left:8px}
+#brokerageApp .primary{background:#00a86b;border-color:#00a86b;color:white}
+.market-workspace{margin:20px 0 10px;font-variant-numeric:tabular-nums}
+.market-layout{display:grid;grid-template-columns:minmax(0,1fr) 235px;gap:22px;padding:10px 22px 20px}
+.market-chart-panel{min-width:0;padding-top:8px}
+.market-instrument-heading{display:flex;gap:12px;align-items:center}
+.market-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#edf8f1;color:#00985c;font-weight:700;font-size:19px}
+.market-symbol{font-size:11px;font-weight:600;color:#7b8580;letter-spacing:.08em}
+.market-instrument-heading h2{font-size:20px;margin:3px 0 0;letter-spacing:-.5px}
+.market-main-price{font-size:40px;font-weight:650;letter-spacing:-1.5px;margin-top:22px;line-height:1.2}
+.market-price-date{font-size:11px;color:#7b8580;margin:8px 0 24px}
+.market-ranges{display:flex;align-items:center;gap:5px;margin-bottom:17px;flex-wrap:wrap}
+.market-ranges button{border:0;background:transparent;font-size:11px;font-weight:650;min-width:42px;min-height:38px;border-radius:8px;padding:8px}
+.market-ranges button.selected{background:#eaf8ef;color:#00864f}
+.market-chart-types{display:flex;align-items:center;gap:3px;border:1px solid #e5ebe7;border-radius:10px;padding:3px}
+.market-chart-types{margin-left:auto}
+.market-chart-types button{font-weight:500;min-height:32px}
+.market-period-change{font-size:12px;min-height:20px}
+.market-period-change span{color:#7b8580;font-size:10px}
+.market-up{color:#008f58!important}.market-down{color:#e1512f!important}
+.market-ohlc{font-size:10px;color:#6e7871;line-height:1.8;min-height:37px;margin:8px 0;overflow-wrap:anywhere}
+.market-canvas{min-height:330px}
+.market-canvas svg{display:block;width:100%;height:auto;touch-action:pan-y;outline-offset:3px}
+.market-chart-caption,.market-coverage{font-size:10px;color:#88928b;line-height:1.7}
+.market-coverage{margin-top:14px}
+.market-empty{color:#7b8580;font-size:12px;min-height:250px;display:grid;place-items:center}
+.market-watchlist{border-left:1px solid #edf0ee;padding-left:20px;min-width:0}
+.market-watchlist h3{font-size:11px;margin:18px 0 9px;letter-spacing:.02em}
+.market-watch-item{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;border:0;border-radius:9px;background:transparent;padding:12px 8px;text-align:left;min-height:60px}
+.market-watch-item:hover,.market-watch-item.selected{background:#f0f8f3}
+.market-watch-name,.market-watch-numbers{display:flex;flex-direction:column;gap:5px;min-width:0}
+.market-watch-name strong,.market-watch-numbers strong{font-size:11px;font-weight:650}
+.market-watch-name small{font-size:10px;color:#7b8580;max-width:115px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.market-watch-numbers{text-align:right;flex-shrink:0}.market-watch-numbers small{font-size:10px}
+.market-watchlist>a{display:block;font-size:10px;color:#7b8580;line-height:1.7;margin-top:16px;text-decoration:none}
+.market-source-status{display:flex;flex-direction:column;gap:6px;border-top:1px solid #edf0ee;padding:13px 22px;font-size:10px;color:#88928b;overflow-wrap:anywhere}
+@media(max-width:1100px){.market-layout{grid-template-columns:minmax(0,1fr)}.market-watchlist{border-left:0;border-top:1px solid #edf0ee;padding:8px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.market-watchlist h3,.market-watchlist>a{grid-column:1/-1}.market-watch-item{min-height:62px}}
+@media(max-width:700px){#bankApp .finance-accounts{grid-template-columns:1fr}.market-layout{padding:6px 14px 12px;gap:18px}.market-main-price{font-size:36px}.market-instrument-heading h2{font-size:19px}.market-watchlist{display:block}.market-watch-name small{max-width:180px}.market-watch-item{padding:12px}.market-source-status{padding:12px 14px}}
+
+.market-interval-label{font-size:10px;color:#7b8580;width:100%;padding:4px 8px}.market-ranges{margin-top:16px}
