@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "total_checkpoints": 1,
+  "terminal_checkpoints": 1,
+  "completed_checkpoints": 1,
+  "failed_checkpoints": 0,
+  "active_checkpoints": [],
+  "acceptable": 0,
+  "remaining_checkpoints": 0,
+  "updated_at_unix": 1796631576.2821918,
+  "elapsed_seconds": 13.17693750000035
+}

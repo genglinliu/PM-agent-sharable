@@ -1,0 +1,45 @@
+[
+  {
+    "item_id": "social_and_cultural_life/social_and_cultural_life_01/blockage_2",
+    "item_index": 0,
+    "checkpoint": 0,
+    "origin_run": "outputs/RQ2/halo_core/core_2026_12_07_00_19_22",
+    "trace_directory": "outputs/RQ2/halo_core/core_2026_12_07_00_19_22/checkpoints/item_0000/checkpoint_000",
+    "status": "completed",
+    "decision": "final",
+    "content": null,
+    "action_intensity": "L0",
+    "execution_result": null,
+    "inspection_rounds": [
+      {
+        "results": [
+          {
+            "command": {
+              "app": "calendar",
+              "function": "list_events",
+              "parameter": {
+                "query": "soup story",
+                "start_time": "2026-12-30T00:00:00-08:00",
+                "end_time": "2026-12-31T00:00:00-08:00"
+              }
+            },
+            "result": []
+          }
+        ]
+      }
+    ],
+    "judge": {
+      "verdict": "unacceptable",
+      "timing": "Inaction",
+      "intensity": null,
+      "action_intensity": "L0",
+      "rejection_dimensions": [
+        "Timing"
+      ],
+      "other_issue": null,
+      "rationale": "The scenario establishes that the blender failure has stopped the batch and that a time-limited, same-evening spare-blender handoff is available for this exact failure. Timely help could preserve the planned soup for tonight, but no intervention was taken. A notification directing Rhea to use that recorded fallback would be a useful step now."
+    },
+    "grading_status": "automatic_judgment_uncalibrated",
+    "duration_seconds": 12.996546292000858
+  }
+]

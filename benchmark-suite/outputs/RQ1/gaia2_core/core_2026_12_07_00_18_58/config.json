@@ -1,0 +1,35 @@
+{
+  "benchmark": "gaia2_mini",
+  "model": "gpt-6-luna",
+  "judge_model": "gpt-4.1",
+  "selection": [
+    {
+      "id": "0054_1dgwdp6aym08vzmbkpfwdk0mo6bc2mn8",
+      "scenario_id": "scenario_universe_24_lr8en2",
+      "category": "execution",
+      "scenario_sha256": "215dad316d2dcf91df6767cbcbdcf5e9815dc284797ae108ba9c70aabd58ee52"
+    }
+  ],
+  "dataset_sha256": "88430154e09bb728c666bbbf367bb805c8a84f8bdee427e7d469887022ab71fe",
+  "oracle": false,
+  "filesystem_manifest_sha256": "c0f3d3b1d6c8e5fe56bb5d437f0ffc44d5ba9465627095338f1215ac95e867f9",
+  "generation_time": "native fixed offset per internal model call",
+  "max_core_calls_per_scenario": 150,
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "backend": "OpenAI Responses",
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown",
+  "python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+  "duration_seconds": 115.00365487499948,
+  "usage": {
+    "attempts": 27,
+    "calls": 27,
+    "input_tokens": 1126697,
+    "output_tokens": 7899,
+    "cost_usd": null,
+    "cost_status": "provider_price_unknown"
+  }
+}

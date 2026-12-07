@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "tasks": [
+    {
+      "task_id": "researcher_task_012",
+      "status": "SUCCESS",
+      "turns": 5,
+      "error": null
+    }
+  ]
+}

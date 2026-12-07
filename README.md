@@ -5,6 +5,8 @@ project root. Python 3.11 and uv are required for the core and bundled benchmark
 
 ## Collect trajectories across ten benchmarks
 
+Use the [trajectory collection handoff](benchmark-suite/docs/trajectory_collection/README.md) to set up the gym, inspect ten GPT-6 Luna examples, and prepare the Claude collection. VibeLifeBench is reserved for evaluation.
+
 The [standalone benchmark suite](benchmark-suite/README.md) provides the native rollout runners and preserves the original ARE gym entry point. Preview the configured candidate order without calling a model.
 
 ```bash

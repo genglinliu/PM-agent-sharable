@@ -1,0 +1,17 @@
+{
+  "user": {
+    "units": "user",
+    "complete_trial_groups": 1,
+    "expected_users": 1,
+    "avg_at_n": 0.0,
+    "pass_at_n": 0.0,
+    "pass_hat_n": 0.0,
+    "n": 1,
+    "missing_user_trials": "excluded_from_complete_groups_and_reported_in_coverage"
+  },
+  "subtask": null,
+  "subtask_missing_trial_policy": "Pinned native helper fills missing trials with zero for observed user/subtask units; unobserved users remain absent",
+  "expected_subtask_units": 1,
+  "source": "pinned vita.metrics.agent_metrics",
+  "coverage_complete": true
+}

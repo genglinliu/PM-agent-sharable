@@ -1,0 +1,32 @@
+{
+  "benchmark": "pi-bench",
+  "model": "gpt-6-luna",
+  "native_user_and_judge": "gpt-4.1",
+  "user": "researcher",
+  "tasks": [
+    "researcher_task_012"
+  ],
+  "image": "zzzhr97/pi-bench@sha256:3bdb960745315514150e97e7e867110ed797a51e3ae1abec94634e473ee8e41a",
+  "max_core_calls": 300,
+  "max_user_turns": 30,
+  "context_budget_tokens": 64000,
+  "tool_runtime": "native_nanobot_tools_and_AppWorld_MCP",
+  "web_search": "native_BRAVE_API_KEY_absent; public_web_fetch_available",
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "backend": "OpenAI Responses",
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown",
+  "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+  "duration_seconds": 246.51915925000503,
+  "usage": {
+    "attempts": 26,
+    "calls": 26,
+    "input_tokens": 524759,
+    "output_tokens": 3715,
+    "cost_usd": null,
+    "cost_status": "provider_price_unknown"
+  }
+}

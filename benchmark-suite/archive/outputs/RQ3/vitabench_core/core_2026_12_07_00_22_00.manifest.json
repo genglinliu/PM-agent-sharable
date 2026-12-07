@@ -1,0 +1,165 @@
+{
+  "format": "evidence_tar_v1",
+  "created_at": "2026-12-07T00:23:22.325964-08:00",
+  "reason": "Keep results/configuration visible; preserve full trajectories and provenance in one verified bundle",
+  "archive": "archive/outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00.tar.gz",
+  "archive_sha256": "d3189d3e4d6fe4a3dba69c55be2cee3da3fa4c5f6cd8e2b29d047ccd7c2f9f6b",
+  "files": {
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/selected_tasks.json": {
+      "sha256": "16835025769cf2c659689e7b41887703cee67c07edb328c4ca7a1077106b47ad",
+      "bytes": 259494,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/summary.json": {
+      "sha256": "5f8a835ca07cdb2e22e200c237a1a912d88ae05e4d29e06edc76064f91a60d23",
+      "bytes": 482,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/dependencies.json": {
+      "sha256": "1062dfa12c79b3f48b03c449d5e34dec2db26f9c1a6c18c27a3cf914594e49a8",
+      "bytes": 4760,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/usage.json": {
+      "sha256": "801edb8d3e531af02080a44da0488e5ba346406b4f68ec06fc24b853bdcac0a4",
+      "bytes": 150,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/scores.json": {
+      "sha256": "69a1a80cf861fb6d5eb056964893f44bbcd9163eb51a603d38dcc1c5c6a969ac",
+      "bytes": 92276,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/config.json": {
+      "sha256": "d308cb747ba22ff6dd3b2f3704bd36a9e6ca638eb98c99eef0c217ac33ddcbf6",
+      "bytes": 1742,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/native_metrics.json": {
+      "sha256": "269ad39c32deea06cdfea97e0b4ff1e1fce5bd5cd0f1048a202b77ffe360a706",
+      "bytes": 541,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/result.json": {
+      "sha256": "c915740e9610cbd3f2968d8ffa1b52a8e040b5409a5bf3575d6664d3a682309f",
+      "bytes": 92048,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/subtask_000_reward.json": {
+      "sha256": "e56420a14823ef2926395408ffca3f01ee76a7b93022eb7c8b3a71a8407905ca",
+      "bytes": 90951,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/worker.log": {
+      "sha256": "c5fc36c44a41d596b874460f1f8cee78bfa6236fc47e6851bccbba55b820c416",
+      "bytes": 205,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/native.log": {
+      "sha256": "951ed3d74f1186b4bdb5cd3908f7651a54ddec19d78a9a06ac2f5fb4b35e91d9",
+      "bytes": 111558,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/worker_spec.json": {
+      "sha256": "9bb345da7bd88352f73c387c07f865c9c6bb0ce5bae8242bff9f2775f612b9b9",
+      "bytes": 759,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/progress.json": {
+      "sha256": "3463ecdb615f28513f5b62e06eaeca3ee8363b69c3b4a0b405e574c29f38d131",
+      "bytes": 321,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/subtask_000_trajectory.json": {
+      "sha256": "c1f4eccaa4fda1ff25751b09bfc57f0cc9824bb9ab023a788c82c6e5581a9514",
+      "bytes": 60707,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/simulation.json": {
+      "sha256": "a888ff2de34108642799a50b4f19686200aa4aa6dc2ef39f40148e7ae45602f5",
+      "bytes": 61358,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/native_models.jsonl": {
+      "sha256": "8755332df6cbd820f87904e7b046a03ab7adaff72fecae425a81237bf72b4521",
+      "bytes": 105602,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/checkpoint.json": {
+      "sha256": "306ee519097bb12dec8c618019d310968b270e356c3fa14be1238d51d96db7a9",
+      "bytes": 34170,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/owner.json": {
+      "sha256": "833accafa589539524a9d96e9562b1355daf4f719d53c13ac827aaf37ac5ae5c",
+      "bytes": 118,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/owner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/audit.jsonl": {
+      "sha256": "b4be5fb1bc26c45bbfe883cc436352ad10cae4f9c54de5128f64530a81ac7eb2",
+      "bytes": 5104631,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/workspace/memory/INDEX.md": {
+      "sha256": "2fb78d572c068f62f537d2369c9542df66600a83ef488dfe9518863523cac0b7",
+      "bytes": 197,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/workspace/memory/user.md": {
+      "sha256": "23fadec291350517ee6b71f5eb580740bad9db68c20fa11e0349814be26a78c7",
+      "bytes": 1950,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/progress.json": {
+      "sha256": "5f8a835ca07cdb2e22e200c237a1a912d88ae05e4d29e06edc76064f91a60d23",
+      "bytes": 482,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/source_versions.json": {
+      "sha256": "fc89e4e034b23b6011771559d9c37b47e427eb7d5f2166c8900586dd165d0ab3",
+      "bytes": 36671,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/source_snapshot.json": {
+      "sha256": "638b6e0dd47e0b3b1e3c919466ae809bad4d24b20f39eaf855b942977c9186a5",
+      "bytes": 37517,
+      "mode": 420,
+      "relocated": false
+    }
+  }
+}

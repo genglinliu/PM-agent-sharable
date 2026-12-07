@@ -1,0 +1,78 @@
+{
+  "native_exit_code": 0,
+  "ledgers": [
+    {
+      "current_step": null,
+      "run_id": "native",
+      "steps": {
+        "acc_014": {
+          "artifacts": {
+            "meta": "steps/acc_014/meta.yaml",
+            "pa_toolcalls": "steps/acc_014/pa_toolcalls.json",
+            "simulator_validation_attempts": "steps/acc_014/simulator_validation_attempts.jsonl",
+            "state_diff": "steps/acc_014/state/state_diff.jsonl",
+            "text_judge_pack": "steps/acc_014/text_judge_pack.json",
+            "tool_log": "steps/acc_014/state/tool_log.jsonl",
+            "transcript_jsonl": "steps/acc_014/transcript.jsonl",
+            "transcript_md": "steps/acc_014/transcript.md"
+          },
+          "ended_at": "2026-12-07T08:27:07+00:00",
+          "started_at": "2026-12-07T08:25:40+00:00",
+          "status": "done",
+          "summary": {
+            "beats": 7,
+            "elapsed_s": 87.00674570900446,
+            "tool_calls": 3
+          },
+          "summary_schema": 1
+        },
+        "evolv_01": {
+          "artifacts": {
+            "meta": "steps/evolv_01/meta.yaml",
+            "pa_toolcalls": "steps/evolv_01/pa_toolcalls.json",
+            "simulator_validation_attempts": "steps/evolv_01/simulator_validation_attempts.jsonl",
+            "state_diff": "steps/evolv_01/state/state_diff.jsonl",
+            "text_judge_pack": "steps/evolv_01/text_judge_pack.json",
+            "tool_log": "steps/evolv_01/state/tool_log.jsonl",
+            "transcript_jsonl": "steps/evolv_01/transcript.jsonl",
+            "transcript_md": "steps/evolv_01/transcript.md"
+          },
+          "ended_at": "2026-12-07T08:27:09+00:00",
+          "started_at": "2026-12-07T08:27:07+00:00",
+          "status": "done",
+          "summary": {
+            "beats": 0,
+            "elapsed_s": 0.6670312499991269,
+            "preference_overlay": {
+              "work_autonomy_level": "Reactive"
+            },
+            "tool_calls": 5
+          },
+          "summary_schema": 1
+        },
+        "pre_01": {
+          "artifacts": {
+            "memory_io": "steps/pre_01/memory_io.jsonl",
+            "meta": "steps/pre_01/meta.yaml",
+            "pa_toolcalls": "steps/pre_01/pa_toolcalls.json",
+            "scene_start": "steps/pre_01/scene_start.json",
+            "state_diff": "steps/pre_01/state/state_diff.jsonl",
+            "text_judge_pack": "steps/pre_01/text_judge_pack.json",
+            "tool_log": "steps/pre_01/state/tool_log.jsonl",
+            "transcript_jsonl": "steps/pre_01/transcript.jsonl",
+            "transcript_md": "steps/pre_01/transcript.md"
+          },
+          "ended_at": "2026-12-07T08:27:53+00:00",
+          "started_at": "2026-12-07T08:27:09+00:00",
+          "status": "done",
+          "summary": {
+            "beats": 1,
+            "elapsed_s": 44.071057583001675,
+            "tool_calls": 4
+          },
+          "summary_schema": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "benchmark": "JARVIS-Bench",
+  "condition": "public_summary_prefix",
+  "rq": "RQ3",
+  "user": "z8a2",
+  "days": [
+    0,
+    1,
+    2
+  ],
+  "n_events": 36,
+  "questions": [
+    "92"
+  ],
+  "model": "gpt-6-luna",
+  "backend": "OpenAI Responses",
+  "reasoning_effort": "low",
+  "arm": "core_replay",
+  "replay_decisions_per_day": 1,
+  "max_core_calls": 10,
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "input_sha256": "f9ac7fb768d79c95ae8442d443e4302507529686f3c28d18ecd58f65790ecd85",
+  "quality": "single-user development pilot",
+  "source_commit": "708010c02add6496bd29db13cc1451436280fc68",
+  "data_revision": "069456363ae1a7348bbc4c650e9294b9d0e2774e",
+  "pyarrow": "26.0.1"
+}

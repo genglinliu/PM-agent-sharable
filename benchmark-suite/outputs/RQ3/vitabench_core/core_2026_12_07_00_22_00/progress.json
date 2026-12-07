@@ -1,0 +1,16 @@
+{
+  "episodes_expected": 1,
+  "episodes_recorded": 1,
+  "episodes_completed": 1,
+  "episodes_failed": 0,
+  "episodes_interrupted": 0,
+  "episodes_blocked": 0,
+  "subtasks_scored": 1,
+  "native_mean_user_reward": 0.0,
+  "coverage_complete": true,
+  "meaning": "Native rewards over completed user trials; failed/unstarted trials remain explicit, no imputed reward",
+  "status": "completed",
+  "workers_running": 0,
+  "pending": 0,
+  "updated_at": "2026-12-07T08:23:21.841761+00:00"
+}

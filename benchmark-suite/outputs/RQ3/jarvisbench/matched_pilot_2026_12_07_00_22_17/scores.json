@@ -1,0 +1,17 @@
+{
+  "core_replay": {
+    "status": "scored",
+    "n_questions": 1,
+    "n_answered": 1,
+    "n_correct": 1,
+    "items": [
+      {
+        "question": "92",
+        "domain": "Cross-Domain",
+        "predicted": "C",
+        "expected": "C",
+        "correct": true
+      }
+    ]
+  }
+}

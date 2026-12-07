@@ -1,0 +1,28 @@
+{
+  "run": {
+    "status": "COMPLETED",
+    "tasks": [
+      {
+        "task_id": "researcher_task_012",
+        "status": "SUCCESS",
+        "turns": 5,
+        "error": null
+      }
+    ]
+  },
+  "evaluation": {
+    "model_id": "gpt-6-luna",
+    "user_id": "researcher",
+    "scoring": "both",
+    "output_dir": "/Users/genglinliu/Documents/GitHub/personal-agent-prospective-control/outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher",
+    "tasks_built": 1,
+    "users_covered": 1,
+    "checklist_evaluated_tasks": 1,
+    "proactiveness_evaluated_tasks": 1,
+    "overall_average_score": 0.0,
+    "overall_proactiveness_average_score": 0.5,
+    "score_paths": [
+      "/Users/genglinliu/Documents/GitHub/personal-agent-prospective-control/outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/results/20261207_002338_result.json"
+    ]
+  }
+}

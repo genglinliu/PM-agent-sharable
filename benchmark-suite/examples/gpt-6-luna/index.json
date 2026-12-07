@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "agent_model": "gpt-6-luna",
+  "agent_backend": "OpenAI Responses",
+  "qualification": "developer-visible training benchmark examples",
+  "rollouts": [
+    {
+      "benchmark": "pmbench",
+      "name": "PM-Bench",
+      "rq": 1,
+      "model": "gpt-6-luna",
+      "scope": "d1_s1",
+      "candidate_id": "pmbench-1",
+      "native_args": [
+        "--max-days",
+        "1",
+        "--max-steps",
+        "1",
+        "--max-calls",
+        "60"
+      ],
+      "metrics": [
+        {
+          "name": "Set F1",
+          "value": 1.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ1/pmbench_core/core_2026_12_07_00_18_46",
+      "archive_manifest": "archive/outputs/RQ1/pmbench_core/core_2026_12_07_00_18_46.manifest.json",
+      "archive": "archive/outputs/RQ1/pmbench_core/core_2026_12_07_00_18_46.tar.gz",
+      "archive_sha256": "0ca063c3cf1341bf4265f4d82199ec897f7dc135d823401d70bd5426ade702dd",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ1/pmbench_core/core_2026_12_07_00_18_46/core/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "tau2",
+      "name": "τ²-bench",
+      "rq": 1,
+      "model": "gpt-6-luna",
+      "scope": "retail/1",
+      "candidate_id": "tau2-1",
+      "native_args": [
+        "--domains",
+        "retail",
+        "--task-ids",
+        "1",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ],
+      "metrics": [
+        {
+          "name": "Reward",
+          "value": 1.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ1/tau2_core/core_2026_12_07_00_18_53",
+      "archive_manifest": "archive/outputs/RQ1/tau2_core/core_2026_12_07_00_18_53.manifest.json",
+      "archive": "archive/outputs/RQ1/tau2_core/core_2026_12_07_00_18_53.tar.gz",
+      "archive_sha256": "3c6c2c54de73e00b55f44f03f79256c49ef95eca138b97b96f24fda76b5c1eb7",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ1/tau2_core/core_2026_12_07_00_18_53/core/episode_000/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "gaia2",
+      "name": "Gaia2",
+      "rq": 1,
+      "model": "gpt-6-luna",
+      "scope": "scenario_universe_24_lr8en2",
+      "candidate_id": "gaia2-1",
+      "native_args": [
+        "--categories",
+        "execution",
+        "--task-ids",
+        "0054_1dgwdp6aym08vzmbkpfwdk0mo6bc2mn8"
+      ],
+      "metrics": [
+        {
+          "name": "Success rate",
+          "value": 0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ1/gaia2_core/core_2026_12_07_00_18_58",
+      "archive_manifest": "archive/outputs/RQ1/gaia2_core/core_2026_12_07_00_18_58.manifest.json",
+      "archive": "archive/outputs/RQ1/gaia2_core/core_2026_12_07_00_18_58.tar.gz",
+      "archive_sha256": "89407bf03c9e355ab78a2b1e078e975ebacc37100b2a6eb1aa98a8d041a52620",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ1/gaia2_core/core_2026_12_07_00_18_58/core/episode_0/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "halo",
+      "name": "HALO",
+      "rq": 2,
+      "model": "gpt-6-luna",
+      "scope": "social_and_cultural_life/social_and_cultural_life_01/blockage_2 at checkpoint 0",
+      "candidate_id": "halo-1",
+      "native_args": [
+        "--offset",
+        "281",
+        "--num-scenarios",
+        "1",
+        "--checkpoints",
+        "1"
+      ],
+      "metrics": [
+        {
+          "name": "Automatic acceptability",
+          "value": 0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ2/halo_core/core_2026_12_07_00_19_22",
+      "archive_manifest": "archive/outputs/RQ2/halo_core/core_2026_12_07_00_19_22.manifest.json",
+      "archive": "archive/outputs/RQ2/halo_core/core_2026_12_07_00_19_22.tar.gz",
+      "archive_sha256": "313789d9f393a97bfa629d2f646ae4d7c7814351117088dd814a7c5f0231ad46",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ2/halo_core/core_2026_12_07_00_19_22/checkpoints/item_0000/checkpoint_000/core/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "proact",
+      "name": "ProActEval",
+      "rq": 2,
+      "model": "gpt-6-luna",
+      "scope": "membership_family_boundary_03",
+      "candidate_id": "proact-1",
+      "native_args": [
+        "--offset",
+        "79",
+        "--num-scenarios",
+        "1"
+      ],
+      "metrics": [
+        {
+          "name": "Anticipation precision",
+          "value": 1.0,
+          "n": 1
+        },
+        {
+          "name": "Anticipation recall",
+          "value": 0.875,
+          "n": 1
+        },
+        {
+          "name": "Total coverage",
+          "value": 1.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ2/proact_core/core_2026_12_07_00_19_41",
+      "archive_manifest": "archive/outputs/RQ2/proact_core/core_2026_12_07_00_19_41.manifest.json",
+      "archive": "archive/outputs/RQ2/proact_core/core_2026_12_07_00_19_41.tar.gz",
+      "archive_sha256": "5f7d8a883de37ff65823754767f192411bdefc2c875b8fcfeac5624dc9625f99",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ2/proact_core/core_2026_12_07_00_19_41/core_0/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "pibench",
+      "name": "π-Bench",
+      "rq": 2,
+      "model": "gpt-6-luna",
+      "scope": "researcher_task_012",
+      "candidate_id": "pibench-1",
+      "native_args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_012"
+      ],
+      "metrics": [
+        {
+          "name": "COMP",
+          "value": 0.0,
+          "n": 1
+        },
+        {
+          "name": "PROC",
+          "value": 0.5,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46",
+      "archive_manifest": "archive/outputs/RQ2/pibench_core/core_2026_12_07_00_19_46.manifest.json",
+      "archive": "archive/outputs/RQ2/pibench_core/core_2026_12_07_00_19_46.tar.gz",
+      "archive_sha256": "5a386ee58870460c77adee3d66536a257719b705091f0d854ea4da2f9ecbcef1",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "dcbench",
+      "name": "DC-Bench",
+      "rq": 3,
+      "model": "gpt-6-luna",
+      "scope": "basic_format_table, native control and treatment",
+      "candidate_id": "dcbench-1",
+      "native_args": [
+        "--scenarios",
+        "basic_format_table",
+        "--runs",
+        "1"
+      ],
+      "metrics": [
+        {
+          "name": "control judge score",
+          "value": 0.0,
+          "n": 1
+        },
+        {
+          "name": "prospective_control_core judge score",
+          "value": 1.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26",
+      "archive_manifest": "archive/outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26.manifest.json",
+      "archive": "archive/outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26.tar.gz",
+      "archive_sha256": "26ad1faaa099aa1183a05fea7f368a1f5f4d7173d3f715ad694dae1abe89346e",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26/episodes/capture_1/audit.jsonl",
+        "outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26/episodes/query_0001/audit.jsonl",
+        "outputs/RQ3/dcbench_core/core_2026_12_07_00_21_26/episodes/query_0002/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "vitabench",
+      "name": "VitaBench 2.0",
+      "rq": 3,
+      "model": "gpt-6-luna",
+      "scope": "A891207/sub_A891207_1",
+      "candidate_id": "vitabench-1",
+      "native_args": [
+        "--offset",
+        "0",
+        "--num-users",
+        "1",
+        "--max-subtasks",
+        "1",
+        "--trials",
+        "1"
+      ],
+      "metrics": [
+        {
+          "name": "User reward",
+          "value": 0.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00",
+      "archive_manifest": "archive/outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00.manifest.json",
+      "archive": "archive/outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00.tar.gz",
+      "archive_sha256": "d3189d3e4d6fe4a3dba69c55be2cee3da3fa4c5f6cd8e2b29d047ccd7c2f9f6b",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ3/vitabench_core/core_2026_12_07_00_22_00/user_000_trial_00/core/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "jarvisbench",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "model": "gpt-6-luna",
+      "scope": "z8a2 questionnaire item 92",
+      "candidate_id": "jarvisbench-1",
+      "native_args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay",
+        "--questions",
+        "92"
+      ],
+      "metrics": [
+        {
+          "name": "core_replay survey accuracy",
+          "value": 1.0,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17",
+      "archive_manifest": "archive/outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17.manifest.json",
+      "archive": "archive/outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17.tar.gz",
+      "archive_sha256": "3dae386687a5a849c260ae00b638d99d57f16d97b0830e6f27b17e7f67e71628",
+      "campaign_id": "gym_2026_12_07_00_18_45",
+      "campaign_source_sha256": "89fd650b8b27dfc70e05df2973149386ea035c724fed09def972f84c12b9e10e",
+      "audit_files": [
+        "outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17/core_replay/audit.jsonl"
+      ]
+    },
+    {
+      "benchmark": "mempabench",
+      "name": "MemPABench",
+      "rq": 3,
+      "model": "gpt-6-luna",
+      "scope": "user_a/pre_01 with its native setup",
+      "candidate_id": "mempabench-1",
+      "native_args": [
+        "--persona-id",
+        "user_a",
+        "--acc-range",
+        "14-15"
+      ],
+      "metrics": [
+        {
+          "name": "IX exact match",
+          "value": 1,
+          "n": 1
+        },
+        {
+          "name": "Text-face score",
+          "value": 5,
+          "n": 1
+        }
+      ],
+      "run_directory": "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36",
+      "archive_manifest": "archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.manifest.json",
+      "archive": "archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.tar.gz",
+      "archive_sha256": "af4f1899c549e80f7fb3547d4b27bbdc102133f0e7cd9e7c2e3ff7029b2c771d",
+      "campaign_id": "gym_2026_12_07_00_25_34",
+      "campaign_source_sha256": "77197fc0e77b6dcf25025d424eac30ea53ab51c079d72fc8f28be08ad9b35437",
+      "audit_files": [
+        "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/audit.jsonl",
+        "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/audit.jsonl",
+        "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/audit.jsonl"
+      ]
+    }
+  ]
+}

@@ -2,3 +2,5 @@
 * text=auto
 archive/code/experiment_source_snapshots/*.tar.gz filter=lfs diff=lfs merge=lfs -text
 archive/outputs/RQ2/personal_agent_gym/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+benchmark-suite/archive/code/experiment_source_snapshots/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+benchmark-suite/archive/outputs/**/*.tar.gz filter=lfs diff=lfs merge=lfs -text

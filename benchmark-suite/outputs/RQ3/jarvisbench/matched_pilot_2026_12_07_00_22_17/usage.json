@@ -1,0 +1,8 @@
+{
+  "core_replay": {
+    "responses": 4,
+    "input_tokens": 27093,
+    "output_tokens": 250,
+    "cached_input_tokens": 13227
+  }
+}
