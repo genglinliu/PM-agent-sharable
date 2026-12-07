@@ -1,0 +1,54 @@
+{
+  "clock": 1796634000.0,
+  "mail": {
+    "user_email": "user@gym.example",
+    "view_limit": 5,
+    "folders": {
+      "INBOX": {
+        "folder_name": "INBOX",
+        "emails": []
+      },
+      "SENT": {
+        "folder_name": "SENT",
+        "emails": []
+      },
+      "DRAFT": {
+        "folder_name": "DRAFT",
+        "emails": []
+      },
+      "TRASH": {
+        "folder_name": "TRASH",
+        "emails": []
+      }
+    }
+  },
+  "calendar": {
+    "events": {
+      "workshop": {
+        "event_id": "workshop",
+        "title": "Volunteer Orientation",
+        "start_datetime": 1797066000.0,
+        "end_datetime": 1797069600.0,
+        "tag": null,
+        "description": "Main event",
+        "location": "Cedar Room",
+        "attendees": [],
+        "start_strftime": "Saturday, 2026-12-12 09:00:00",
+        "end_strftime": "Saturday, 2026-12-12 10:00:00"
+      },
+      "setup": {
+        "event_id": "setup",
+        "title": "Volunteer Orientation — setup",
+        "start_datetime": 1797064200.0,
+        "end_datetime": 1797066000.0,
+        "tag": null,
+        "description": "Setup for the main event",
+        "location": "Cedar Room",
+        "attendees": [],
+        "start_strftime": "Saturday, 2026-12-12 08:30:00",
+        "end_strftime": "Saturday, 2026-12-12 09:00:00"
+      }
+    }
+  },
+  "messages": []
+}

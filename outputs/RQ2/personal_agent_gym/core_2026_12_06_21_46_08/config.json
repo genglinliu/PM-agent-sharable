@@ -1,0 +1,36 @@
+{
+  "experiment": "training_gym_venue_change_v1",
+  "seed": 12,
+  "model": "gpt-6-luna",
+  "branches": [
+    "confirmed",
+    "tentative"
+  ],
+  "scenario_sha256": "a7bfd752255a04869534061d0245d2d761f6984d9fd44f5501cf95b4367e38ae",
+  "template_version": 1,
+  "dataset_status": "unreviewed_development_rollouts",
+  "simulator": "ARE CalendarApp and EmailClientApp",
+  "simulated_user": "deterministic feedback conditional on actual calendar state",
+  "clock": "seeded synthetic UTC, advanced by runner",
+  "turn_decisions": 6,
+  "feedback_decisions": 2,
+  "simulation_scope": "public_synthetic_development",
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "backend": "OpenAI Responses",
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown",
+  "python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+  "shared_world_sha256": "2c2838a1ecbbd0b8c8151a27db2423844d8257d9ccec4295edc9406e322c6680",
+  "duration_seconds": 21.51310504200228,
+  "usage": {
+    "attempts": 11,
+    "calls": 11,
+    "input_tokens": 58440,
+    "output_tokens": 3118,
+    "cost_usd": null,
+    "cost_status": "provider_price_unknown"
+  }
+}

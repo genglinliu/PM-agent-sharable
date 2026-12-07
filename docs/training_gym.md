@@ -40,3 +40,5 @@ verified archive referenced by `artifacts.json`. Restore after `git lfs pull`.
 python3 experiments/RQ2/manage_artifacts.py verify --manifest <manifest-path>
 python3 experiments/RQ2/manage_artifacts.py restore --manifest <manifest-path> --destination /tmp/gym-evidence
 ```
+
+See the [12-trajectory GPT-6 Luna smoke report](analysis/2026_12_06/training_gym_gpt_6_luna.md).

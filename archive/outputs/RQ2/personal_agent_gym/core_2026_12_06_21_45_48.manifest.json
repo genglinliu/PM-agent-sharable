@@ -1,0 +1,171 @@
+{
+  "format": "evidence_tar_v1",
+  "created_at": "2026-12-06T21:46:07.025263-08:00",
+  "reason": "Keep results/configuration visible; preserve full trajectories and provenance in one verified bundle",
+  "archive": "archive/outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48.tar.gz",
+  "archive_sha256": "9517661c21846392c62c5ef848eacfeb8d7ed023ba6d2de6dcdf24122c5dc99f",
+  "files": {
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/confirmed/checkpoint.json": {
+      "sha256": "180ca390c86ad53e5de105bcde8af676014aab11a975a9ad4048c5a4f69f71f1",
+      "bytes": 9552,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/confirmed/audit.jsonl": {
+      "sha256": "868335ccfdad0c5a467b3a9510b976f63ebd35fe3a79cc52cc63449029bca52d",
+      "bytes": 291170,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/confirmed/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/confirmed/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/confirmed/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/trajectories.json": {
+      "sha256": "fe2d50b63163a150e01bd0f296449ec33f63da182800cd6659de7a9eb7918a14",
+      "bytes": 8168,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/dependencies.json": {
+      "sha256": "f59c5211dbeab76654e4b511e64825f57db4d87e648bbee53536c4b671fc26e3",
+      "bytes": 5505,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/usage.json": {
+      "sha256": "24d1cf1ef030c82aa21ec351ecd5050ff183b6bbbe16e0258d346ac9dfb5c51e",
+      "bytes": 149,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/scores.json": {
+      "sha256": "2b5f6bceaa1863397645959f8018a3306bc0afdd21ec25e7301e8888e4adde87",
+      "bytes": 3507,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/report.md": {
+      "sha256": "893273944341fbd57aa0591e776ef19003216a53cc4659ec64f85452194dffb5",
+      "bytes": 4294,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/config.json": {
+      "sha256": "6efa5e7ca935785802e13cb4b5a67f6717ea10eeaa88db395fca5c42dbb5861d",
+      "bytes": 1254,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/native_source_snapshot.json": {
+      "sha256": "d5d5fcc8b1f00a1c8f0f6eda705b746e5348998de72920e39f4b0651adbeaa0e",
+      "bytes": 679,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared/checkpoint.json": {
+      "sha256": "28929f745b35349082b5dbfb80232a82442b8cbf7ce4b3d0ca9fddd819ad2993",
+      "bytes": 3064,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared/audit.jsonl": {
+      "sha256": "a3441a2bb9e54b222f4b80a36f674fad396a92ed55d322907cdeb2a6d34a9434",
+      "bytes": 4925,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/tentative/checkpoint.json": {
+      "sha256": "f26b098dda7e05574f53abcfed3b43e1a1b73e252ebf8bfc08c6e3a830c24a85",
+      "bytes": 14326,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/tentative/audit.jsonl": {
+      "sha256": "4709d5e1c67a3edd5c45169d363a2df669eda33ad742e4fe1edbda35fd46445f",
+      "bytes": 430132,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/tentative/workspace/memory/INDEX.md": {
+      "sha256": "8d7209d7cf06768fcd2b83a0cc1bab4e888d6f2237b1a562159cb028aea323b8",
+      "bytes": 207,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/tentative/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/tentative/workspace/memory/intentions.md": {
+      "sha256": "df2202f1cf098405be8a459a96564c766c4c4982225477a2b074bd8f85dd5286",
+      "bytes": 1322,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/scenario.json": {
+      "sha256": "cd50504c89276febd7e94f520df472eec2b73bcb4c19f71dc4974f48b271e20c",
+      "bytes": 1081,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/decision_examples.json": {
+      "sha256": "bcb678fa2872e66c10ba192c36881115697300354993e48d8a06695226b601a5",
+      "bytes": 570133,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/source_versions.json": {
+      "sha256": "62f3b35314e8746c7ec8b636f6680a580dd54c4a9823ccc4c11fe52bf371b5f4",
+      "bytes": 8664,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/source_snapshot.json": {
+      "sha256": "eb4cb31d269211beae7066e57446915577384c55f73e1cfbd2dd45b9a96d5098",
+      "bytes": 9068,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/personal_agent_gym/core_2026_12_06_21_45_48/shared_world.json": {
+      "sha256": "cb68742fc3cfb527dac81641737baaf6f22918c25b2f4061e1f6d85e18475060",
+      "bytes": 1358,
+      "mode": 420,
+      "relocated": false
+    }
+  }
+}

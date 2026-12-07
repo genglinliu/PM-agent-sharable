@@ -1,0 +1,54 @@
+{
+  "clock": 1796634000.0,
+  "mail": {
+    "user_email": "user@gym.example",
+    "view_limit": 5,
+    "folders": {
+      "INBOX": {
+        "folder_name": "INBOX",
+        "emails": []
+      },
+      "SENT": {
+        "folder_name": "SENT",
+        "emails": []
+      },
+      "DRAFT": {
+        "folder_name": "DRAFT",
+        "emails": []
+      },
+      "TRASH": {
+        "folder_name": "TRASH",
+        "emails": []
+      }
+    }
+  },
+  "calendar": {
+    "events": {
+      "workshop": {
+        "event_id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "start_datetime": 1796979600.0,
+        "end_datetime": 1796983200.0,
+        "tag": null,
+        "description": "Main event",
+        "location": "River Hall",
+        "attendees": [],
+        "start_strftime": "Friday, 2026-12-11 09:00:00",
+        "end_strftime": "Friday, 2026-12-11 10:00:00"
+      },
+      "setup": {
+        "event_id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "start_datetime": 1796977800.0,
+        "end_datetime": 1796979600.0,
+        "tag": null,
+        "description": "Setup for the main event",
+        "location": "River Hall",
+        "attendees": [],
+        "start_strftime": "Friday, 2026-12-11 08:30:00",
+        "end_strftime": "Friday, 2026-12-11 09:00:00"
+      }
+    }
+  },
+  "messages": []
+}

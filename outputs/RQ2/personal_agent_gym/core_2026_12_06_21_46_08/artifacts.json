@@ -1,0 +1,5 @@
+{
+  "manifest": "archive/outputs/RQ2/personal_agent_gym/core_2026_12_06_21_46_08.manifest.json",
+  "archive": "archive/outputs/RQ2/personal_agent_gym/core_2026_12_06_21_46_08.tar.gz",
+  "restore": "python experiments/RQ2/manage_artifacts.py restore --manifest archive/outputs/RQ2/personal_agent_gym/core_2026_12_06_21_46_08.manifest.json --destination /tmp/agent-evidence"
+}
