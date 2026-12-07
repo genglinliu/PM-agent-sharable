@@ -1,0 +1,6 @@
+/credentials/
+/.cache/
+.venv*/
+__pycache__/
+/data/human_workspaces/
+/outputs/RQ2/human_workspace/

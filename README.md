@@ -76,6 +76,11 @@ and invalid replies go through the core's existing rejection-and-repair loop.
 `model.response` records `provider` and `structured_output`
 (`enforced` or `unenforced_tool_schema_too_complex`).
 
+## Personal-agent training gym
+
+Run a resettable ARE calendar and mail scenario with two live CoreAgent rollouts.
+See the [training gym guide](docs/training_gym.md) for setup, scores and trace restoration.
+
 ## Optional Web environment
 
 ```bash

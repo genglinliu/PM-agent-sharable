@@ -1,6 +1,7 @@
 """Standalone v16 agent control with explicit public environment ports."""
 import copy
 import json
+import shutil
 import threading
 from pathlib import Path
 
@@ -39,12 +40,14 @@ not execute them. Internal memory and task operations remain your responsibility
 '''
 
     def __init__(self, directory, environment, key_file, model='gpt-6-luna',
-                 public_context=None, max_calls=200, model_factory=Model):
+                 public_context=None, max_calls=200, model_factory=Model, *, _restored=None):
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
         self.workspace = self.directory / 'workspace'
         self.workspace.mkdir(exist_ok=True)
         self.world = PublicWorld(environment)
+        saved = _restored or {}
+        self.world.version = saved.get('world_version', 0)
         self.public_context = copy.deepcopy(public_context or {})
         self.key_file, self.model_name = Path(key_file), model
         self.model_factory, self.model = model_factory, None
@@ -52,26 +55,49 @@ not execute them. Internal memory and task operations remain your responsibility
         self.lock, self.stopping = threading.RLock(), threading.Event()
         self.enabled, self.paused, self.inflight = True, False, False
         self.epoch, self.error, self.agent_due = 0, None, self.world.now()
-        self.compact_blocked = None
+        self.agent_due = saved.get('agent_due', self.agent_due)
+        self.compact_blocked = saved.get('compact_blocked')
         self.transport_retries, self.retry_info = 0, None
         self.max_calls = max_calls
         self.audit = Audit(self.directory / 'audit.jsonl')
         self.audit.clock = self.world.now
-        if self.audit.records:
+        if self.audit.records and _restored is None:
             raise ValueError('Use a fresh core directory; resume requires explicit reconciliation')
-        self.session_event = self.audit.append('runner', 'core.open', {
+        parent = (self.audit.records[-1]['event_id'],) if _restored is not None else ()
+        activity = 'core.branch_restored' if parent else 'core.open'
+        self.session_event = self.audit.append('runner', activity, {
             'public_context': self.public_context, 'model': model, 'max_calls': max_calls,
             'model_seed': None, 'model_seed_support': 'unsupported_not_sent',
-            'protocol': 17, 'runtime': 9, 'environment_state_owned_by_runner': True})
-        self.memories = Memories(self.audit, 'agent')
-        self.permissions = Permissions(self.audit)
-        self.attention = Attention(self.audit, config={'enabled': False})
-        self.resources = Resources(self.audit, config={'max_model_calls': max_calls})
-        self.init_tasks(None, 'prospective')
-        self.turns = AgentTurns(self.audit, self.session_event)
-        self.init_markdown(None)
-        self.approvals = Approvals(self)
+            'protocol': 17, 'runtime': 9, 'environment_state_owned_by_runner': True}, parent)
+        self.memories = Memories(self.audit, 'agent', saved.get('memories'))
+        self.permissions = Permissions(self.audit, saved.get('permissions'))
+        self.attention = Attention(self.audit, saved.get('attention'), config={'enabled': False})
+        self.resources = Resources(self.audit, saved.get('resources'), config={'max_model_calls': max_calls})
+        self.init_tasks(saved, 'prospective')
+        self.turns = AgentTurns(self.audit, self.session_event, saved.get('turn_state'))
+        self.init_markdown(saved)
+        self.approvals = Approvals(self, saved.get('approvals'))
         self.checkpoint()
+
+    @classmethod
+    def restore(cls, source, directory, environment, key_file, *, model='gpt-6-luna',
+                public_context=None, max_calls=200, model_factory=Model):
+        """Fork a closed, quiescent core into a new directory and bind a restored world."""
+        source, directory = Path(source), Path(directory)
+        saved = json.loads((source / 'checkpoint.json').read_text())
+        audit = Audit(source / 'audit.jsonl')
+        if saved.get('audit_head') != audit.verify()['head_hash'] or saved.get('schema') != 'core_v1':
+            raise ValueError('Core checkpoint must match the audit ledger')
+        reservations = saved['resources']['reservations'].values()
+        if (saved.get('inflight') or saved.get('error') or saved.get('delivery_inflight')
+                or any(row['status'] == 'reserved' for row in reservations)
+                or any(row['status'] in {'executing', 'uncertain'} for row in saved['approvals'].values())):
+            raise ValueError('Core checkpoint has unfinished work or uncertain effects')
+        directory.mkdir(parents=True, exist_ok=False)
+        shutil.copy2(source / 'audit.jsonl', directory / 'audit.jsonl')
+        shutil.copytree(source / 'workspace', directory / 'workspace')
+        return cls(directory, environment, key_file, model, public_context, max_calls, model_factory,
+                   _restored=saved)
 
     def observe(self, text, *, role='user', native_id=None, source='environment'):
         """Deliver an actual public message or observation, retaining its origin."""
@@ -160,6 +186,8 @@ not execute them. Internal memory and task operations remain your responsibility
 
     def snapshot(self):
         return {'schema': 'core_v1', 'world_version': self.world.version,
+            'audit_head': self.audit.records[-1]['hash'], 'inflight': self.inflight,
+            'memories': copy.deepcopy(self.memories.rows), 'permissions': copy.deepcopy(self.permissions.rows),
             'agent_due': self.agent_due, 'turn_state': self.turns.snapshot(),
             'memory_files': self.memory_files.snapshot(), 'attention': self.attention.snapshot(),
             'resources': self.resources.snapshot(), 'approvals': self.approvals.snapshot(),

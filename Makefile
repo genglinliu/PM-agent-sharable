@@ -19,3 +19,7 @@ test:
 	PYTHONPATH=src:. $(CORE_PYTHON) -m unittest tests.test_runtime_core tests.test_benchmark_bridges tests.test_response_phases tests.test_bedrock_client -v
 test-web:
 	PYTHONPATH=src:. $(WEB_PYTHON) -m unittest discover -s tests -v
+
+.PHONY: training-gym
+training-gym:
+	$(WEB_PYTHON) experiments/RQ2/run_training_gym.py $(ARGS)

@@ -37,7 +37,7 @@ finally:
 
 Supply actual delivered messages in the appropriate branch; each `observe` call appends a new event. `run_ready` services eligible tasks and decisions and returns `status`, `next_due`, and resource usage. The host advances time and calls it again when appropriate. `max_decisions` bounds one delivery; `max_calls` bounds the episode. Exceeding a limit raises an error that the launcher records.
 
-`checkpoint()` records current state. There is currently no public `restore()` or `next_action()` API. A nonempty audit directory is rejected on construction. Implement restoration explicitly where the assigned benchmark requires it.
+`checkpoint()` records current state. `CoreAgent.restore(source, directory, environment, key_file, ...)` forks a closed, quiescent checkpoint into a fresh directory. The caller restores the native world and supplies the same model and public context. Copied audit history, workspace memory and authorization remain available in the fork. The core rejects fresh construction in a nonempty audit directory.
 
 ## Environment interface
 
