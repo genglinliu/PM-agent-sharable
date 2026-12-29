@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "interval_seconds": 300,
+  "reviews_per_day": 24,
+  "queries_per_day": 96,
+  "contact_cooldown_seconds": 1800,
+  "timezone": "America/Los_Angeles",
+  "source_intervals_seconds": {},
+  "queries_per_review": 8,
+  "pages_per_review": 4,
+  "pagination_parameters": {},
+  "contact_windows": [],
+  "max_contacts_per_matter": 3,
+  "deadline_reminder_seconds": 3600
+}

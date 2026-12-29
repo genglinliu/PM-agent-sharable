@@ -37,7 +37,7 @@ finally:
 
 Supply actual delivered messages in the appropriate branch; each `observe` call appends a new event. `run_ready` services eligible tasks and decisions and returns `status`, `next_due`, and resource usage. The host advances time and calls it again when appropriate. `max_decisions` bounds one delivery; `max_calls` bounds the episode. Exceeding a limit raises an error that the launcher records.
 
-`checkpoint()` records current state. There is currently no public `restore()` or `next_action()` API. A nonempty audit directory is rejected on construction. Implement restoration explicitly where the assigned benchmark requires it.
+`checkpoint()` records current state. `CoreAgent.restore(source, directory, environment, key_file, ...)` forks a closed, quiescent checkpoint into a fresh directory. The caller restores the native world and supplies the same model and public context. Copied audit history, workspace memory and authorization remain available in the fork. The core rejects fresh construction in a nonempty audit directory.
 
 ## Environment interface
 
@@ -82,4 +82,4 @@ Incoming data must contain public dialogue, delivered notifications, obtained to
 4. Fresh tasks isolate state; persistent sessions and branches follow the benchmark specification.
 5. Raw model traffic, internal calls, memory changes, native traces, and scores are retained with hashes.
 
-Start from `tests/test_runtime_core.py`, `tests/test_benchmark_bridges.py`, and the existing adapters. Supplied-decision tests verify mechanics. Actual model runs measure agent behavior. The current backend uses OpenAI Responses with strict JSON and low reasoning effort; provide `--key-file` and a compatible `--model`. Model seeds are currently unsupported and recorded as unsent.
+Start from `tests/test_runtime_core.py`, `tests/test_benchmark_bridges.py`, and the existing adapters. Supplied-decision tests verify mechanics. Actual model runs measure agent behavior. `prospective_control.agent.make_client(model, key_file, response_hook)` selects the backend from the model ID. OpenAI IDs use Responses with strict JSON and low reasoning effort, and need `--key-file`. Bedrock Claude IDs (containing `anthropic.`, or a `arn:aws:bedrock:` ARN) use `prospective_control.bedrock.BedrockClient`, which calls Converse with native structured output (`outputConfig.textFormat` json_schema), falls back to one non-strict tool (tool choice `auto`) when Bedrock rejects a schema as too large for its grammar, and sends reasoning effort as `outputConfig.effort`. Credentials and region come from the standard AWS chain (plus `AWS_REGION`, which the pinned botocore does not read itself), with no repository configuration and no key file. See the README's Bedrock section. Model seeds are currently unsupported and recorded as unsent.

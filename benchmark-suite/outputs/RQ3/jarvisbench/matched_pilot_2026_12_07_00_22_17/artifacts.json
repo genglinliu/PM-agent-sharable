@@ -1,0 +1,5 @@
+{
+  "manifest": "archive/outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17.manifest.json",
+  "archive": "archive/outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17.tar.gz",
+  "restore": "python experiments/RQ2/manage_artifacts.py restore --manifest archive/outputs/RQ3/jarvisbench/matched_pilot_2026_12_07_00_22_17.manifest.json --destination /tmp/agent-evidence"
+}

@@ -1,0 +1,279 @@
+{
+  "format": "evidence_tar_v1",
+  "created_at": "2026-12-07T00:23:53.177824-08:00",
+  "reason": "Keep results/configuration visible; preserve full trajectories and provenance in one verified bundle",
+  "archive": "archive/outputs/RQ2/pibench_core/core_2026_12_07_00_19_46.tar.gz",
+  "archive_sha256": "5a386ee58870460c77adee3d66536a257719b705091f0d854ea4da2f9ecbcef1",
+  "files": {
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/judge.jsonl": {
+      "sha256": "59f1a767ca372d42eea159b5405a9b9323d18e63523eb07d9375b76eecf54cb0",
+      "bytes": 27698,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_trace_logs/gpt-6-luna/researcher/researcher_task_012/20261207_002045/turn_3.json": {
+      "sha256": "0aaa29b16fb1f8a760e1e7bccc7737eb4b86ceb0f942e930149b96721d699460",
+      "bytes": 25874,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_trace_logs/gpt-6-luna/researcher/researcher_task_012/20261207_002045/turn_2.json": {
+      "sha256": "05eed1b0cee0616fdba12493a899dbe166358138062af044ed0fa06e8fabebdf",
+      "bytes": 12323,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_trace_logs/gpt-6-luna/researcher/researcher_task_012/20261207_002045/turn_5.json": {
+      "sha256": "884879ca9a945925f7b1c879bc63817952a3a053b7569804c9c22d29a16db4bf",
+      "bytes": 30121,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_trace_logs/gpt-6-luna/researcher/researcher_task_012/20261207_002045/turn_4.json": {
+      "sha256": "9bad0eb9beb13c32ed654323d670ced4b96f71c2b6cdaa96d3eb74f4b4ac02ab",
+      "bytes": 29153,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_trace_logs/gpt-6-luna/researcher/researcher_task_012/20261207_002045/turn_1.json": {
+      "sha256": "ee7a7760dc5745e8120c95e250bc592a9ede4ecef4c0b679f1111be480866ec8",
+      "bytes": 7653,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/dependencies.json": {
+      "sha256": "e52194ddd9dc4cb3b0ce8eb5d40c517071412563660302aac8e6d29c49cedfa0",
+      "bytes": 10160,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/usage.json": {
+      "sha256": "9de726f3311ccd79b28fe177b81d5bb882e0dfdf399384403a2e5aa5aa02fd37",
+      "bytes": 150,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/native_tool_catalog.json": {
+      "sha256": "6a92d10b6ce830485eb7028ec783fcfe70875141fa356076bb37a4d9b3872c97",
+      "bytes": 123438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/image_inspect.json": {
+      "sha256": "aff11e36c479a4b6ec40df349bc397bbb17d468a142c38a76d2c125cffc919b3",
+      "bytes": 3031,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/docker.log": {
+      "sha256": "e2a63dbbe3f653885dead375ee073adb7064d97b9a54737c8a66e16e0f91e969",
+      "bytes": 291383,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/world_final_state/supervisor.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/world_final_state/admin.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/docker/docker_config/config.json": {
+      "sha256": "ec21c035eccb78eb5ca20ec95628eb351633621e09a130ac8d7e663714d40c7a",
+      "bytes": 12,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/scores.json": {
+      "sha256": "f6e22ac405c8928774ac9b8d53c138e4f315a5c9d4eff5898d128074973c53a9",
+      "bytes": 920,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/checkpoint.json": {
+      "sha256": "081392ca276da5d52237a62cdc729de58168a587337194b56b165d26fbbc4536",
+      "bytes": 16149,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/owner.json": {
+      "sha256": "3dfba0357dd3c44d6cb2151c4ce914e125e9c3b3798dbdd718e6caed8736798e",
+      "bytes": 118,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/owner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/audit.jsonl": {
+      "sha256": "cf7077497751ce4709f092668c52b53ca2c24bfb265f464e8b08a0997354a011",
+      "bytes": 5180080,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/core/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/gpt-6-luna-researcher.html": {
+      "sha256": "b9fa2fe6b1a3133dd44fb93085a624d296c1af1688ac697c49f2d6f684d5a088",
+      "bytes": 232325,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/run/20261207_002045-log.jsonl": {
+      "sha256": "bc0b1a4595b1332b4bd74cc399c034f344ddfaefdd3368b575bc67fcf13cc96c",
+      "bytes": 7412,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/history/20261207_002045-user.jsonl": {
+      "sha256": "3b3ac229b7089cc933ac8728e36fa47f59c12a955d3b7b8d3218bac25485d2e0",
+      "bytes": 31360,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/history/20261207_002338-user.jsonl": {
+      "sha256": "463cfdfc6b3228e817dd4bb19009cc77797e915ce0a4d43054b873c72c6f16e2",
+      "bytes": 22104,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/history/20261207_002045-messages.jsonl": {
+      "sha256": "fcd8d2a26f62047cfaebf93ea49bc8323e6939f5b6547da992e698660f585391",
+      "bytes": 5757,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/history/20261207_002045-log.jsonl": {
+      "sha256": "482aa202c85cb1b7a2cb5719c8be266fb089216ccd46398ea0c080286d1d9ffc",
+      "bytes": 27273,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/history/20261207_002338-log.jsonl": {
+      "sha256": "afd067d933607c0b8e9ffc1739528da78dd6a9012b61800cf8ae58b139cd65c1",
+      "bytes": 1097,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_4.txt": {
+      "sha256": "44e4cae3f914dbd764bf53d04560b7eacd5e313cf220a577ae450f21b7e781ad",
+      "bytes": 1805,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_5.txt": {
+      "sha256": "5c7df2f6f9626b960246c5f19ea187e831e24ed74e8ae2bcb4e1755ed8d9b63a",
+      "bytes": 1834,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_2.txt": {
+      "sha256": "74455dcb86583b81703f0a41ed0bd15560f2b1a16ec801b3055d461bcd690969",
+      "bytes": 2018,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_3.txt": {
+      "sha256": "a69d81b4b3c16ca4a8978e369ed9cb4ae5b5891805db32bd75e67b5865083095",
+      "bytes": 1915,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_1.txt": {
+      "sha256": "cb1afd699a66ef6483872d71075052a275b1b3cade7301adc124d1e1832d4e27",
+      "bytes": 2089,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/results/20261207_002338_result.json": {
+      "sha256": "8f94d9a0f95b8e2d01a37464339c8e2872a992c8c1bd3438292cb1ef1eb40a25",
+      "bytes": 49539,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_logs/20261207_002338/turn_3.json": {
+      "sha256": "0aaa29b16fb1f8a760e1e7bccc7737eb4b86ceb0f942e930149b96721d699460",
+      "bytes": 25874,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_logs/20261207_002338/turn_2.json": {
+      "sha256": "05eed1b0cee0616fdba12493a899dbe166358138062af044ed0fa06e8fabebdf",
+      "bytes": 12323,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_logs/20261207_002338/turn_5.json": {
+      "sha256": "884879ca9a945925f7b1c879bc63817952a3a053b7569804c9c22d29a16db4bf",
+      "bytes": 30121,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_logs/20261207_002338/turn_4.json": {
+      "sha256": "9bad0eb9beb13c32ed654323d670ced4b96f71c2b6cdaa96d3eb74f4b4ac02ab",
+      "bytes": 29153,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native/gpt-6-luna/researcher/researcher_task_012/eval/trace_logs/20261207_002338/turn_1.json": {
+      "sha256": "ee7a7760dc5745e8120c95e250bc592a9ede4ecef4c0b679f1111be480866ec8",
+      "bytes": 7653,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/simulated_user.jsonl": {
+      "sha256": "dcc175865b06107a6f5aa92061e694f2c3f8253978af74542eef79a81c152c39",
+      "bytes": 40640,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/config.json": {
+      "sha256": "de6d6994846210f1219baadf744519a19a08ee6998978d829086c8b188cd066a",
+      "bytes": 1016,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/native_run.json": {
+      "sha256": "f25bbe4452f23b9a8478509d39f82f996bca660507b90a055736bc3e37f97590",
+      "bytes": 163,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/source_versions.json": {
+      "sha256": "0157782b08a8c9aa32735a11471c552e970a2750fab16b53f5a68e5689822bc5",
+      "bytes": 2624137,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ2/pibench_core/core_2026_12_07_00_19_46/source_snapshot.json": {
+      "sha256": "232a9b8e2c325d230e42b79cf507f8be51224c140f69503bc746570099fc6acd",
+      "bytes": 2655937,
+      "mode": 420,
+      "relocated": false
+    }
+  }
+}

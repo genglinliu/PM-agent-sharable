@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/AgentMemoryWorld/JARVIS-Bench",
+  "commit": "708010c02add6496bd29db13cc1451436280fc68",
+  "source_directory": ".cache/benchmark-audits/agentmemoryworld-jarvis",
+  "archive_url": "https://codeload.github.com/AgentMemoryWorld/JARVIS-Bench/tar.gz/708010c02add6496bd29db13cc1451436280fc68",
+  "files_sha256": {
+    "JarvisBench_problem.csv": "b5b6b9b10fe05f36dcb8397a9c533ff2b0bacd526f9f386c9e5906e757e8f8db",
+    "LICENSE": "67d19e12b5cce0453d76568a5a45955a8c02a9b832937b93f8546740ff55d6ba",
+    "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/configs/conditions.yaml": "d5fdf9a1a67b4ee5ce88efcbf5952fcc7dde579db8525530284766c141b11dfd",
+    "eval/configs/domain_mapping.yaml": "cbdcec62b46339f403282ffcbd40d5573e49e3fd7c84c63d793822ca5e5324ac",
+    "eval/configs/models.yaml": "1c3f77a7c8bca22121f889e97267c92ad84364dd33a72f3ed33e2c42e5851209",
+    "eval/prompts/system.txt": "f8433db17ebd74f228f6a87a53e3e546380bdf4986b2b1955fd9dbcbd06a1322",
+    "eval/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/src/ablation.py": "baf97b158ddeaf9581bfe63a5c6c14726577cd1656e89beee86e83b19b80cf2b",
+    "eval/src/aggregate.py": "117dd0b200f316f4e05d618757c2b8c898b7137547be29c5293bdc2beb984956",
+    "eval/src/aggregate_emotion.py": "0d85952335f66d1b97837c438864d75fc658db47971e21afa024169edb21d3a7",
+    "eval/src/aggregate_proactive.py": "6cc71f65355984afc75fe383fc4b18b90daf85bb04a3f4bf842baebafe285755",
+    "eval/src/cli.py": "45cca57a789db0f7d5b7fac56ea17e3c64583eb71e0771e1d4ccc74f8538fce7",
+    "eval/src/llm_client.py": "1fcab685988f17b61038c9d295513b854ecec2c1091bbfad30ce6c0232a224fa",
+    "eval/src/llm_judge.py": "b4a685a9cf53d1f36acfb5b630309c9dae831a2d48180942d3ad4fb401882246",
+    "eval/src/loader.py": "13e8a048190c0022de5638f74b5ce740dc8060df47ba059339e921b4682aa88c",
+    "eval/src/parser.py": "6c6fce33eaa7055837ece4ea3fa3a25577efb51d0cd884bc0585c00c454cb6c2",
+    "eval/src/prompt_builder.py": "caf4ad26557128218a62971de7f245afbccd1ae73e218bec4bd749623dba1f83",
+    "eval/src/render.py": "a33f7dedc52a8d91cb6c7050ef29d7dd4284ea4de49a5431d5034de515aa358a",
+    "eval/src/serializer.py": "282952e56f346eb847d99f8172aa31e195a9de9df6d640b40f9c0f55ef79d8bf",
+    "eval/src/tasks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/src/tasks/emotion.py": "7413afde0524293209dcb15c2e6129ab1d19da5c05d1b064e372b7323f96d9e8",
+    "eval/src/tasks/proactive.py": "4924021247beb59ee84b1b09221bf008fc60117c26ba1e78c80a5f3259c044cc",
+    "ground_truth/survey_ground_truth.json": "e75978303b626a7c572ed7476531195bee15386b3b802bbf35993430c5f6da6e"
+  }
+}

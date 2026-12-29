@@ -1,0 +1,5 @@
+{
+  "manifest": "archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.manifest.json",
+  "archive": "archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.tar.gz",
+  "restore": "python experiments/RQ2/manage_artifacts.py restore --manifest archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.manifest.json --destination /tmp/agent-evidence"
+}

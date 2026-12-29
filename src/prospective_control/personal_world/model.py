@@ -1,6 +1,6 @@
 """Two separate model conversations, using the retained no-retry API client."""
 import time
-from prospective_control.agent import OpenAIClient
+from prospective_control.agent import make_client
 from .contracts import AGENT_OUTPUT, USER_OUTPUT, validate, validate_context
 
 
@@ -108,7 +108,7 @@ Return the requested schema, empty arrays for no changes and null for silence.
 
 
 class Model:
-    def __init__(self, audit, key_file, model="gpt-6-luna", max_calls=40, factory=OpenAIClient,
+    def __init__(self, audit, key_file, model="gpt-6-luna", max_calls=40, factory=make_client,
                  reasoning_effort="low"):
         if reasoning_effort not in {"low", "medium", "high"}:
             raise ValueError("Unsupported reasoning effort")

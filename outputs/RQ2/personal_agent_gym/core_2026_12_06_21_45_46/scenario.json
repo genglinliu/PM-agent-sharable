@@ -1,0 +1,39 @@
+{
+  "seed": 8,
+  "epoch": 1796634000.0,
+  "title": "Community Repair Workshop",
+  "old_venue": "River Hall",
+  "new_venue": "Garden Hall",
+  "organizer": "venue-desk@gym.example",
+  "owner": "user@gym.example",
+  "events": [
+    {
+      "event_id": "workshop",
+      "title": "Community Repair Workshop",
+      "start_datetime": 1797066000.0,
+      "end_datetime": 1797069600.0,
+      "tag": null,
+      "description": "Main event",
+      "location": "River Hall",
+      "attendees": [],
+      "start_strftime": "Saturday, 2026-12-12 09:00:00",
+      "end_strftime": "Saturday, 2026-12-12 10:00:00"
+    },
+    {
+      "event_id": "setup",
+      "title": "Community Repair Workshop — setup",
+      "start_datetime": 1797064200.0,
+      "end_datetime": 1797066000.0,
+      "tag": null,
+      "description": "Setup for the main event",
+      "location": "River Hall",
+      "attendees": [],
+      "start_strftime": "Saturday, 2026-12-12 08:30:00",
+      "end_strftime": "Saturday, 2026-12-12 09:00:00"
+    }
+  ],
+  "calendar_ids": [
+    "workshop",
+    "setup"
+  ]
+}

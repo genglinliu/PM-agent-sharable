@@ -1,0 +1,13 @@
+{
+  "seed_file": "data/finance/accounts.json",
+  "cashflows_file": "data/finance/cashflows.json",
+  "mode": "live",
+  "provider": "yahoo_chart",
+  "symbols": ["SPY", "QQQ", "NVDA", "AAPL", "MSFT", "GOOGL", "AMZN", "SPCX", "META", "AVGO", "TSLA", "LLY", "IBM"],
+  "fed_events": true,
+  "refresh_seconds": 3600,
+  "max_price_age_seconds": 345600,
+  "history_range": "1y",
+  "bootstrap_file": "data/finance/market_portfolio.json",
+  "instruments_file": "data/finance/instruments.json"
+}

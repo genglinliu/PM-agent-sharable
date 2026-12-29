@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "profile": "smoke",
+  "model": "gpt-6-luna",
+  "entries": [
+    {
+      "id": "pmbench",
+      "name": "PM-Bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/pmbench_core",
+      "scope": "2 scenes",
+      "args": [
+        "--max-steps",
+        "2",
+        "--max-calls",
+        "40"
+      ]
+    },
+    {
+      "id": "tau2",
+      "name": "τ²-bench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/tau2_core",
+      "scope": "1 retail task",
+      "args": [
+        "--domains",
+        "retail",
+        "--num-tasks",
+        "1",
+        "--trials",
+        "1",
+        "--max-calls",
+        "120"
+      ]
+    },
+    {
+      "id": "gaia2",
+      "name": "Gaia2",
+      "rq": 1,
+      "native_output": "outputs/RQ1/gaia2_core",
+      "scope": "1 native mini execution scenario",
+      "args": [
+        "--categories",
+        "execution",
+        "--num-tasks",
+        "1"
+      ]
+    },
+    {
+      "id": "vibelifebench",
+      "name": "VibeLifeBench",
+      "rq": 1,
+      "native_output": "outputs/RQ1/vibelifebench_core",
+      "scope": "1 complete native task",
+      "args": [
+        "--tasks",
+        "broadcast_exam_posture_breathing_32d"
+      ]
+    },
+    {
+      "id": "halo",
+      "name": "HALO",
+      "rq": 2,
+      "native_output": "outputs/RQ2/halo_core",
+      "scope": "1 checkpoint",
+      "args": [
+        "--num-scenarios",
+        "1",
+        "--checkpoints",
+        "1"
+      ]
+    },
+    {
+      "id": "proact",
+      "name": "ProActEval",
+      "rq": 2,
+      "native_output": "outputs/RQ2/proact_core",
+      "scope": "1 native scenario",
+      "args": [
+        "--num-scenarios",
+        "1"
+      ]
+    },
+    {
+      "id": "pibench",
+      "name": "π-Bench",
+      "rq": 2,
+      "native_output": "outputs/RQ2/pibench_core",
+      "scope": "1 scored researcher task",
+      "args": [
+        "--user",
+        "researcher",
+        "--tasks",
+        "researcher_task_012"
+      ]
+    },
+    {
+      "id": "mempabench",
+      "name": "MemPABench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/mempabench_core",
+      "scope": "user_a, accumulation 14–15 with native probe grading",
+      "args": [
+        "--persona-id",
+        "user_a",
+        "--acc-range",
+        "14-15"
+      ]
+    },
+    {
+      "id": "dcbench",
+      "name": "DC-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/dcbench_core",
+      "scope": "1 scenario, native control and treatment",
+      "args": [
+        "--scenarios",
+        "basic_format_table",
+        "--runs",
+        "1"
+      ]
+    },
+    {
+      "id": "vitabench",
+      "name": "VitaBench 2.0",
+      "rq": 3,
+      "native_output": "outputs/RQ3/vitabench_core",
+      "scope": "1 user, first 2 subtasks",
+      "args": [
+        "--num-users",
+        "1",
+        "--max-subtasks",
+        "2",
+        "--trials",
+        "1"
+      ]
+    },
+    {
+      "id": "jarvisbench",
+      "name": "JARVIS-Bench",
+      "rq": 3,
+      "native_output": "outputs/RQ3/jarvisbench",
+      "scope": "RQ3 development pilot, 1 user, 3 days, 8 questions",
+      "args": [
+        "--user",
+        "z8a2",
+        "--history-days",
+        "3",
+        "--arm",
+        "core_replay"
+      ]
+    }
+  ]
+}

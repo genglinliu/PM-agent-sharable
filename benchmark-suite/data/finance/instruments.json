@@ -1,0 +1,34 @@
+{
+  "selection": {
+    "title": "Top 10 U.S. companies",
+    "as_of_date": "2026-11-03",
+    "source_url": "https://companiesmarketcap.com/usa/largest-companies-in-the-usa-by-market-cap/",
+    "cross_check_url": "https://stockanalysis.com/list/largest-us-companies/",
+    "method": "Dated company-level U.S. market-cap ranking; Alphabet represented once, by GOOGL. A fixed universe snapshot, not an automatic daily reconstitution."
+  },
+  "groups": [
+    {
+      "title": "Index funds",
+      "members": [
+        {"symbol": "SPY", "name": "SPDR S&P 500 ETF", "benchmark": "S&P 500", "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy"},
+        {"symbol": "QQQ", "name": "Invesco QQQ", "benchmark": "Nasdaq-100", "source_url": "https://www.invesco.com/qqq-etf/en/about.html"}
+      ]
+    },
+    {
+      "title": "Top 10 U.S. companies",
+      "members": [
+        {"rank": 1, "symbol": "NVDA", "name": "NVIDIA", "market_cap_display": "$4.990T"},
+        {"rank": 2, "symbol": "AAPL", "name": "Apple", "market_cap_display": "$4.843T"},
+        {"rank": 3, "symbol": "MSFT", "name": "Microsoft", "market_cap_display": "$3.868T"},
+        {"rank": 4, "symbol": "GOOGL", "name": "Alphabet", "market_cap_display": "$3.421T"},
+        {"rank": 5, "symbol": "AMZN", "name": "Amazon", "market_cap_display": "$2.710T"},
+        {"rank": 6, "symbol": "SPCX", "name": "SpaceX", "market_cap_display": "$1.919T"},
+        {"rank": 7, "symbol": "META", "name": "Meta Platforms", "market_cap_display": "$1.587T"},
+        {"rank": 8, "symbol": "AVGO", "name": "Broadcom", "market_cap_display": "$1.585T"},
+        {"rank": 9, "symbol": "TSLA", "name": "Tesla", "market_cap_display": "$1.575T"},
+        {"rank": 10, "symbol": "LLY", "name": "Eli Lilly", "market_cap_display": "$1.255T"}
+      ]
+    },
+    {"title": "Other holdings", "members": [{"symbol": "IBM", "name": "IBM"}]}
+  ]
+}

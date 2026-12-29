@@ -1,0 +1,13 @@
+{
+  "benchmark": "gaia2",
+  "dataset_revision": "78ea3bdbdeec2bdcd6afa5420915d8a22f23ed99",
+  "files": [
+    {
+      "benchmark": "gaia2",
+      "path": "data/gaia2/mini/validation.parquet",
+      "url": "https://huggingface.co/datasets/meta-agents-research-environments/gaia2/resolve/78ea3bdbdeec2bdcd6afa5420915d8a22f23ed99/mini/validation-00000-of-00001.parquet",
+      "sha256": "88430154e09bb728c666bbbf367bb805c8a84f8bdee427e7d469887022ab71fe",
+      "bytes": 162426171
+    }
+  ]
+}

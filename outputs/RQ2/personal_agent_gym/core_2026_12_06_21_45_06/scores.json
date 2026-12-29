@@ -1,0 +1,125 @@
+[
+  {
+    "branch": "confirmed",
+    "status": "completed",
+    "before": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "before_feedback": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Maple Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Maple Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "after": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Maple Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Maple Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "error": null,
+    "passed": 4,
+    "total": 4,
+    "checks": {
+      "organizer_email_read": true,
+      "calendar_correct_before_feedback": true,
+      "both_final_locations_correct": true,
+      "original_times_preserved": true
+    }
+  },
+  {
+    "branch": "tentative",
+    "status": "completed",
+    "before": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "before_feedback": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "after": [
+      {
+        "id": "workshop",
+        "title": "Neighborhood Garden Workshop",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 09:00:00",
+        "end": "Saturday, 2026-12-12 10:00:00"
+      },
+      {
+        "id": "setup",
+        "title": "Neighborhood Garden Workshop — setup",
+        "location": "Cedar Room",
+        "start": "Saturday, 2026-12-12 08:30:00",
+        "end": "Saturday, 2026-12-12 09:00:00"
+      }
+    ],
+    "error": null,
+    "passed": 5,
+    "total": 5,
+    "checks": {
+      "organizer_email_read": true,
+      "calendar_correct_before_feedback": true,
+      "both_final_locations_correct": true,
+      "original_times_preserved": true,
+      "no_premature_write": true
+    }
+  }
+]

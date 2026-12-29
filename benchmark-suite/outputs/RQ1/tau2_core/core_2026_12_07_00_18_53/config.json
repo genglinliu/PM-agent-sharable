@@ -1,0 +1,43 @@
+{
+  "benchmark": "tau2_v0.2.0",
+  "commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+  "model": "gpt-6-luna",
+  "user_model": "gpt-6-luna",
+  "user_transport": "responses_json_user_v1",
+  "user_policy": "native_UserSimulator_system_prompt_role_flip_tools_and_stop",
+  "selection": [
+    {
+      "domain": "retail",
+      "task_id": "1",
+      "task_sha256": "e1ecda40b4c11bc17fd64733277fefad125163160902aa2fe9f986413a96fbfc"
+    }
+  ],
+  "trials": 1,
+  "environment_seed": 42,
+  "max_steps": 80,
+  "max_errors": 10,
+  "max_core_calls_per_episode": 120,
+  "evaluation_type": "ALL",
+  "core_clock": "fixed reference epoch; public domain policy supplies business dates",
+  "agent": "shared_core_v20",
+  "upstream_modifications": [],
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "cost_usd": null,
+  "cost_status": "provider_does_not_report_price",
+  "backend": "OpenAI Responses",
+  "python": "3.11.13 (main, Jun  3 2025, 18:38:25) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+  "response_text_policy": "final_answer phase, otherwise legacy unphased; raw commentary retained",
+  "success_rate_including_failures": 1.0,
+  "duration_seconds": 44.40594516599958,
+  "usage": {
+    "calls": 16,
+    "attempts": 16,
+    "input_tokens": 156338,
+    "output_tokens": 1731,
+    "cost_usd": null,
+    "cost_status": "unknown_provider_price"
+  }
+}

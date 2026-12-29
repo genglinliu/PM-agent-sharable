@@ -1,0 +1,9 @@
+[
+  {
+    "scenario_id": "scenario_universe_24_lr8en2",
+    "category": "execution",
+    "success": false,
+    "validation": "ScenarioValidationResult(success=False, exception=None, export_path='/Users/genglinliu/Documents/GitHub/personal-agent-prospective-control/outputs/RQ1/gaia2_core/core_2026_12_07_00_18_58/native_0/scenario_universe_24_lr8en2_73769f09.json', rationale=\"Failure: \\nAgent and oracle counters do not match for the following tools:\\n- Tool 'Calendar__delete_calendar_event': Agent count 3, Oracle count 4\\n- Tool 'EmailClientV2__send_email': Agent count 0, Oracle count 1\\n- Tool 'MessagingAppV2__send_message': Agent count 0, Oracle count 1\\n- Tool 'MessagingAppV2__create_group_conversation': Agent count 0, Oracle count 1\\n- Tool 'MessagingAppV2__send_message_to_group_conversation': Agent count 0, Oracle count 1\", duration=108.3909523487091)",
+    "exception": null
+  }
+]

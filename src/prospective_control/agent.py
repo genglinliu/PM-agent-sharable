@@ -75,7 +75,7 @@ class OpenAIClient:
             self.usage[key] += result.get("usage", {}).get(key, 0)
         if self.response_hook is not None:
             self.response_hook({
-                "response_id": result.get("id"), "requested_model": self.model,
+                "provider": "openai", "response_id": result.get("id"), "requested_model": self.model,
                 "endpoint": self.endpoint,
                 "returned_model": result.get("model"), "status": result.get("status"),
                 "usage": result.get("usage", {}),
@@ -194,3 +194,16 @@ def normalized_chat_usage(usage: dict) -> dict:
     return {**usage, "input_tokens": usage.get("prompt_tokens", 0), "output_tokens": usage.get("completion_tokens", 0),
             "input_tokens_details": {"cached_tokens": prompt.get("cached_tokens", 0)},
             "output_tokens_details": {"reasoning_tokens": completion.get("reasoning_tokens", 0)}}
+
+
+def is_bedrock_model(model: str) -> bool:
+    """Bedrock Claude IDs: bare, regional/global inference profiles, or Bedrock ARNs."""
+    return "anthropic." in model or model.startswith("arn:aws:bedrock:")
+
+
+def make_client(model: str, key_file, response_hook=None, **options):
+    """Choose the backend from the model ID; the OpenAI key file is read only for OpenAI models."""
+    if is_bedrock_model(model):
+        from prospective_control.bedrock import BedrockClient
+        return BedrockClient(model, key_file, response_hook=response_hook, **options)
+    return OpenAIClient(model, Path(key_file), response_hook=response_hook)

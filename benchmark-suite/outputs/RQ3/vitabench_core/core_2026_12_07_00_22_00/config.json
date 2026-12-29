@@ -1,0 +1,56 @@
+{
+  "benchmark": "vitabench_personalization",
+  "model": "gpt-6-luna",
+  "user_model": "gpt-4.1",
+  "judge_model": "gpt-4.1",
+  "selection": [
+    {
+      "user_id": "A891207",
+      "subtasks": [
+        "sub_A891207_1"
+      ]
+    }
+  ],
+  "data_sha256": "3a05f7e2742f204ae28b71db95b14e2daa94c9ff354f510a7d9c707564c7466e",
+  "max_native_steps_per_subtask": 50,
+  "max_core_calls_per_user": null,
+  "default_calls_per_subtask": 150,
+  "max_subtasks": 1,
+  "trials": 1,
+  "trial_seeds": [
+    670487
+  ],
+  "jobs": 1,
+  "history": "native public interaction capture; raw prior sessions hidden at query boundary",
+  "scoring": "native_trajectory",
+  "memory": "shared_core_markdown_progressive_context",
+  "environment_seed_generator": 42,
+  "model_seed_support": "unsupported_not_sent",
+  "agent_model_seed": null,
+  "agent_model_seed_support": "unsupported_not_sent",
+  "native_user_seed": "trial seed sent by native set_seed; provider effect unconfirmed",
+  "native_judge_seed": "not sent by default; actual request retained",
+  "source_protocol": "unmodified_native_personalization_orchestrator",
+  "users": 1,
+  "subtasks_per_trial": 1,
+  "total_user_trials": 1,
+  "total_subtasks": 1,
+  "selected_all_users": false,
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "backend": "OpenAI Responses",
+  "model_seed": null,
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown",
+  "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+  "evaluation_status": "completed",
+  "duration_seconds": 81.431114291001,
+  "usage": {
+    "attempts": 30,
+    "calls": 30,
+    "input_tokens": 386016,
+    "output_tokens": 8326,
+    "cost_usd": null,
+    "cost_status": "provider_price_unknown"
+  }
+}

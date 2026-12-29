@@ -16,6 +16,14 @@ web-replay:
 web-mobile:
 	bash experiments/RQ2/mobile_workspace.sh $(ARGS)
 test:
-	PYTHONPATH=src:. $(CORE_PYTHON) -m unittest tests.test_runtime_core tests.test_benchmark_bridges tests.test_response_phases tests.test_pibench_adapter tests.test_mempabench_store tests.test_vibelifebench_adapter -v
+	PYTHONPATH=src:. $(CORE_PYTHON) -m unittest tests.test_runtime_core tests.test_benchmark_bridges tests.test_response_phases tests.test_pibench_adapter tests.test_mempabench_store tests.test_vibelifebench_adapter tests.test_bedrock_client -v
 test-web:
 	PYTHONPATH=src:. $(WEB_PYTHON) -m unittest discover -s tests -v
+
+.PHONY: training-gym
+training-gym:
+	$(WEB_PYTHON) experiments/RQ2/run_training_gym.py $(ARGS)
+
+.PHONY: training-gym-one
+training-gym-one:
+	$(MAKE) -C benchmark-suite training-gym-one ARGS='$(ARGS)'

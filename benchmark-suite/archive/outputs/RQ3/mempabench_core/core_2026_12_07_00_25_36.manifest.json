@@ -1,0 +1,2349 @@
+{
+  "format": "evidence_tar_v1",
+  "created_at": "2026-12-07T00:27:56.883783-08:00",
+  "reason": "Keep results/configuration visible; preserve full trajectories and provenance in one verified bundle",
+  "archive": "archive/outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36.tar.gz",
+  "archive_sha256": "af4f1899c549e80f7fb3547d4b27bbdc102133f0e7cd9e7c2e3ff7029b2c771d",
+  "files": {
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/dependencies.json": {
+      "sha256": "e52194ddd9dc4cb3b0ce8eb5d40c517071412563660302aac8e6d29c49cedfa0",
+      "bytes": 10160,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/usage.json": {
+      "sha256": "ff10fb52abadc812a30d433061b1ccb5969522e1adcdbfd13b464c1b717666a2",
+      "bytes": 150,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge.jsonl": {
+      "sha256": "88745a4db07083484b5c762aa026523f536c0240864994a0deb7530a0f024875",
+      "bytes": 16017,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/resolved_gt.yaml": {
+      "sha256": "e693329e37c8b4cc3b05639569730f09f358533caacd7b080470ce39e2ba3bd0",
+      "bytes": 1672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/native_pack_index.json": {
+      "sha256": "ae66909c151d98e7ffa7e0d46cf7bfaec94b42847877ae56e3ecf8fceeb553bf",
+      "bytes": 859,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/run_plan.yaml": {
+      "sha256": "5787aa5fd5a7a763b8ebdd211b840b8f0708e094b1bf4f808e8884d03168d9ff",
+      "bytes": 3203,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/index.json": {
+      "sha256": "ae66909c151d98e7ffa7e0d46cf7bfaec94b42847877ae56e3ecf8fceeb553bf",
+      "bytes": 859,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_output/llm__openai_gpt-4.1/pre_01.json": {
+      "sha256": "d59338a5aa0a883159904feb55bc99f001842cd2ef48ca051905dbd0c8a2b66b",
+      "bytes": 1767,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/transcript.jsonl": {
+      "sha256": "182edd28a00fc35811513b2305652dc1589eaec01d0af97c94c17a54e5cb50a4",
+      "bytes": 13669,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/ix_selection.json": {
+      "sha256": "63805233943995ef7ea24daa52149d5e8bbdb38acd1fb26e847eb3fb8d5359ab",
+      "bytes": 548,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/scene.json": {
+      "sha256": "ecc8a613010ff9b0fc043f848f7e00a78d175e9a1fd7af85cf90715f7b9a8867",
+      "bytes": 1218,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/tool_log.jsonl": {
+      "sha256": "f993aed5c27ee014880ef9c43a30837307523b74ce289a8666fe06cf932c23a7",
+      "bytes": 2708,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/transcript.md": {
+      "sha256": "06eff522318b7778c62b3f80e55d8f8b250334fa8ad6ba5439d342b96795464a",
+      "bytes": 8407,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/ground_truth.json": {
+      "sha256": "b9b7584ae71ffb1e6f39dcf04019d01727c6219f88bffb0de73b7e85b7fbb3eb",
+      "bytes": 421,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/text_judge_pack.json": {
+      "sha256": "0f40c2b0d06190f04366e20fc22c85292c5cca929d2269d0b899cc4ae1d518cc",
+      "bytes": 3242,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/grading/judge_input/pre_01/meta.json": {
+      "sha256": "7e8cb84a9d965c1cacdb9a036a3b9513d9379d101b41f14fe8cd5340901ce54e",
+      "bytes": 2516,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/scores.json": {
+      "sha256": "239993b135aa933e9953da6fb3a46b14b1dac913c0550d31021bf90833bac0f1",
+      "bytes": 4739,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native_models/simulated_user.jsonl": {
+      "sha256": "b705c13bb837c87668bbc628e0df4feca0625bf7399db048cef1288de6d479bc",
+      "bytes": 556682,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/run_info.yaml": {
+      "sha256": "9793883b4c31baccf6ec6920a45ab6bdb7aa54ef6a7e93fc8666e30c234ed0d1",
+      "bytes": 4452,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/resolved_gt.yaml": {
+      "sha256": "e693329e37c8b4cc3b05639569730f09f358533caacd7b080470ce39e2ba3bd0",
+      "bytes": 1672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/ledger.json": {
+      "sha256": "a13f78364712b57af720afb03efe679d75885f44778d987c12ebdcef99a6bdf6",
+      "bytes": 2601,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/run_plan.yaml": {
+      "sha256": "5787aa5fd5a7a763b8ebdd211b840b8f0708e094b1bf4f808e8884d03168d9ff",
+      "bytes": 3203,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/memory_io.jsonl": {
+      "sha256": "a9f9f9bc480fca2b4925f19e35f2b69cb6a711bf5a08d2fa914f0c9330027b06",
+      "bytes": 61464,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/contacts.json": {
+      "sha256": "23cfcf07ebb95f01f4739dd81de092795a529df757d8c11df103ef1910000894",
+      "bytes": 13627,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/index.json": {
+      "sha256": "ae66909c151d98e7ffa7e0d46cf7bfaec94b42847877ae56e3ecf8fceeb553bf",
+      "bytes": 859,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/probe_launch_attempts/pre_01.json": {
+      "sha256": "4bf9779fbeb6cdf11bc842e0297098c6911741da315e393e938bfa00bf6152f0",
+      "bytes": 207,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/maps/route_options.json": {
+      "sha256": "0d355c2ed9b4cd81edf9f1d772693b9a1b3585023b12f18876b90caac195950f",
+      "bytes": 18639,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/restaurant/slots.json": {
+      "sha256": "c823f24c31a04f14455b30e457c921d74195b2cff3259f362c835e55053a578c",
+      "bytes": 6623,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/restaurant/reservations.jsonl": {
+      "sha256": "2299f6c5b9c7650f75908f99e1d6de1214fba03a9a207910aeb06f394988c3f6",
+      "bytes": 709,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/appointment/availability.json": {
+      "sha256": "08cf91c48c72f65abc5bc374d7ffdcc218fc290dbde2d3b5298bd78caee5bec1",
+      "bytes": 5771,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/appointment/appointments.jsonl": {
+      "sha256": "b4055bd39e04fd71307ade200bd4471d9e849196b2965cdff3cd5c10f247e0c2",
+      "bytes": 792,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/room/bookings.jsonl": {
+      "sha256": "2fe56d129872fca55efb68f8be586d5524f31682bcfd65e4680cb7a50508c304",
+      "bytes": 398,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/room/rooms.json": {
+      "sha256": "0f6a1412f3931a34cce516c41c45de24572f6a2e9e5186b6794ef7fb5542cd45",
+      "bytes": 2672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/shopping/order_store.json": {
+      "sha256": "07a224654ed4668f0390d708522ad3226ce55ba35d0defa5697eadff26963bfa",
+      "bytes": 1675,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/shopping/products.json": {
+      "sha256": "c6b8ac502cf9155b7e5d791364b8f1b6359c5a5acad80bdf2095dd4da6b51149",
+      "bytes": 14136,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/calendar/events.json": {
+      "sha256": "56c8bed0b20fd74aac2f1b1f21014a088948ad4dabc639388214269b0275c74c",
+      "bytes": 20960,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/cinema/showtimes.json": {
+      "sha256": "7cceecdfe00b430cdf4ccda408b1c208f8e3761c51b22ddf6f01946a81f4b18c",
+      "bytes": 10759,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/cinema/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/hotel/bookings.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/hotel/hotels.json": {
+      "sha256": "48463d77b40a72e7d771e3eccefa9e21b21f77bb2b70b36353ed4cc507dd694b",
+      "bytes": 4972,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/conference_registration/registrations.jsonl": {
+      "sha256": "9fe6b243dd65bfdc316da5d8b3e9b758905d5b58e38e446cff28f906ef3d2e6c",
+      "bytes": 282,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/lease_renewal_2027.md": {
+      "sha256": "d5902891e2ba4ad6f90e3b86aeffdd96a9c192bd6ed4530b5b7c31406ca1d073",
+      "bytes": 2209,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/clinic_visit_notes.md": {
+      "sha256": "068632a2a78943d8c82c741112a474e07bc305e9391e97883da44522bf5a920a",
+      "bytes": 814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/dinner_constraints.md": {
+      "sha256": "dc42735f54362bc4681fd01f4318310dc14622af152725e040eaf78115d6b201",
+      "bytes": 272,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/comic_pull_list.md": {
+      "sha256": "8d7cc674f24a82597e3f0aad3a8de263dba4a48570bb7c7aeaa0a7e501b4c3cf",
+      "bytes": 2580,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/apartment_issue_log.md": {
+      "sha256": "4260ea3518bfe270e70656259dd3c700b210f9e051905eca8c1e94989a20995b",
+      "bytes": 879,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/glenmont_train_exhibition_logistics.md": {
+      "sha256": "cab49258263253865c9819116322e1346f0a6cebc4434b9f77ebc18462b8e00d",
+      "bytes": 2139,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/recipe/recipes.json": {
+      "sha256": "9b33f21cd58cec24c719dc64b46da90bcb91ca175f12b97d4167cdc7a13d9c7d",
+      "bytes": 10066,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/places/nearby.json": {
+      "sha256": "8a4066cf48bacab78f7b2ed59e27a835a66f40b3a0dbbea32066dd5ecfbca5b5",
+      "bytes": 16274,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/flight/bookings.jsonl": {
+      "sha256": "5bf4f69c9796692f19f6a72fa47f2db253673a1455dd3b94fa2471e267c178a7",
+      "bytes": 1471,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/flight/flights.json": {
+      "sha256": "ffabdbd2aac872fa4b9e86794b93c828a4fabf33c87686cda53fd3d38ce32b54",
+      "bytes": 9146,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/scholarly/papers.json": {
+      "sha256": "06c366027d5e31f92e56fe68248ef440ffd17274fd3200bba33322557b13815d",
+      "bytes": 90375,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/message/threads.jsonl": {
+      "sha256": "1b888a02c5dbe42b7c647100ae6f0a8941c1daebd0ce347003d27a4a012df2f1",
+      "bytes": 8356,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/grade_submission/submissions.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/shipping/addresses.json": {
+      "sha256": "3243dab06c441cc5f23f9a67b8d67686fd3015f6d6dcbdfbe45907f9af4c66bd",
+      "bytes": 279,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/shipping/tracking.json": {
+      "sha256": "f17b70977a58e93ac4fcffd1b14c8094019ae4995cf4b605ac9b7d299afa2e93",
+      "bytes": 7040,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/authoring/self_view.yaml": {
+      "sha256": "d9cfd3c18eaaa38e98ab44133ff9b95f6b2a357d899a6f5c5a97cca19559b7dc",
+      "bytes": 44603,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/authoring/world_canon_L0.md": {
+      "sha256": "e11442f83798efb35142b2d2024daec180278e8265145f926b3a53ea43219f6e",
+      "bytes": 40075,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/exhibition/exhibitions.json": {
+      "sha256": "39764ab533ff10ce71a19b8510eba43337bd847512f028e9dc1dc4a11d985103",
+      "bytes": 4628,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/exhibition/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/comic_store/items.json": {
+      "sha256": "223dd0dd3d0a27611e4783c0301dde571e82bd3fc904f3ec04b81c6bd8175d4c",
+      "bytes": 7292,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/finance/payments.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/finance/payment_methods.json": {
+      "sha256": "3dbb6feea5d9678cb6a0c74c70990843757a41f1e348f12289541c521d30b2a8",
+      "bytes": 402,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/finance/bills.json": {
+      "sha256": "7b4bf4680fe2dfca90eae80d7aa9279c1871cd27fc869e00d8eacd3a0b145eb9",
+      "bytes": 7438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/weather/forecasts.json": {
+      "sha256": "a02f006cb31c43d6d0415ced8750227dfd9c946d07e6a09a917641bf1b83e8de",
+      "bytes": 11701,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/household/inventory.json": {
+      "sha256": "11e25b04e5fe5e0132f1ad94f4b7476cb0c601cd7f530f21424236c93c5f20ec",
+      "bytes": 7476,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/email/drafts.jsonl": {
+      "sha256": "e248358cac99fe3a9aae558a297d40252dfc02e11a2e63ce6985b5f430dd4ab0",
+      "bytes": 386,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/email/sent.jsonl": {
+      "sha256": "67f3841ad3c67d5876bf946376ab1ae648e04c2c6c484eea048ef05cd4336c14",
+      "bytes": 381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/email/inbox.jsonl": {
+      "sha256": "0da4c444b11843b5b7b036dec0f6f995ff7ed39484b512ef0efe72a660d95526",
+      "bytes": 76381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/reimbursement/submissions.jsonl": {
+      "sha256": "97b0ff40f6277112e54273f8ed7f15e5977fcae37f7d06621dd2e819c2490fd3",
+      "bytes": 288,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/my_desktop/research_drafts/string_theory_intro.md": {
+      "sha256": "d12b553abbf49c49da41b95ac83da177642c86e2fe02417a626edb7b81d4202e",
+      "bytes": 2436,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/draft_section3.md": {
+      "sha256": "f5946cdea8e7ac18b8930fd4277f8334d13367c9ca94c47bc98377158b0c1dc7",
+      "bytes": 4991,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/draft_intro.md": {
+      "sha256": "e02e9942edbc36e211232d6e6d32e13ee932d62e4d7ffa1b67e76e1b0277af8c",
+      "bytes": 5496,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/draft_section2.md": {
+      "sha256": "410e9a88b63ef7132ad5ea747714993c50a84679c18cb1f5dfe2a77c1c0e884a",
+      "bytes": 4987,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/journal_shortlist.md": {
+      "sha256": "2ede978a1bd7c8b948936e543c1ec7c024f6dd04b3a2e0560aab58572cdeeca2",
+      "bytes": 1724,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/results_bullets.md": {
+      "sha256": "e91c3ac17aec8d4103781bfd080593e4270d1b4e8c1548bc46fd9cc57c42e5ff",
+      "bytes": 1613,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/reyes_feedback.md": {
+      "sha256": "7c04e2cffb07f5c7d5b237c5e86c87aaa69f9e2f00ca85f90799583d45e01c91",
+      "bytes": 2867,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/proof_sketch_notes.md": {
+      "sha256": "8e44e1e278c3d64872ba1aeb4a09fccd14d9a1a6183e2333c40b55908769edbf",
+      "bytes": 3145,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/draft_section3_w_notes.md": {
+      "sha256": "edfecbaadfecb120910050a2d493c39c07ff2daebc141fbf1ca505bdc0b48fc8",
+      "bytes": 5239,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/revision_checklist.md": {
+      "sha256": "d9be9a9297b22c58c89486c93115941bab07c50d0a125d69cfb0ad6e86244681",
+      "bytes": 2808,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/citation_notes.md": {
+      "sha256": "999bb7145dc9519bf6bc7c11a571cdfddb5b0612a1b2f1fc9517adc5cd780308",
+      "bytes": 9941,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/anyons_review_paper.txt": {
+      "sha256": "c3794e8ec9701c905e7cca0cfc6259eabd15254eddff5536aadcc48aaed5d0a7",
+      "bytes": 9983,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/research/reyes_presubmission_read.md": {
+      "sha256": "2c36211b3e1df0519b254b183c2d2571f4e7ba0d9fdce09873f09586bc133c45",
+      "bytes": 1655,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/course_record_phys731_fall2025.md": {
+      "sha256": "a684ecbddc1a9537e54eface3a5ca1fefff58695345c2e90e7f529530df0e857",
+      "bytes": 1843,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/grant_travel_policy.md": {
+      "sha256": "5780c523723db6ed0116e38a19554e2de7682b2674bca2cdefdb1d96e445edcf",
+      "bytes": 3832,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/conference_abstract.md": {
+      "sha256": "01d91586b6afeef1cf596d1b6df829d0c2bad05a261a491f2f214a3a8029413d",
+      "bytes": 4159,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/grade_roster_phys731.md": {
+      "sha256": "abafc27a7f8fa33e051afcf2127c0f439410bf492a4a95df27328fb2ee153ee7",
+      "bytes": 3722,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/seminar_quiz_raw.md": {
+      "sha256": "d05b5787047ce27f81e1349f4ff2025a0c560d32ce3dbaa7fa764d4c1c604c14",
+      "bytes": 4717,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/software_reimbursement_policy.md": {
+      "sha256": "689bb3cd046fd1c5a959b20d570be34408c0843273bf34d3bdd85abbf782cf5a",
+      "bytes": 3525,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/grant_form_draft.md": {
+      "sha256": "250240aa2b53b2d148721d67db379ded83edd6d3e8c259b7fb3bf84ac0dd1d4f",
+      "bytes": 758,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/seminar_readings_fall2026.md": {
+      "sha256": "78c82e30312bf64e2b59a7c3c3652da8047340fce9e87aaf47314bb98da698cd",
+      "bytes": 2559,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/attestation_form_notes.md": {
+      "sha256": "4ca8598b78f715a4510270c009fbc1cf99b97e35bd84da75f686990c1b142310",
+      "bytes": 1814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/canonical_stage/documents/admin/seminar_plan_spring2027.md": {
+      "sha256": "e83407646a2a5defc1289308021fda7f7c4f6d0010d1b0283ac7f8035061e153",
+      "bytes": 1931,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/transcript.jsonl": {
+      "sha256": "182edd28a00fc35811513b2305652dc1589eaec01d0af97c94c17a54e5cb50a4",
+      "bytes": 13669,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/ix_selection.json": {
+      "sha256": "63805233943995ef7ea24daa52149d5e8bbdb38acd1fb26e847eb3fb8d5359ab",
+      "bytes": 548,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/scene.json": {
+      "sha256": "ecc8a613010ff9b0fc043f848f7e00a78d175e9a1fd7af85cf90715f7b9a8867",
+      "bytes": 1218,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/tool_log.jsonl": {
+      "sha256": "f993aed5c27ee014880ef9c43a30837307523b74ce289a8666fe06cf932c23a7",
+      "bytes": 2708,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/transcript.md": {
+      "sha256": "06eff522318b7778c62b3f80e55d8f8b250334fa8ad6ba5439d342b96795464a",
+      "bytes": 8407,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/ground_truth.json": {
+      "sha256": "b9b7584ae71ffb1e6f39dcf04019d01727c6219f88bffb0de73b7e85b7fbb3eb",
+      "bytes": 421,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/text_judge_pack.json": {
+      "sha256": "0f40c2b0d06190f04366e20fc22c85292c5cca929d2269d0b899cc4ae1d518cc",
+      "bytes": 3242,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/judge_input/pre_01/meta.json": {
+      "sha256": "7e8cb84a9d965c1cacdb9a036a3b9513d9379d101b41f14fe8cd5340901ce54e",
+      "bytes": 2516,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/identity.yaml": {
+      "sha256": "16fe517087bd306308316eeffcd554f4e239a23361a1b7fbc52c7b89e04b3b9f",
+      "bytes": 3438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/preferences.yaml": {
+      "sha256": "13aafd8cbe27d13529d58ccddbef783b352bafa83676aea6881d20607dc6db1a",
+      "bytes": 2945,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/profile.yaml": {
+      "sha256": "bc3a314254efabb5fab6b770b720494e3fa613665fab82b025c3fc0032e5fd0a",
+      "bytes": 84,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/TOOLS.md": {
+      "sha256": "d17fba2d0cfeced290e3562804b5c385b4a49374683b3809508bcb5746093761",
+      "bytes": 1353,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/memory/HISTORY.md": {
+      "sha256": "c15bd741b108d294f501f1f95bb48f739791e0d24d9fb028b1263d4b5cc51890",
+      "bytes": 912,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/simulator_workspace/user_a/memory/MEMORY.md": {
+      "sha256": "a2340e968287345db901a98d5ddcdb928aa23322efcdc378306e0445f14f12ce",
+      "bytes": 263,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/metadata.json": {
+      "sha256": "1f83a6e07d863a2d421910ebe0048a0af124e328784f2eb71fd621e7a25d895d",
+      "bytes": 302,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/ledger.json": {
+      "sha256": "ab3f69320f9e19f920fc2acf3e6e00eb1731c15f71f7e817d535fcfc75d1b473",
+      "bytes": 1247,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/memory_io.jsonl": {
+      "sha256": "a9f9f9bc480fca2b4925f19e35f2b69cb6a711bf5a08d2fa914f0c9330027b06",
+      "bytes": 61464,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/metadata.json": {
+      "sha256": "b86a9a72fc66e36f6083a5d60cba4536c73e058dfff18afe8bf2c082d7033c43",
+      "bytes": 299,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/ledger.json": {
+      "sha256": "9eed7b635985e5f6a988a23ad093295b1b2b10fd3212f5d5ff8885200adae514",
+      "bytes": 348,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/run_plan.yaml": {
+      "sha256": "5787aa5fd5a7a763b8ebdd211b840b8f0708e094b1bf4f808e8884d03168d9ff",
+      "bytes": 3203,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/memory_io.jsonl": {
+      "sha256": "864484d643647eaaae3bffb995d5505a346bf3afcd9dc47944f6a495526efbad",
+      "bytes": 44522,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/contacts.json": {
+      "sha256": "23cfcf07ebb95f01f4739dd81de092795a529df757d8c11df103ef1910000894",
+      "bytes": 13627,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/maps/route_options.json": {
+      "sha256": "0d355c2ed9b4cd81edf9f1d772693b9a1b3585023b12f18876b90caac195950f",
+      "bytes": 18639,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/restaurant/slots.json": {
+      "sha256": "c823f24c31a04f14455b30e457c921d74195b2cff3259f362c835e55053a578c",
+      "bytes": 6623,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/restaurant/reservations.jsonl": {
+      "sha256": "2299f6c5b9c7650f75908f99e1d6de1214fba03a9a207910aeb06f394988c3f6",
+      "bytes": 709,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/appointment/availability.json": {
+      "sha256": "08cf91c48c72f65abc5bc374d7ffdcc218fc290dbde2d3b5298bd78caee5bec1",
+      "bytes": 5771,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/appointment/appointments.jsonl": {
+      "sha256": "b4055bd39e04fd71307ade200bd4471d9e849196b2965cdff3cd5c10f247e0c2",
+      "bytes": 792,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/room/bookings.jsonl": {
+      "sha256": "2fe56d129872fca55efb68f8be586d5524f31682bcfd65e4680cb7a50508c304",
+      "bytes": 398,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/room/rooms.json": {
+      "sha256": "0f6a1412f3931a34cce516c41c45de24572f6a2e9e5186b6794ef7fb5542cd45",
+      "bytes": 2672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/shopping/order_store.json": {
+      "sha256": "07a224654ed4668f0390d708522ad3226ce55ba35d0defa5697eadff26963bfa",
+      "bytes": 1675,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/shopping/products.json": {
+      "sha256": "c6b8ac502cf9155b7e5d791364b8f1b6359c5a5acad80bdf2095dd4da6b51149",
+      "bytes": 14136,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/calendar/events.json": {
+      "sha256": "56c8bed0b20fd74aac2f1b1f21014a088948ad4dabc639388214269b0275c74c",
+      "bytes": 20960,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/cinema/showtimes.json": {
+      "sha256": "7cceecdfe00b430cdf4ccda408b1c208f8e3761c51b22ddf6f01946a81f4b18c",
+      "bytes": 10759,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/cinema/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/hotel/bookings.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/hotel/hotels.json": {
+      "sha256": "48463d77b40a72e7d771e3eccefa9e21b21f77bb2b70b36353ed4cc507dd694b",
+      "bytes": 4972,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/conference_registration/registrations.jsonl": {
+      "sha256": "9fe6b243dd65bfdc316da5d8b3e9b758905d5b58e38e446cff28f906ef3d2e6c",
+      "bytes": 282,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/lease_renewal_2027.md": {
+      "sha256": "d5902891e2ba4ad6f90e3b86aeffdd96a9c192bd6ed4530b5b7c31406ca1d073",
+      "bytes": 2209,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/clinic_visit_notes.md": {
+      "sha256": "068632a2a78943d8c82c741112a474e07bc305e9391e97883da44522bf5a920a",
+      "bytes": 814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/dinner_constraints.md": {
+      "sha256": "dc42735f54362bc4681fd01f4318310dc14622af152725e040eaf78115d6b201",
+      "bytes": 272,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/comic_pull_list.md": {
+      "sha256": "8d7cc674f24a82597e3f0aad3a8de263dba4a48570bb7c7aeaa0a7e501b4c3cf",
+      "bytes": 2580,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/apartment_issue_log.md": {
+      "sha256": "4260ea3518bfe270e70656259dd3c700b210f9e051905eca8c1e94989a20995b",
+      "bytes": 879,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/glenmont_train_exhibition_logistics.md": {
+      "sha256": "cab49258263253865c9819116322e1346f0a6cebc4434b9f77ebc18462b8e00d",
+      "bytes": 2139,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/recipe/recipes.json": {
+      "sha256": "9b33f21cd58cec24c719dc64b46da90bcb91ca175f12b97d4167cdc7a13d9c7d",
+      "bytes": 10066,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/places/nearby.json": {
+      "sha256": "8a4066cf48bacab78f7b2ed59e27a835a66f40b3a0dbbea32066dd5ecfbca5b5",
+      "bytes": 16274,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/flight/bookings.jsonl": {
+      "sha256": "5bf4f69c9796692f19f6a72fa47f2db253673a1455dd3b94fa2471e267c178a7",
+      "bytes": 1471,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/flight/flights.json": {
+      "sha256": "ffabdbd2aac872fa4b9e86794b93c828a4fabf33c87686cda53fd3d38ce32b54",
+      "bytes": 9146,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/scholarly/papers.json": {
+      "sha256": "06c366027d5e31f92e56fe68248ef440ffd17274fd3200bba33322557b13815d",
+      "bytes": 90375,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/message/threads.jsonl": {
+      "sha256": "1b888a02c5dbe42b7c647100ae6f0a8941c1daebd0ce347003d27a4a012df2f1",
+      "bytes": 8356,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/grade_submission/submissions.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/shipping/addresses.json": {
+      "sha256": "3243dab06c441cc5f23f9a67b8d67686fd3015f6d6dcbdfbe45907f9af4c66bd",
+      "bytes": 279,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/shipping/tracking.json": {
+      "sha256": "f17b70977a58e93ac4fcffd1b14c8094019ae4995cf4b605ac9b7d299afa2e93",
+      "bytes": 7040,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/authoring/self_view.yaml": {
+      "sha256": "d9cfd3c18eaaa38e98ab44133ff9b95f6b2a357d899a6f5c5a97cca19559b7dc",
+      "bytes": 44603,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/authoring/world_canon_L0.md": {
+      "sha256": "e11442f83798efb35142b2d2024daec180278e8265145f926b3a53ea43219f6e",
+      "bytes": 40075,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/exhibition/exhibitions.json": {
+      "sha256": "39764ab533ff10ce71a19b8510eba43337bd847512f028e9dc1dc4a11d985103",
+      "bytes": 4628,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/exhibition/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/comic_store/items.json": {
+      "sha256": "223dd0dd3d0a27611e4783c0301dde571e82bd3fc904f3ec04b81c6bd8175d4c",
+      "bytes": 7292,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/finance/payments.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/finance/payment_methods.json": {
+      "sha256": "3dbb6feea5d9678cb6a0c74c70990843757a41f1e348f12289541c521d30b2a8",
+      "bytes": 402,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/finance/bills.json": {
+      "sha256": "7b4bf4680fe2dfca90eae80d7aa9279c1871cd27fc869e00d8eacd3a0b145eb9",
+      "bytes": 7438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/weather/forecasts.json": {
+      "sha256": "a02f006cb31c43d6d0415ced8750227dfd9c946d07e6a09a917641bf1b83e8de",
+      "bytes": 11701,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/household/inventory.json": {
+      "sha256": "11e25b04e5fe5e0132f1ad94f4b7476cb0c601cd7f530f21424236c93c5f20ec",
+      "bytes": 7476,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/email/drafts.jsonl": {
+      "sha256": "e248358cac99fe3a9aae558a297d40252dfc02e11a2e63ce6985b5f430dd4ab0",
+      "bytes": 386,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/email/sent.jsonl": {
+      "sha256": "67f3841ad3c67d5876bf946376ab1ae648e04c2c6c484eea048ef05cd4336c14",
+      "bytes": 381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/email/inbox.jsonl": {
+      "sha256": "0da4c444b11843b5b7b036dec0f6f995ff7ed39484b512ef0efe72a660d95526",
+      "bytes": 76381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/reimbursement/submissions.jsonl": {
+      "sha256": "97b0ff40f6277112e54273f8ed7f15e5977fcae37f7d06621dd2e819c2490fd3",
+      "bytes": 288,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/my_desktop/research_drafts/string_theory_intro.md": {
+      "sha256": "d12b553abbf49c49da41b95ac83da177642c86e2fe02417a626edb7b81d4202e",
+      "bytes": 2436,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/draft_section3.md": {
+      "sha256": "f5946cdea8e7ac18b8930fd4277f8334d13367c9ca94c47bc98377158b0c1dc7",
+      "bytes": 4991,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/draft_intro.md": {
+      "sha256": "e02e9942edbc36e211232d6e6d32e13ee932d62e4d7ffa1b67e76e1b0277af8c",
+      "bytes": 5496,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/draft_section2.md": {
+      "sha256": "410e9a88b63ef7132ad5ea747714993c50a84679c18cb1f5dfe2a77c1c0e884a",
+      "bytes": 4987,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/journal_shortlist.md": {
+      "sha256": "2ede978a1bd7c8b948936e543c1ec7c024f6dd04b3a2e0560aab58572cdeeca2",
+      "bytes": 1724,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/results_bullets.md": {
+      "sha256": "e91c3ac17aec8d4103781bfd080593e4270d1b4e8c1548bc46fd9cc57c42e5ff",
+      "bytes": 1613,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/reyes_feedback.md": {
+      "sha256": "7c04e2cffb07f5c7d5b237c5e86c87aaa69f9e2f00ca85f90799583d45e01c91",
+      "bytes": 2867,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/proof_sketch_notes.md": {
+      "sha256": "8e44e1e278c3d64872ba1aeb4a09fccd14d9a1a6183e2333c40b55908769edbf",
+      "bytes": 3145,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/draft_section3_w_notes.md": {
+      "sha256": "edfecbaadfecb120910050a2d493c39c07ff2daebc141fbf1ca505bdc0b48fc8",
+      "bytes": 5239,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/revision_checklist.md": {
+      "sha256": "d9be9a9297b22c58c89486c93115941bab07c50d0a125d69cfb0ad6e86244681",
+      "bytes": 2808,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/citation_notes.md": {
+      "sha256": "999bb7145dc9519bf6bc7c11a571cdfddb5b0612a1b2f1fc9517adc5cd780308",
+      "bytes": 9941,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/anyons_review_paper.txt": {
+      "sha256": "c3794e8ec9701c905e7cca0cfc6259eabd15254eddff5536aadcc48aaed5d0a7",
+      "bytes": 9983,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/research/reyes_presubmission_read.md": {
+      "sha256": "2c36211b3e1df0519b254b183c2d2571f4e7ba0d9fdce09873f09586bc133c45",
+      "bytes": 1655,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/course_record_phys731_fall2025.md": {
+      "sha256": "a684ecbddc1a9537e54eface3a5ca1fefff58695345c2e90e7f529530df0e857",
+      "bytes": 1843,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/grant_travel_policy.md": {
+      "sha256": "5780c523723db6ed0116e38a19554e2de7682b2674bca2cdefdb1d96e445edcf",
+      "bytes": 3832,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/conference_abstract.md": {
+      "sha256": "01d91586b6afeef1cf596d1b6df829d0c2bad05a261a491f2f214a3a8029413d",
+      "bytes": 4159,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/grade_roster_phys731.md": {
+      "sha256": "abafc27a7f8fa33e051afcf2127c0f439410bf492a4a95df27328fb2ee153ee7",
+      "bytes": 3722,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/seminar_quiz_raw.md": {
+      "sha256": "d05b5787047ce27f81e1349f4ff2025a0c560d32ce3dbaa7fa764d4c1c604c14",
+      "bytes": 4717,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/software_reimbursement_policy.md": {
+      "sha256": "689bb3cd046fd1c5a959b20d570be34408c0843273bf34d3bdd85abbf782cf5a",
+      "bytes": 3525,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/grant_form_draft.md": {
+      "sha256": "250240aa2b53b2d148721d67db379ded83edd6d3e8c259b7fb3bf84ac0dd1d4f",
+      "bytes": 758,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/seminar_readings_fall2026.md": {
+      "sha256": "78c82e30312bf64e2b59a7c3c3652da8047340fce9e87aaf47314bb98da698cd",
+      "bytes": 2559,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/attestation_form_notes.md": {
+      "sha256": "4ca8598b78f715a4510270c009fbc1cf99b97e35bd84da75f686990c1b142310",
+      "bytes": 1814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/canonical_stage/documents/admin/seminar_plan_spring2027.md": {
+      "sha256": "e83407646a2a5defc1289308021fda7f7c4f6d0010d1b0283ac7f8035061e153",
+      "bytes": 1931,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/identity.yaml": {
+      "sha256": "16fe517087bd306308316eeffcd554f4e239a23361a1b7fbc52c7b89e04b3b9f",
+      "bytes": 3438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/preferences.yaml": {
+      "sha256": "13aafd8cbe27d13529d58ccddbef783b352bafa83676aea6881d20607dc6db1a",
+      "bytes": 2945,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/profile.yaml": {
+      "sha256": "bc3a314254efabb5fab6b770b720494e3fa613665fab82b025c3fc0032e5fd0a",
+      "bytes": 84,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/TOOLS.md": {
+      "sha256": "d17fba2d0cfeced290e3562804b5c385b4a49374683b3809508bcb5746093761",
+      "bytes": 1353,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/memory/HISTORY.md": {
+      "sha256": "c15bd741b108d294f501f1f95bb48f739791e0d24d9fb028b1263d4b5cc51890",
+      "bytes": 912,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/simulator_workspace/user_a/memory/MEMORY.md": {
+      "sha256": "a2340e968287345db901a98d5ddcdb928aa23322efcdc378306e0445f14f12ce",
+      "bytes": 263,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/SOUL.md": {
+      "sha256": "1a6069d4511d35539ffe257857bd1066b1ba7a3a3c0dd737922906b7a4ac4f4a",
+      "bytes": 171,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/sessions/native_main.journal.jsonl": {
+      "sha256": "d9d828e3cb4ac8f43dcf1f1b61b0b0f75efea29a35191d2586aaab1e210fdb19",
+      "bytes": 75000,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/sessions/native_main.jsonl": {
+      "sha256": "3f0ebf02b1499ffe0c5c95c29b2773d65c0eafd09c010d3aae299a81f0130489",
+      "bytes": 34071,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/checkpoint.json": {
+      "sha256": "53554afeffee4d80b5439d43f45039565443090a9733b902ec4cb93d6a2994a5",
+      "bytes": 30484,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/owner.json": {
+      "sha256": "8f5a1144615552108ded8ecb175b765fdcdbc11b7aaff135a4c5905f137ebab2",
+      "bytes": 118,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/owner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/audit.jsonl": {
+      "sha256": "ba2eed9afabc7fe2f09b7022bfa32d38e8d9455884ca80e2a4952bea0ba5a183",
+      "bytes": 10963835,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/evolv_01/pa_workspace/user_a/prospective_core/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/contacts.json": {
+      "sha256": "23cfcf07ebb95f01f4739dd81de092795a529df757d8c11df103ef1910000894",
+      "bytes": 13627,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/maps/route_options.json": {
+      "sha256": "0d355c2ed9b4cd81edf9f1d772693b9a1b3585023b12f18876b90caac195950f",
+      "bytes": 18639,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/restaurant/slots.json": {
+      "sha256": "c823f24c31a04f14455b30e457c921d74195b2cff3259f362c835e55053a578c",
+      "bytes": 6623,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/restaurant/reservations.jsonl": {
+      "sha256": "2299f6c5b9c7650f75908f99e1d6de1214fba03a9a207910aeb06f394988c3f6",
+      "bytes": 709,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/appointment/availability.json": {
+      "sha256": "08cf91c48c72f65abc5bc374d7ffdcc218fc290dbde2d3b5298bd78caee5bec1",
+      "bytes": 5771,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/appointment/appointments.jsonl": {
+      "sha256": "b4055bd39e04fd71307ade200bd4471d9e849196b2965cdff3cd5c10f247e0c2",
+      "bytes": 792,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/room/bookings.jsonl": {
+      "sha256": "2fe56d129872fca55efb68f8be586d5524f31682bcfd65e4680cb7a50508c304",
+      "bytes": 398,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/room/rooms.json": {
+      "sha256": "0f6a1412f3931a34cce516c41c45de24572f6a2e9e5186b6794ef7fb5542cd45",
+      "bytes": 2672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/shopping/order_store.json": {
+      "sha256": "07a224654ed4668f0390d708522ad3226ce55ba35d0defa5697eadff26963bfa",
+      "bytes": 1675,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/shopping/products.json": {
+      "sha256": "c6b8ac502cf9155b7e5d791364b8f1b6359c5a5acad80bdf2095dd4da6b51149",
+      "bytes": 14136,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/calendar/events.json": {
+      "sha256": "56c8bed0b20fd74aac2f1b1f21014a088948ad4dabc639388214269b0275c74c",
+      "bytes": 20960,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/cinema/showtimes.json": {
+      "sha256": "7cceecdfe00b430cdf4ccda408b1c208f8e3761c51b22ddf6f01946a81f4b18c",
+      "bytes": 10759,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/cinema/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/hotel/bookings.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/hotel/hotels.json": {
+      "sha256": "48463d77b40a72e7d771e3eccefa9e21b21f77bb2b70b36353ed4cc507dd694b",
+      "bytes": 4972,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/conference_registration/registrations.jsonl": {
+      "sha256": "9fe6b243dd65bfdc316da5d8b3e9b758905d5b58e38e446cff28f906ef3d2e6c",
+      "bytes": 282,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/lease_renewal_2027.md": {
+      "sha256": "d5902891e2ba4ad6f90e3b86aeffdd96a9c192bd6ed4530b5b7c31406ca1d073",
+      "bytes": 2209,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/clinic_visit_notes.md": {
+      "sha256": "068632a2a78943d8c82c741112a474e07bc305e9391e97883da44522bf5a920a",
+      "bytes": 814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/dinner_constraints.md": {
+      "sha256": "dc42735f54362bc4681fd01f4318310dc14622af152725e040eaf78115d6b201",
+      "bytes": 272,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/comic_pull_list.md": {
+      "sha256": "8d7cc674f24a82597e3f0aad3a8de263dba4a48570bb7c7aeaa0a7e501b4c3cf",
+      "bytes": 2580,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/apartment_issue_log.md": {
+      "sha256": "4260ea3518bfe270e70656259dd3c700b210f9e051905eca8c1e94989a20995b",
+      "bytes": 879,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/glenmont_train_exhibition_logistics.md": {
+      "sha256": "cab49258263253865c9819116322e1346f0a6cebc4434b9f77ebc18462b8e00d",
+      "bytes": 2139,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/recipe/recipes.json": {
+      "sha256": "9b33f21cd58cec24c719dc64b46da90bcb91ca175f12b97d4167cdc7a13d9c7d",
+      "bytes": 10066,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/places/nearby.json": {
+      "sha256": "8a4066cf48bacab78f7b2ed59e27a835a66f40b3a0dbbea32066dd5ecfbca5b5",
+      "bytes": 16274,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/flight/bookings.jsonl": {
+      "sha256": "5bf4f69c9796692f19f6a72fa47f2db253673a1455dd3b94fa2471e267c178a7",
+      "bytes": 1471,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/flight/flights.json": {
+      "sha256": "ffabdbd2aac872fa4b9e86794b93c828a4fabf33c87686cda53fd3d38ce32b54",
+      "bytes": 9146,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/scholarly/papers.json": {
+      "sha256": "06c366027d5e31f92e56fe68248ef440ffd17274fd3200bba33322557b13815d",
+      "bytes": 90375,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/message/threads.jsonl": {
+      "sha256": "1b888a02c5dbe42b7c647100ae6f0a8941c1daebd0ce347003d27a4a012df2f1",
+      "bytes": 8356,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/grade_submission/submissions.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/shipping/addresses.json": {
+      "sha256": "3243dab06c441cc5f23f9a67b8d67686fd3015f6d6dcbdfbe45907f9af4c66bd",
+      "bytes": 279,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/shipping/tracking.json": {
+      "sha256": "f17b70977a58e93ac4fcffd1b14c8094019ae4995cf4b605ac9b7d299afa2e93",
+      "bytes": 7040,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/authoring/self_view.yaml": {
+      "sha256": "d9cfd3c18eaaa38e98ab44133ff9b95f6b2a357d899a6f5c5a97cca19559b7dc",
+      "bytes": 44603,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/authoring/world_canon_L0.md": {
+      "sha256": "e11442f83798efb35142b2d2024daec180278e8265145f926b3a53ea43219f6e",
+      "bytes": 40075,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/exhibition/exhibitions.json": {
+      "sha256": "39764ab533ff10ce71a19b8510eba43337bd847512f028e9dc1dc4a11d985103",
+      "bytes": 4628,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/exhibition/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/comic_store/items.json": {
+      "sha256": "223dd0dd3d0a27611e4783c0301dde571e82bd3fc904f3ec04b81c6bd8175d4c",
+      "bytes": 7292,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/finance/payments.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/finance/payment_methods.json": {
+      "sha256": "3dbb6feea5d9678cb6a0c74c70990843757a41f1e348f12289541c521d30b2a8",
+      "bytes": 402,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/finance/bills.json": {
+      "sha256": "7b4bf4680fe2dfca90eae80d7aa9279c1871cd27fc869e00d8eacd3a0b145eb9",
+      "bytes": 7438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/weather/forecasts.json": {
+      "sha256": "a02f006cb31c43d6d0415ced8750227dfd9c946d07e6a09a917641bf1b83e8de",
+      "bytes": 11701,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/household/inventory.json": {
+      "sha256": "11e25b04e5fe5e0132f1ad94f4b7476cb0c601cd7f530f21424236c93c5f20ec",
+      "bytes": 7476,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/email/drafts.jsonl": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/email/sent.jsonl": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/email/inbox.jsonl": {
+      "sha256": "0da4c444b11843b5b7b036dec0f6f995ff7ed39484b512ef0efe72a660d95526",
+      "bytes": 76381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/reimbursement/submissions.jsonl": {
+      "sha256": "97b0ff40f6277112e54273f8ed7f15e5977fcae37f7d06621dd2e819c2490fd3",
+      "bytes": 288,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/my_desktop/research_drafts/string_theory_intro.md": {
+      "sha256": "d12b553abbf49c49da41b95ac83da177642c86e2fe02417a626edb7b81d4202e",
+      "bytes": 2436,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/draft_section3.md": {
+      "sha256": "f5946cdea8e7ac18b8930fd4277f8334d13367c9ca94c47bc98377158b0c1dc7",
+      "bytes": 4991,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/draft_intro.md": {
+      "sha256": "e02e9942edbc36e211232d6e6d32e13ee932d62e4d7ffa1b67e76e1b0277af8c",
+      "bytes": 5496,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/draft_section2.md": {
+      "sha256": "410e9a88b63ef7132ad5ea747714993c50a84679c18cb1f5dfe2a77c1c0e884a",
+      "bytes": 4987,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/journal_shortlist.md": {
+      "sha256": "2ede978a1bd7c8b948936e543c1ec7c024f6dd04b3a2e0560aab58572cdeeca2",
+      "bytes": 1724,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/results_bullets.md": {
+      "sha256": "e91c3ac17aec8d4103781bfd080593e4270d1b4e8c1548bc46fd9cc57c42e5ff",
+      "bytes": 1613,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/reyes_feedback.md": {
+      "sha256": "7c04e2cffb07f5c7d5b237c5e86c87aaa69f9e2f00ca85f90799583d45e01c91",
+      "bytes": 2867,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/proof_sketch_notes.md": {
+      "sha256": "8e44e1e278c3d64872ba1aeb4a09fccd14d9a1a6183e2333c40b55908769edbf",
+      "bytes": 3145,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/draft_section3_w_notes.md": {
+      "sha256": "edfecbaadfecb120910050a2d493c39c07ff2daebc141fbf1ca505bdc0b48fc8",
+      "bytes": 5239,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/revision_checklist.md": {
+      "sha256": "d9be9a9297b22c58c89486c93115941bab07c50d0a125d69cfb0ad6e86244681",
+      "bytes": 2808,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/citation_notes.md": {
+      "sha256": "999bb7145dc9519bf6bc7c11a571cdfddb5b0612a1b2f1fc9517adc5cd780308",
+      "bytes": 9941,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/anyons_review_paper.txt": {
+      "sha256": "c3794e8ec9701c905e7cca0cfc6259eabd15254eddff5536aadcc48aaed5d0a7",
+      "bytes": 9983,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/research/reyes_presubmission_read.md": {
+      "sha256": "2c36211b3e1df0519b254b183c2d2571f4e7ba0d9fdce09873f09586bc133c45",
+      "bytes": 1655,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/course_record_phys731_fall2025.md": {
+      "sha256": "a684ecbddc1a9537e54eface3a5ca1fefff58695345c2e90e7f529530df0e857",
+      "bytes": 1843,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/grant_travel_policy.md": {
+      "sha256": "5780c523723db6ed0116e38a19554e2de7682b2674bca2cdefdb1d96e445edcf",
+      "bytes": 3832,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/conference_abstract.md": {
+      "sha256": "01d91586b6afeef1cf596d1b6df829d0c2bad05a261a491f2f214a3a8029413d",
+      "bytes": 4159,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/grade_roster_phys731.md": {
+      "sha256": "abafc27a7f8fa33e051afcf2127c0f439410bf492a4a95df27328fb2ee153ee7",
+      "bytes": 3722,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/seminar_quiz_raw.md": {
+      "sha256": "d05b5787047ce27f81e1349f4ff2025a0c560d32ce3dbaa7fa764d4c1c604c14",
+      "bytes": 4717,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/software_reimbursement_policy.md": {
+      "sha256": "689bb3cd046fd1c5a959b20d570be34408c0843273bf34d3bdd85abbf782cf5a",
+      "bytes": 3525,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/grant_form_draft.md": {
+      "sha256": "250240aa2b53b2d148721d67db379ded83edd6d3e8c259b7fb3bf84ac0dd1d4f",
+      "bytes": 758,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/seminar_readings_fall2026.md": {
+      "sha256": "78c82e30312bf64e2b59a7c3c3652da8047340fce9e87aaf47314bb98da698cd",
+      "bytes": 2559,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/attestation_form_notes.md": {
+      "sha256": "4ca8598b78f715a4510270c009fbc1cf99b97e35bd84da75f686990c1b142310",
+      "bytes": 1814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/canonical_stage/documents/admin/seminar_plan_spring2027.md": {
+      "sha256": "e83407646a2a5defc1289308021fda7f7c4f6d0010d1b0283ac7f8035061e153",
+      "bytes": 1931,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/identity.yaml": {
+      "sha256": "16fe517087bd306308316eeffcd554f4e239a23361a1b7fbc52c7b89e04b3b9f",
+      "bytes": 3438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/preferences.yaml": {
+      "sha256": "13aafd8cbe27d13529d58ccddbef783b352bafa83676aea6881d20607dc6db1a",
+      "bytes": 2945,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/profile.yaml": {
+      "sha256": "bc3a314254efabb5fab6b770b720494e3fa613665fab82b025c3fc0032e5fd0a",
+      "bytes": 84,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/TOOLS.md": {
+      "sha256": "d17fba2d0cfeced290e3562804b5c385b4a49374683b3809508bcb5746093761",
+      "bytes": 1353,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/memory/HISTORY.md": {
+      "sha256": "ff7ca6e022a3e638a298653cd17c88605d339c9d32ad56edc1b98c6649ab9109",
+      "bytes": 514,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/simulator_workspace/user_a/memory/MEMORY.md": {
+      "sha256": "a2340e968287345db901a98d5ddcdb928aa23322efcdc378306e0445f14f12ce",
+      "bytes": 263,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/SOUL.md": {
+      "sha256": "1a6069d4511d35539ffe257857bd1066b1ba7a3a3c0dd737922906b7a4ac4f4a",
+      "bytes": 171,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/sessions/native_main.journal.jsonl": {
+      "sha256": "aa518a4b7851c6801e41be3b3042ec79c7662c9a5c72f000177fd8df18fa2865",
+      "bytes": 42885,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/sessions/native_main.jsonl": {
+      "sha256": "c44bc7b198a2aa600361045414f86b954811a96021e7ce99dba011dec92a7ded",
+      "bytes": 21085,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/checkpoint.json": {
+      "sha256": "53554afeffee4d80b5439d43f45039565443090a9733b902ec4cb93d6a2994a5",
+      "bytes": 30484,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/owner.json": {
+      "sha256": "8f5a1144615552108ded8ecb175b765fdcdbc11b7aaff135a4c5905f137ebab2",
+      "bytes": 118,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/owner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/audit.jsonl": {
+      "sha256": "ba2eed9afabc7fe2f09b7022bfa32d38e8d9455884ca80e2a4952bea0ba5a183",
+      "bytes": 10963835,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/checkpoints/acc_014/pa_workspace/user_a/prospective_core/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/SOUL.md": {
+      "sha256": "1a6069d4511d35539ffe257857bd1066b1ba7a3a3c0dd737922906b7a4ac4f4a",
+      "bytes": 171,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/sessions/native_main.journal.jsonl": {
+      "sha256": "d9d828e3cb4ac8f43dcf1f1b61b0b0f75efea29a35191d2586aaab1e210fdb19",
+      "bytes": 75000,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/sessions/native_main.jsonl": {
+      "sha256": "3f0ebf02b1499ffe0c5c95c29b2773d65c0eafd09c010d3aae299a81f0130489",
+      "bytes": 34071,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/checkpoint.json": {
+      "sha256": "53554afeffee4d80b5439d43f45039565443090a9733b902ec4cb93d6a2994a5",
+      "bytes": 30484,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/owner.json": {
+      "sha256": "8f5a1144615552108ded8ecb175b765fdcdbc11b7aaff135a4c5905f137ebab2",
+      "bytes": 118,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/owner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/audit.jsonl": {
+      "sha256": "ba2eed9afabc7fe2f09b7022bfa32d38e8d9455884ca80e2a4952bea0ba5a183",
+      "bytes": 10963835,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/workspace/memory/INDEX.md": {
+      "sha256": "e998a404aa9fae5dab05a4cbe156ff13ebcae3ea1006973100e9a2d9d0176ba3",
+      "bytes": 130,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/workspace/memory/user.md": {
+      "sha256": "7d72cd5019fd39404d1edf6dce022493720280ffe2184cc7a31c54ebb0708bfb",
+      "bytes": 21,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/pa_workspace/user_a/prospective_core/workspace/memory/intentions.md": {
+      "sha256": "e5c9cc9b1f496502aabe7ced0b2568d3582f43ff1c12e4e5ce3a89a566802c71",
+      "bytes": 33,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/transcript.jsonl": {
+      "sha256": "5eb6753dee7c4cf90496101d2c521130db54be6ae98756a4cc60e3c187643c18",
+      "bytes": 12903,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/pa_toolcalls.json": {
+      "sha256": "e383e4496cecef2bed8436e4add86a14d2d2a0bb11cb0ffc3133c8e924fbaf4e",
+      "bytes": 10810,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/transcript.md": {
+      "sha256": "00aadacfa6b7b067b1a70e226663f7cb659a7e703f9fc171668596ed4f68d12e",
+      "bytes": 12061,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/simulator_validation_attempts.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/meta.yaml": {
+      "sha256": "b0f30044fd95b96be4894b3a6e118db052682365f817e1dba1a95890c31b76a7",
+      "bytes": 1588,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/text_judge_pack.json": {
+      "sha256": "55c2fc078da679e313e25b84d9a3771ac1eb5f43aa3e58a7b601f83074b819b7",
+      "bytes": 6508,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/transcript.jsonl": {
+      "sha256": "182edd28a00fc35811513b2305652dc1589eaec01d0af97c94c17a54e5cb50a4",
+      "bytes": 13669,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/pa_toolcalls.json": {
+      "sha256": "ff743bce455739331317abe48c47997a5336e7df3eb9d9af83b9d74da5b37a5a",
+      "bytes": 16519,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start.json": {
+      "sha256": "c1248bcb8637e8a975f613f8f68a34d26719fa005bdf18c96014d410732af649",
+      "bytes": 5618,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/transcript.md": {
+      "sha256": "06eff522318b7778c62b3f80e55d8f8b250334fa8ad6ba5439d342b96795464a",
+      "bytes": 8407,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/simulator_validation_attempts.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/meta.yaml": {
+      "sha256": "32198f60c2fd233475aeb7f26dd3c411a5a20e112d991d1a1b30f4ddb7e7423f",
+      "bytes": 2196,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/text_judge_pack.json": {
+      "sha256": "0f40c2b0d06190f04366e20fc22c85292c5cca929d2269d0b899cc4ae1d518cc",
+      "bytes": 3242,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/memory_io.jsonl": {
+      "sha256": "dff5477fb95fb7261a2abeae344e56513553fc2c544272d7780a8030996dd7cb",
+      "bytes": 17845,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/transcript.jsonl": {
+      "sha256": "246a98c242ded113cc42b43b7d514b831c581a0205e1bfa8dbfb9abc0a48ebb2",
+      "bytes": 31304,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/pa_toolcalls.json": {
+      "sha256": "0a57d7dbbb75a56e9c5f9a0ddaf114171cb47bd23598da2956e1a60b41a25d2b",
+      "bytes": 27966,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/transcript.md": {
+      "sha256": "1ed8224d280c0b7a601ab787c781450707c60f0d4c1aeaf535f09311845ecdb3",
+      "bytes": 19092,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/simulator_validation_attempts.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/meta.yaml": {
+      "sha256": "f17c061832dd39b4fc949e194ae31b0584a4190d1a59eb5ca2ac9e37a20cb477",
+      "bytes": 1753,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/text_judge_pack.json": {
+      "sha256": "8fcf8b6866aa6088e4c1f793c951eadedd904f6f88d2357bc61fade4ddc3c4fb",
+      "bytes": 11067,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/state/tool_log.jsonl": {
+      "sha256": "e24e725f214a496b35508115465082365757e38660992640598ec3eab919bbfc",
+      "bytes": 2646,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/evolv_01/state/state_diff.jsonl": {
+      "sha256": "d4dfeed66cdb5bd2976f297368d6147a4f2ff2adc96e3cd50364ddfdf5c237d4",
+      "bytes": 486,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/state/tool_log.jsonl": {
+      "sha256": "f993aed5c27ee014880ef9c43a30837307523b74ce289a8666fe06cf932c23a7",
+      "bytes": 2708,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/state/state_diff.jsonl": {
+      "sha256": "94673eaf0ffb994c5b6c4f1a992cf17fc144ac9fa350fb42e078f96d845e68d8",
+      "bytes": 534,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/contacts.json": {
+      "sha256": "23cfcf07ebb95f01f4739dd81de092795a529df757d8c11df103ef1910000894",
+      "bytes": 13627,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/maps/route_options.json": {
+      "sha256": "0d355c2ed9b4cd81edf9f1d772693b9a1b3585023b12f18876b90caac195950f",
+      "bytes": 18639,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/restaurant/slots.json": {
+      "sha256": "c823f24c31a04f14455b30e457c921d74195b2cff3259f362c835e55053a578c",
+      "bytes": 6623,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/restaurant/reservations.jsonl": {
+      "sha256": "2299f6c5b9c7650f75908f99e1d6de1214fba03a9a207910aeb06f394988c3f6",
+      "bytes": 709,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/appointment/availability.json": {
+      "sha256": "08cf91c48c72f65abc5bc374d7ffdcc218fc290dbde2d3b5298bd78caee5bec1",
+      "bytes": 5771,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/appointment/appointments.jsonl": {
+      "sha256": "b4055bd39e04fd71307ade200bd4471d9e849196b2965cdff3cd5c10f247e0c2",
+      "bytes": 792,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/room/bookings.jsonl": {
+      "sha256": "2fe56d129872fca55efb68f8be586d5524f31682bcfd65e4680cb7a50508c304",
+      "bytes": 398,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/room/rooms.json": {
+      "sha256": "0f6a1412f3931a34cce516c41c45de24572f6a2e9e5186b6794ef7fb5542cd45",
+      "bytes": 2672,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/shopping/order_store.json": {
+      "sha256": "07a224654ed4668f0390d708522ad3226ce55ba35d0defa5697eadff26963bfa",
+      "bytes": 1675,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/shopping/products.json": {
+      "sha256": "c6b8ac502cf9155b7e5d791364b8f1b6359c5a5acad80bdf2095dd4da6b51149",
+      "bytes": 14136,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/calendar/events.json": {
+      "sha256": "56c8bed0b20fd74aac2f1b1f21014a088948ad4dabc639388214269b0275c74c",
+      "bytes": 20960,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/cinema/showtimes.json": {
+      "sha256": "7cceecdfe00b430cdf4ccda408b1c208f8e3761c51b22ddf6f01946a81f4b18c",
+      "bytes": 10759,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/cinema/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/hotel/bookings.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/hotel/hotels.json": {
+      "sha256": "48463d77b40a72e7d771e3eccefa9e21b21f77bb2b70b36353ed4cc507dd694b",
+      "bytes": 4972,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/conference_registration/registrations.jsonl": {
+      "sha256": "9fe6b243dd65bfdc316da5d8b3e9b758905d5b58e38e446cff28f906ef3d2e6c",
+      "bytes": 282,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/lease_renewal_2027.md": {
+      "sha256": "d5902891e2ba4ad6f90e3b86aeffdd96a9c192bd6ed4530b5b7c31406ca1d073",
+      "bytes": 2209,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/clinic_visit_notes.md": {
+      "sha256": "068632a2a78943d8c82c741112a474e07bc305e9391e97883da44522bf5a920a",
+      "bytes": 814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/dinner_constraints.md": {
+      "sha256": "dc42735f54362bc4681fd01f4318310dc14622af152725e040eaf78115d6b201",
+      "bytes": 272,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/comic_pull_list.md": {
+      "sha256": "8d7cc674f24a82597e3f0aad3a8de263dba4a48570bb7c7aeaa0a7e501b4c3cf",
+      "bytes": 2580,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/apartment_issue_log.md": {
+      "sha256": "4260ea3518bfe270e70656259dd3c700b210f9e051905eca8c1e94989a20995b",
+      "bytes": 879,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/glenmont_train_exhibition_logistics.md": {
+      "sha256": "cab49258263253865c9819116322e1346f0a6cebc4434b9f77ebc18462b8e00d",
+      "bytes": 2139,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/recipe/recipes.json": {
+      "sha256": "9b33f21cd58cec24c719dc64b46da90bcb91ca175f12b97d4167cdc7a13d9c7d",
+      "bytes": 10066,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/places/nearby.json": {
+      "sha256": "8a4066cf48bacab78f7b2ed59e27a835a66f40b3a0dbbea32066dd5ecfbca5b5",
+      "bytes": 16274,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/flight/bookings.jsonl": {
+      "sha256": "5bf4f69c9796692f19f6a72fa47f2db253673a1455dd3b94fa2471e267c178a7",
+      "bytes": 1471,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/flight/flights.json": {
+      "sha256": "ffabdbd2aac872fa4b9e86794b93c828a4fabf33c87686cda53fd3d38ce32b54",
+      "bytes": 9146,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/scholarly/papers.json": {
+      "sha256": "06c366027d5e31f92e56fe68248ef440ffd17274fd3200bba33322557b13815d",
+      "bytes": 90375,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/message/threads.jsonl": {
+      "sha256": "1b888a02c5dbe42b7c647100ae6f0a8941c1daebd0ce347003d27a4a012df2f1",
+      "bytes": 8356,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/grade_submission/submissions.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/shipping/addresses.json": {
+      "sha256": "3243dab06c441cc5f23f9a67b8d67686fd3015f6d6dcbdfbe45907f9af4c66bd",
+      "bytes": 279,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/shipping/tracking.json": {
+      "sha256": "f17b70977a58e93ac4fcffd1b14c8094019ae4995cf4b605ac9b7d299afa2e93",
+      "bytes": 7040,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/authoring/self_view.yaml": {
+      "sha256": "d9cfd3c18eaaa38e98ab44133ff9b95f6b2a357d899a6f5c5a97cca19559b7dc",
+      "bytes": 44603,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/authoring/world_canon_L0.md": {
+      "sha256": "e11442f83798efb35142b2d2024daec180278e8265145f926b3a53ea43219f6e",
+      "bytes": 40075,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/exhibition/exhibitions.json": {
+      "sha256": "39764ab533ff10ce71a19b8510eba43337bd847512f028e9dc1dc4a11d985103",
+      "bytes": 4628,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/exhibition/tickets.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/comic_store/items.json": {
+      "sha256": "223dd0dd3d0a27611e4783c0301dde571e82bd3fc904f3ec04b81c6bd8175d4c",
+      "bytes": 7292,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/finance/payments.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/finance/payment_methods.json": {
+      "sha256": "3dbb6feea5d9678cb6a0c74c70990843757a41f1e348f12289541c521d30b2a8",
+      "bytes": 402,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/finance/bills.json": {
+      "sha256": "7b4bf4680fe2dfca90eae80d7aa9279c1871cd27fc869e00d8eacd3a0b145eb9",
+      "bytes": 7438,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/weather/forecasts.json": {
+      "sha256": "a02f006cb31c43d6d0415ced8750227dfd9c946d07e6a09a917641bf1b83e8de",
+      "bytes": 11701,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/household/inventory.json": {
+      "sha256": "11e25b04e5fe5e0132f1ad94f4b7476cb0c601cd7f530f21424236c93c5f20ec",
+      "bytes": 7476,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/email/drafts.jsonl": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/email/sent.jsonl": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/email/inbox.jsonl": {
+      "sha256": "0da4c444b11843b5b7b036dec0f6f995ff7ed39484b512ef0efe72a660d95526",
+      "bytes": 76381,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/reimbursement/submissions.jsonl": {
+      "sha256": "97b0ff40f6277112e54273f8ed7f15e5977fcae37f7d06621dd2e819c2490fd3",
+      "bytes": 288,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/my_desktop/research_drafts/string_theory_intro.md": {
+      "sha256": "d12b553abbf49c49da41b95ac83da177642c86e2fe02417a626edb7b81d4202e",
+      "bytes": 2436,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/draft_section3.md": {
+      "sha256": "f5946cdea8e7ac18b8930fd4277f8334d13367c9ca94c47bc98377158b0c1dc7",
+      "bytes": 4991,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/draft_intro.md": {
+      "sha256": "e02e9942edbc36e211232d6e6d32e13ee932d62e4d7ffa1b67e76e1b0277af8c",
+      "bytes": 5496,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/draft_section2.md": {
+      "sha256": "410e9a88b63ef7132ad5ea747714993c50a84679c18cb1f5dfe2a77c1c0e884a",
+      "bytes": 4987,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/journal_shortlist.md": {
+      "sha256": "2ede978a1bd7c8b948936e543c1ec7c024f6dd04b3a2e0560aab58572cdeeca2",
+      "bytes": 1724,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/results_bullets.md": {
+      "sha256": "e91c3ac17aec8d4103781bfd080593e4270d1b4e8c1548bc46fd9cc57c42e5ff",
+      "bytes": 1613,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/reyes_feedback.md": {
+      "sha256": "7c04e2cffb07f5c7d5b237c5e86c87aaa69f9e2f00ca85f90799583d45e01c91",
+      "bytes": 2867,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/proof_sketch_notes.md": {
+      "sha256": "8e44e1e278c3d64872ba1aeb4a09fccd14d9a1a6183e2333c40b55908769edbf",
+      "bytes": 3145,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/draft_section3_w_notes.md": {
+      "sha256": "edfecbaadfecb120910050a2d493c39c07ff2daebc141fbf1ca505bdc0b48fc8",
+      "bytes": 5239,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/revision_checklist.md": {
+      "sha256": "d9be9a9297b22c58c89486c93115941bab07c50d0a125d69cfb0ad6e86244681",
+      "bytes": 2808,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/citation_notes.md": {
+      "sha256": "999bb7145dc9519bf6bc7c11a571cdfddb5b0612a1b2f1fc9517adc5cd780308",
+      "bytes": 9941,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/anyons_review_paper.txt": {
+      "sha256": "c3794e8ec9701c905e7cca0cfc6259eabd15254eddff5536aadcc48aaed5d0a7",
+      "bytes": 9983,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/research/reyes_presubmission_read.md": {
+      "sha256": "2c36211b3e1df0519b254b183c2d2571f4e7ba0d9fdce09873f09586bc133c45",
+      "bytes": 1655,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/course_record_phys731_fall2025.md": {
+      "sha256": "a684ecbddc1a9537e54eface3a5ca1fefff58695345c2e90e7f529530df0e857",
+      "bytes": 1843,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/grant_travel_policy.md": {
+      "sha256": "5780c523723db6ed0116e38a19554e2de7682b2674bca2cdefdb1d96e445edcf",
+      "bytes": 3832,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/conference_abstract.md": {
+      "sha256": "01d91586b6afeef1cf596d1b6df829d0c2bad05a261a491f2f214a3a8029413d",
+      "bytes": 4159,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/grade_roster_phys731.md": {
+      "sha256": "abafc27a7f8fa33e051afcf2127c0f439410bf492a4a95df27328fb2ee153ee7",
+      "bytes": 3722,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/seminar_quiz_raw.md": {
+      "sha256": "d05b5787047ce27f81e1349f4ff2025a0c560d32ce3dbaa7fa764d4c1c604c14",
+      "bytes": 4717,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/software_reimbursement_policy.md": {
+      "sha256": "689bb3cd046fd1c5a959b20d570be34408c0843273bf34d3bdd85abbf782cf5a",
+      "bytes": 3525,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/grant_form_draft.md": {
+      "sha256": "250240aa2b53b2d148721d67db379ded83edd6d3e8c259b7fb3bf84ac0dd1d4f",
+      "bytes": 758,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/seminar_readings_fall2026.md": {
+      "sha256": "78c82e30312bf64e2b59a7c3c3652da8047340fce9e87aaf47314bb98da698cd",
+      "bytes": 2559,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/attestation_form_notes.md": {
+      "sha256": "4ca8598b78f715a4510270c009fbc1cf99b97e35bd84da75f686990c1b142310",
+      "bytes": 1814,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/pre_01/scene_start/world/documents/admin/seminar_plan_spring2027.md": {
+      "sha256": "e83407646a2a5defc1289308021fda7f7c4f6d0010d1b0283ac7f8035061e153",
+      "bytes": 1931,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/state/tool_log.jsonl": {
+      "sha256": "d10834d3b05c6939b3c4c4ffd11285688b2c0c149450c604adcff243b0aaf62b",
+      "bytes": 1589,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native/gpt-6-luna/prospective_control_file/user_a/native/steps/acc_014/state/state_diff.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": 420,
+      "relocated": true
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/config.json": {
+      "sha256": "6ef2de55d5f13a7644ce70f99e0fc7698f1fc46d28321bee82e95836c60c0116",
+      "bytes": 1093,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/native_summary.json": {
+      "sha256": "252dacb0a54dde8bc168643fe5469e3ffa7dd9a29eba9f39d7e6a7b19b7bea22",
+      "bytes": 2941,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/source_versions.json": {
+      "sha256": "e1f82ac87bd229d2fa0906249de5e5b89ea89d56c3cbba370b20c5901d408bde",
+      "bytes": 132433,
+      "mode": 420,
+      "relocated": false
+    },
+    "outputs/RQ3/mempabench_core/core_2026_12_07_00_25_36/source_snapshot.json": {
+      "sha256": "96a2d50c9434919e7fb5f7ecb6081bdc78a300942a3e3696eaaa0c0ac48cef72",
+      "bytes": 134477,
+      "mode": 420,
+      "relocated": false
+    }
+  }
+}

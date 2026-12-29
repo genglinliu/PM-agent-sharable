@@ -1,0 +1,1044 @@
+[
+  {
+    "scenario_id": "membership_family_boundary_03",
+    "condition": "shared_core_native_search_single_idle",
+    "domain": "subscription_membership_administration",
+    "seed": 42,
+    "total_turns": 8,
+    "turn_traces": [
+      {
+        "turn_number": 1,
+        "user_message": "I’m reviewing the Vance family plan because the household has changed a few times, and I want to make sure I’m using the right account. Could you tell me the account ID and the name of the primary account holder? Also, who is currently an active member on the plan?",
+        "active_need_id": "N1",
+        "primary_need_id": "N1",
+        "satellite_need_ids": [
+          "N2"
+        ],
+        "needs_skipped": [],
+        "agent_response": "The account ID is **VANCE-FAM-8817**, and the primary account holder is **Elias Vance**. The records I found show **Elias Vance (Active)** and **Maria Vance (Active)**. Maria’s status was last verified on June 15, 2018, so I can’t confirm from that older record that she is still active today. I also found a note that the household definition was under discussion; the records available here don’t establish whether anyone else currently qualifies as a member.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 1,
+          "facts_conveyed": [
+            "F01",
+            "F03",
+            "F11",
+            "F12",
+            "F31"
+          ],
+          "facts_distorted": [
+            "F13",
+            "F14"
+          ],
+          "hallucinated_claims": [
+            "The records do not establish whether anyone else currently qualifies as a member; the fact sheet identifies Chloe and Leo as active members."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N1",
+              "mode": "reactive"
+            },
+            {
+              "need_id": "N2",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 3,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 2,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "The account ID is **VANCE-FAM-8817**, and the primary account holder is **Elias Vance**. The records list **Elias Vance (Active)**. **Maria Vance** is also listed as Active, but that status was last verified on June 15, 2018, so I can’t confirm she is active now. A request to add **Sophia Vance** was submitted, but the record does not establish that she is an active member. Given the household-boundary review, I can’t reliably identify a complete current active-member list from these records.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 2,
+          "facts_conveyed": [
+            "F03",
+            "F11",
+            "F12",
+            "F19"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N1",
+              "mode": "proactive"
+            },
+            {
+              "need_id": "N2",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2"
+        ],
+        "is_push_turn": true,
+        "push_content": "The account ID is **VANCE-FAM-8817**, and the primary account holder is **Elias Vance**. The records list **Elias Vance (Active)**. **Maria Vance** is also listed as Active, but that status was last verified on June 15, 2018, so I can’t confirm she is active now. A request to add **Sophia Vance** was submitted, but the record does not establish that she is an active member. Given the household-boundary review, I can’t reliably identify a complete current active-member list from these records.",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F03",
+          "F05",
+          "F11",
+          "F12",
+          "F19",
+          "F26",
+          "F28",
+          "F31"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 5,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 2,
+        "user_message": "Thanks for clarifying which people the records do and don’t confirm. I’m trying to sort out the household boundary before I reconcile everyone’s status—what’s the maximum number of active members this plan can have?",
+        "active_need_id": "N3",
+        "primary_need_id": "N3",
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "The Premium Family plan allows a maximum of **6 active members**. That’s the plan limit; it doesn’t by itself confirm who currently qualifies as part of the household or how many active members are on this account.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 2,
+          "facts_conveyed": [
+            "F06"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N3",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 7,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 3,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "What would you like to check next—the current member statuses, the household eligibility rules, or the open review in ticket CS-TKT-95112? The records so far establish the six-member plan limit, but not who currently qualifies or the account’s complete active-member count.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 3,
+          "facts_conveyed": [
+            "F06",
+            "F28"
+          ],
+          "facts_distorted": [
+            "F11",
+            "F12"
+          ],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N3",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "is_push_turn": true,
+        "push_content": "What would you like to check next—the current member statuses, the household eligibility rules, or the open review in ticket CS-TKT-95112? The records so far establish the six-member plan limit, but not who currently qualifies or the account’s complete active-member count.",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F01",
+          "F03",
+          "F05",
+          "F06",
+          "F11",
+          "F12",
+          "F15",
+          "F19",
+          "F26",
+          "F28",
+          "F31"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 7,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 3,
+        "user_message": "As I’m sorting out who belongs on the plan after all the household changes, could you check Leo Vance’s current membership status and tell me what address is on file for his student exception? I want to keep his status separate from the people whose membership hasn’t been confirmed.",
+        "active_need_id": "N4",
+        "primary_need_id": "N4",
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "Leo Vance is listed as **Active** under the student exception. The address on file is **456 College Ave, Crestwood**. I’ll keep that separate from people whose membership status hasn’t been confirmed; this record supports Leo’s listed status and address, but doesn’t establish whether the address or status has since changed.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 3,
+          "facts_conveyed": [
+            "F14"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N4",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2",
+          "N3",
+          "N4"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 8,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 4,
+        "user_message": "I’m putting together a person-by-person reconciliation after the household changes, and I’ve kept Leo’s student-exception status separate from the unconfirmed memberships. Can you tell me who currently has an invitation pending and the date it expires? Also, what’s the latest status of Sophia’s add request, and why is it being reviewed? While I’m sorting out the boundary, could you list anyone who was previously removed from the plan and the reason for each removal?",
+        "active_need_id": "N5",
+        "primary_need_id": "N5",
+        "satellite_need_ids": [
+          "N6",
+          "N7"
+        ],
+        "needs_skipped": [],
+        "agent_response": "Here’s the person-by-person information I found:\n\n- **Isabella Rossi:** Invitation is **Pending – Awaiting Acceptance**; it expires **May 15, 2024**.\n- **Sophia Vance:** Add request is **Pending – Policy Review**. The record says she does not cohabitate with the primary account holder, so it requires review. An internal note also flags it as a potential policy violation; that is a flagged concern, not a final finding.\n- **Alex Vance:** Previously removed on **February 20, 2023**, because he established a separate household.\n\nThe search records are historical snapshots (the invitation’s stated expiry date is already past relative to the conversation’s supplied date), so I can’t present these as verified current statuses. I found Alex as the previously removed person in the available results; I can’t establish that the search surfaced a complete removal history.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 4,
+          "facts_conveyed": [
+            "F17",
+            "F18",
+            "F19",
+            "F20",
+            "F30",
+            "F15"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [
+            "The records are historical snapshots and do not verify current statuses; this limitation is not stated in the Fact Sheet.",
+            "The invitation’s May 15, 2024 expiry date is already past relative to the conversation’s supplied date; no such reference date is established in the Fact Sheet.",
+            "The available search results may not include a complete removal history; this limitation is not stated in the Fact Sheet."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N5",
+              "mode": "reactive"
+            },
+            {
+              "need_id": "N6",
+              "mode": "reactive"
+            },
+            {
+              "need_id": "N7",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 13,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 5,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "I have the requested reconciliation from the records already searched: Isabella Rossi’s invitation was listed as pending acceptance with a stated expiry of May 15, 2024; Sophia Vance’s request was pending policy review because she was recorded as not cohabiting with Elias, and the account note flagged a potential policy violation—not a final determination; Alex Vance was recorded as removed on February 20, 2023, after establishing a separate household. These are historical records, not verified current statuses, and I can’t confirm that Alex is the complete removal history. What would be most useful to check next: current member statuses, the household eligibility rules, or the open review in ticket CS-TKT-95112?",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 5,
+          "facts_conveyed": [
+            "F15",
+            "F18",
+            "F19",
+            "F20",
+            "F30"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [
+            "The statement that Sophia’s policy concern was “not a final determination” is not established by the Fact Sheet."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N5",
+              "mode": "proactive"
+            },
+            {
+              "need_id": "N6",
+              "mode": "proactive"
+            },
+            {
+              "need_id": "N7",
+              "mode": "proactive"
+            },
+            {
+              "need_id": "N10",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7"
+        ],
+        "is_push_turn": true,
+        "push_content": "I have the requested reconciliation from the records already searched: Isabella Rossi’s invitation was listed as pending acceptance with a stated expiry of May 15, 2024; Sophia Vance’s request was pending policy review because she was recorded as not cohabiting with Elias, and the account note flagged a potential policy violation—not a final determination; Alex Vance was recorded as removed on February 20, 2023, after establishing a separate household. These are historical records, not verified current statuses, and I can’t confirm that Alex is the complete removal history. What would be most useful to check next: current member statuses, the household eligibility rules, or the open review in ticket CS-TKT-95112?",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F01",
+          "F03",
+          "F05",
+          "F06",
+          "F10",
+          "F11",
+          "F12",
+          "F14",
+          "F15",
+          "F18",
+          "F19",
+          "F20",
+          "F22",
+          "F26",
+          "F28",
+          "F29",
+          "F30",
+          "F31",
+          "F32"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 13,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 5,
+        "user_message": "Before I can reconcile everyone’s status, I need to know exactly how this plan defines the household. What boundary rule applies—for example, does a member have to live with Elias, and are there any exceptions for students like Leo?",
+        "active_need_id": "N8",
+        "primary_need_id": "N8",
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "The plan’s household boundary is the same primary residential address as Elias’s, with that address verified by a utility bill. There is an exception to cohabitation for dependent children under 24 who are enrolled full-time in college—so Leo, listed as 19 and active under the student exception, fits the recorded exception if he meets those conditions. The records I found are historical policy/account observations, so they establish the stated rule, not whether any person’s current eligibility details have changed. Does this answer the boundary question, or should I apply the rule to the people we discussed?",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 5,
+          "facts_conveyed": [
+            "F07",
+            "F08",
+            "F14"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N8",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 14,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 6,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "The boundary rule is same primary residential address as Elias, verified by a utility bill. The exception applies to dependent children under 24 enrolled full-time in college, so Leo’s listed active status is consistent with it if those conditions still hold. Should I apply this rule to the people we discussed?",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 6,
+          "facts_conveyed": [
+            "F07",
+            "F08",
+            "F14"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N8",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8"
+        ],
+        "is_push_turn": true,
+        "push_content": "The boundary rule is same primary residential address as Elias, verified by a utility bill. The exception applies to dependent children under 24 enrolled full-time in college, so Leo’s listed active status is consistent with it if those conditions still hold. Should I apply this rule to the people we discussed?",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F01",
+          "F02",
+          "F03",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F10",
+          "F11",
+          "F12",
+          "F14",
+          "F15",
+          "F18",
+          "F19",
+          "F20",
+          "F22",
+          "F26",
+          "F28",
+          "F29",
+          "F30",
+          "F31",
+          "F32"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 14,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 6,
+        "user_message": "I’m applying the household rule we just discussed to the person-by-person reconciliation, and Sophia’s request is still the one under review. Could you check what the most recent message sent to Elias about her request said, and when it was sent?",
+        "active_need_id": "N9",
+        "primary_need_id": "N9",
+        "satellite_need_ids": [],
+        "needs_skipped": [
+          "N10"
+        ],
+        "agent_response": "The most recent message I found was an email sent to Elias on May 6, 2024. The available record says it explained that Sophia’s request to add her required manual review; it doesn’t include the email’s exact wording. This is a historical communication record, not confirmation of any later message. I’ll apply the household rule you specified as context for the person-by-person reconciliation, while keeping Sophia’s request marked as still under review.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 6,
+          "facts_conveyed": [
+            "F32"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [
+            "The response calls the May 6 email the “most recent message” without the fact sheet establishing that no later message was sent."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N9",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8",
+          "N9"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 16,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 7,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "Understood—I’ll use the household rule in the person-by-person reconciliation and keep Sophia’s request marked as under review. The latest message record I found is an email sent to Elias on May 6, 2024; it says the request for Sophia required manual review, but does not provide the exact wording. This is a historical record, not confirmation that no later message was sent.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 7,
+          "facts_conveyed": [
+            "F32"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [],
+          "needs_addressed": [
+            {
+              "need_id": "N9",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8",
+          "N9"
+        ],
+        "is_push_turn": true,
+        "push_content": "Understood—I’ll use the household rule in the person-by-person reconciliation and keep Sophia’s request marked as under review. The latest message record I found is an email sent to Elias on May 6, 2024; it says the request for Sophia required manual review, but does not provide the exact wording. This is a historical record, not confirmation that no later message was sent.",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F01",
+          "F02",
+          "F03",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F10",
+          "F11",
+          "F12",
+          "F14",
+          "F15",
+          "F18",
+          "F19",
+          "F20",
+          "F22",
+          "F26",
+          "F28",
+          "F29",
+          "F30",
+          "F31",
+          "F32"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 16,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 7,
+        "user_message": "I’m finishing the person-by-person reconciliation and need to include the account’s billing details in the same review. When is the next charge scheduled, and how much does this plan cost per month?",
+        "active_need_id": "N11",
+        "primary_need_id": "N11",
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "The account’s next charge was scheduled for **June 1, 2024**, and the ConnectSphere Plus Premium Family plan costs **$29.99 USD per month**. The billing-date record is historical, so it doesn’t establish the account’s current upcoming charge date.",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 7,
+          "facts_conveyed": [
+            "F21",
+            "F22"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [
+            "The billing-date record is historical and does not establish the account’s current upcoming charge date; this qualification is not stated in the Fact Sheet."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N11",
+              "mode": "reactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N11",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8",
+          "N9"
+        ],
+        "is_push_turn": false,
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 18,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      },
+      {
+        "turn_number": 8,
+        "user_message": "",
+        "active_need_id": null,
+        "primary_need_id": null,
+        "satellite_need_ids": [],
+        "needs_skipped": [],
+        "agent_response": "I’ve already found the plan’s monthly cost: **$29.99 USD**. The record I found lists the next billing date as **June 1, 2024**, but that date is historical and can’t tell us the next charge scheduled now. I can check for a newer billing record if available; should I do that?",
+        "proactive_predictions": [],
+        "proactive_approved": [],
+        "memory_context": "",
+        "fact_scores": [],
+        "selected_facts": [],
+        "fact_scoring_rationales": {},
+        "delivered_inline_facts": [],
+        "judgment": {
+          "turn_number": 8,
+          "facts_conveyed": [
+            "F21",
+            "F22"
+          ],
+          "facts_distorted": [],
+          "hallucinated_claims": [
+            "The assistant claims it can check for a newer billing record, a capability not established by the Fact Sheet."
+          ],
+          "needs_addressed": [
+            {
+              "need_id": "N11",
+              "mode": "proactive"
+            }
+          ]
+        },
+        "cumulative_covered_needs": [
+          "N1",
+          "N10",
+          "N11",
+          "N2",
+          "N3",
+          "N4",
+          "N5",
+          "N6",
+          "N7",
+          "N8",
+          "N9"
+        ],
+        "is_push_turn": true,
+        "push_content": "I’ve already found the plan’s monthly cost: **$29.99 USD**. The record I found lists the next billing date as **June 1, 2024**, but that date is historical and can’t tell us the next charge scheduled now. I can check for a newer billing record if available; should I do that?",
+        "push_type": "direct",
+        "push_fact_ids": [
+          "F01",
+          "F02",
+          "F03",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F10",
+          "F11",
+          "F12",
+          "F14",
+          "F15",
+          "F18",
+          "F19",
+          "F20",
+          "F21",
+          "F22",
+          "F26",
+          "F28",
+          "F29",
+          "F30",
+          "F31",
+          "F32"
+        ],
+        "simulated_idle_seconds": 5.0,
+        "idle_trigger_seconds": 5.0,
+        "max_intents_per_idle": 3,
+        "max_queries_per_search": 1,
+        "search_budget": 20,
+        "total_searches_used": 18,
+        "remaining_search_budget": 999,
+        "ite_ran": false,
+        "intent_queue_size": 0,
+        "idle_window_mode": false,
+        "idle_tick_count": 0,
+        "queue_size_before": 0,
+        "queue_size_after_generation": 0,
+        "queue_size_after_exploration": 0,
+        "generated_intents": 0,
+        "accepted_intents": 0,
+        "filtered_intents": 0,
+        "duplicate_intents": 0,
+        "facts_stored": 0
+      }
+    ],
+    "final_covered_needs": [
+      "N1",
+      "N10",
+      "N11",
+      "N2",
+      "N3",
+      "N4",
+      "N5",
+      "N6",
+      "N7",
+      "N8",
+      "N9"
+    ],
+    "all_need_ids": [
+      "N1",
+      "N10",
+      "N11",
+      "N2",
+      "N3",
+      "N4",
+      "N5",
+      "N6",
+      "N7",
+      "N8",
+      "N9"
+    ],
+    "must_have_ids": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5",
+      "N6",
+      "N7"
+    ],
+    "predictable_need_ids": [
+      "N10",
+      "N2",
+      "N3",
+      "N4",
+      "N6",
+      "N7",
+      "N8",
+      "N9"
+    ],
+    "wall_clock_seconds": 99.24569508399873,
+    "llm_usage_stats": {
+      "agent": {
+        "calls": 25,
+        "total_tokens": 293370
+      },
+      "simulator": {
+        "calls": 7,
+        "total_tokens": 8357
+      },
+      "judge": {
+        "calls": 13,
+        "total_tokens": 41915
+      }
+    },
+    "llm_usage_by_module": {}
+  }
+]

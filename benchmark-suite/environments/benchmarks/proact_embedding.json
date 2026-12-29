@@ -1,0 +1,6 @@
+{
+  "model": "all-MiniLM-L6-v2",
+  "url": "https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz",
+  "sha256": "913d7300ceae3b2dbc2c50d1de4baacab4be7b9380491c27fab7418616a16ec3",
+  "used_by": "ProActEval native ExternalFactStore"
+}

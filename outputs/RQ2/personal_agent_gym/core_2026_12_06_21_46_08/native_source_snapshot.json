@@ -1,0 +1,11 @@
+{
+  "format": "tar.gz",
+  "archive": "archive/code/experiment_source_snapshots/ec80e0863804b888afc35358fcd140b851476259ead77b19f80834a9add5b1d8.tar.gz",
+  "content_hash": "ec80e0863804b888afc35358fcd140b851476259ead77b19f80834a9add5b1d8",
+  "files": {
+    "are/simulation/apps/calendar.py": "62ffa557068dd1e5983758f8f25423cb6e81a48f4191edace98a2e0173881c7c",
+    "are/simulation/apps/email_client.py": "0da4b444925cef30e6945bff6c0d135d23fddc1c9c54c208acf889d606f24a57",
+    "are/simulation/environment.py": "742348ce375a39a88cab123ee25383220781d089814c56afa24e74defd69fc96",
+    "are/simulation/types.py": "8d51f7d520b3f67cf956c1b22a9d619ed68aa5534cb6c6ab2f1c613b46ece7b3"
+  }
+}

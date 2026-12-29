@@ -4,7 +4,7 @@ import json
 import uuid
 from tau2.user.user_simulator import UserSimulator
 from tau2.data_model.message import UserMessage, MultiToolMessage, ToolCall
-from prospective_control.agent import OpenAIClient
+from prospective_control.agent import make_client
 from prospective_control.personal_world.audit import Audit
 from prospective_control.personal_world.contracts import obj, S, NS, array
 
@@ -59,7 +59,7 @@ class ResponsesUser(UserSimulator):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.audit = Audit(self.directory / f'user_{len(self.instances):03d}.jsonl')
-        self.client = OpenAIClient(self.llm, self.key_file, response_hook=self._response)
+        self.client = make_client(self.llm, self.key_file, response_hook=self._response)
         self.client.reasoning_effort, self.client.temperature = self.reasoning_effort, self.temperature
         self.current_request = None
         self.instances.append(self)

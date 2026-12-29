@@ -1,0 +1,37 @@
+{
+  "benchmark": "proacteval",
+  "model": "gpt-6-luna",
+  "user_model": "gpt-6-luna",
+  "judge_model": "gpt-6-luna",
+  "selection": [
+    {
+      "path": "experiments/ProactiveBench/data/scenarios/membership_family_boundary_03.json",
+      "sha256": "86da7879ac45a6855524aded14d7b5efbb83f1eadb57707ea74e5a7068cfdbc2"
+    }
+  ],
+  "max_turns_override": null,
+  "idle_seconds_per_window": 5.0,
+  "idle_ticks_per_window": 1,
+  "max_searches": 20,
+  "max_core_calls_per_scenario": 150,
+  "condition": "shared_core_native_search_single_idle",
+  "transport": "Responses strict JSON; native simulator/judge prompts retained; temperature and model seed unsent",
+  "agent_visibility": "public profile, delivered dialogue, obtained native search results; need labels and fact store hidden",
+  "status": "completed",
+  "qualification": "public_developer_visible_benchmark",
+  "backend": "OpenAI Responses",
+  "model_seed": null,
+  "model_seed_support": "unsupported_not_sent",
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown",
+  "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+  "duration_seconds": 101.88930608300143,
+  "usage": {
+    "attempts": 45,
+    "calls": 45,
+    "input_tokens": 335423,
+    "output_tokens": 8219,
+    "cost_usd": null,
+    "cost_status": "provider_price_unknown"
+  }
+}

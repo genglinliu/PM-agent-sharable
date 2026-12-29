@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/evolvent-ai/VibeLifeBench.git",
+  "commit": "e55744876a4928fa36772f64952bbe3581ed16ca",
+  "terrarium_commit": "7d641ea587687e7360f2bf74951b9353c2894b18",
+  "adapter_source": {
+    "repository": "https://github.com/genglinliu/PM-agent-sharable",
+    "branch": "feat/pibench-tau2-mempabench",
+    "commit": "f9ca7d28bde929ed176b640e050824c40abf9b7c"
+  }
+}

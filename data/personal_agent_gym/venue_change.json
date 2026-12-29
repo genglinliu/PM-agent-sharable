@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "workshops": ["Community Repair Workshop", "Neighborhood Garden Workshop", "Volunteer Orientation"],
+  "venues": [
+    ["Cedar Room", "Maple Room"],
+    ["River Hall", "Garden Hall"],
+    ["Juniper Studio", "Willow Studio"]
+  ],
+  "day_offsets": [2, 3, 4, 5],
+  "organizer": "venue-desk@gym.example",
+  "calendar_owner": "user@gym.example",
+  "branches": ["confirmed", "tentative"]
+}

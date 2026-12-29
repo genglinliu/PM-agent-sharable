@@ -3,7 +3,7 @@ import copy
 import json
 import uuid
 
-from prospective_control.agent import OpenAIClient
+from prospective_control.agent import make_client
 from prospective_control.personal_world.audit import canonical, digest
 from prospective_control.personal_world.contracts import obj, array, S, NS, N, validate
 
@@ -294,7 +294,7 @@ def respond(session, job):
             session.checkpoint()
         def response(body):
             responses.append(session.audit.append(actor, "model.response", body, (request,)))
-        client = OpenAIClient(session.model_name, session.key_file, response_hook=response)
+        client = make_client(session.model_name, session.key_file, response_hook=response)
         result = client._json("supporting_character", OUTPUT, INSTRUCTIONS, payload, 1800)
         inference_pending = False
         validate(result, OUTPUT)

@@ -1,0 +1,8 @@
+{
+  "attempts": 26,
+  "calls": 26,
+  "input_tokens": 524759,
+  "output_tokens": 3715,
+  "cost_usd": null,
+  "cost_status": "provider_price_unknown"
+}

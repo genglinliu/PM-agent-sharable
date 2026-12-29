@@ -1,0 +1,18 @@
+{
+  "benchmark": "PM-Bench v9",
+  "source_repo": "https://github.com/genglinliu/PMBench.git",
+  "source_commit": "e1093c470c8981daf522d4ef047a7c3a71e077d7",
+  "copied_at": "2026-10-02T15:06:29.967392-07:00",
+  "runtime_path": "src/prospective_control/vendor/pmbench/pm_bench.py",
+  "scenario_path": "data/pmbench/synthetic_week_v9.json",
+  "files_sha256": {
+    "src/prospective_control/vendor/pmbench/pm_bench.py": "d8ec27d8dcf4679d7a789c52fc305286df460844d47e9f116b81f2400ac254d8",
+    "data/pmbench/synthetic_week_v9.json": "94a45937da1363be19ccfdc2c188d132f23093041e30abd3ec22d64d70da8f24",
+    "environments/pmbench/UPSTREAM_README.md": "58722669fb57c704b4da3da689f1c646a594018a69aba3e36e08807297b76763"
+  },
+  "upstream_runtime_modified": false,
+  "upstream_license": "No LICENSE/COPYING/NOTICE file present in the supplied upstream checkout; no license invented.",
+  "python": ">=3.11",
+  "harness_dependencies": "Python standard library; system IANA timezone data or tzdata package",
+  "label_visibility": "environment and verifier only; agent sees text and scored public observations"
+}

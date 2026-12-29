@@ -1,0 +1,17 @@
+{
+  "dataset": "WZDavid/JARVIS-Bench",
+  "revision": "069456363ae1a7348bbc4c650e9294b9d0e2774e",
+  "license": "CC-BY-NC-4.0",
+  "files": [
+    {
+      "path": ".cache/benchmark-audits/jarvis-data/data/days.parquet",
+      "url": "https://huggingface.co/datasets/WZDavid/JARVIS-Bench/resolve/069456363ae1a7348bbc4c650e9294b9d0e2774e/data/days.parquet",
+      "sha256": "cc469b9fcecb90d58dc0833703bcc3d475b702858fc0989c788ab35e13e258cc"
+    },
+    {
+      "path": ".cache/benchmark-audits/jarvis-data/data/events.parquet",
+      "url": "https://huggingface.co/datasets/WZDavid/JARVIS-Bench/resolve/069456363ae1a7348bbc4c650e9294b9d0e2774e/data/events.parquet",
+      "sha256": "37260d0a07dfa78b747b2b3554ca16714b21bbda995aeb4c45f35412483ee96e"
+    }
+  ]
+}

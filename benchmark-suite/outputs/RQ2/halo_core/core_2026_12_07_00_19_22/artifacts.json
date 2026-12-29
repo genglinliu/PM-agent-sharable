@@ -1,0 +1,5 @@
+{
+  "manifest": "archive/outputs/RQ2/halo_core/core_2026_12_07_00_19_22.manifest.json",
+  "archive": "archive/outputs/RQ2/halo_core/core_2026_12_07_00_19_22.tar.gz",
+  "restore": "python experiments/RQ2/manage_artifacts.py restore --manifest archive/outputs/RQ2/halo_core/core_2026_12_07_00_19_22.manifest.json --destination /tmp/agent-evidence"
+}

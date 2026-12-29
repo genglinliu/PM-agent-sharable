@@ -1,0 +1,4 @@
+{
+  "real": "environments/finance/live_portfolio.json",
+  "simulated": "environments/finance/replay_portfolio.json"
+}

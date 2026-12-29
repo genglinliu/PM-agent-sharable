@@ -1,0 +1,1719 @@
+{
+  "version": 2,
+  "origin": "development_assistant_designed_simulation",
+  "price_note": "Fictional numeric prices; native ARE has no currency field.",
+  "products": [
+    {
+      "key": "catalog_v1_01_01",
+      "name": "Everyday Facial Tissues",
+      "variants": [
+        {
+          "price": 6.9,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "6 packs"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 9.32,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "12 packs"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 12.42,
+          "available": false,
+          "options": {
+            "category": "Household",
+            "Pack": "24 packs"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_02",
+      "name": "Soft Toilet Paper",
+      "variants": [
+        {
+          "price": 8.9,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "10 rolls"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 12.02,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "20 rolls"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 16.02,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "30 rolls"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_03",
+      "name": "Fragrance-Free Laundry Detergent",
+      "variants": [
+        {
+          "price": 7.5,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "1 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 10.12,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "2 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 13.5,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "3 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_04",
+      "name": "Lemon Dish Soap",
+      "variants": [
+        {
+          "price": 3.9,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "500 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 5.27,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "1 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 7.02,
+          "available": false,
+          "options": {
+            "category": "Household",
+            "Capacity": "2 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_05",
+      "name": "Heavy-Duty Trash Bags",
+      "variants": [
+        {
+          "price": 4.5,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Size": "30 L · 30 bags"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 6.08,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Size": "45 L · 30 bags"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 8.1,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Size": "60 L · 30 bags"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_06",
+      "name": "Soft-Bristle Toothbrushes",
+      "variants": [
+        {
+          "price": 3.5,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "2 brushes"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 4.73,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "4 brushes"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 6.3,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Pack": "6 brushes"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_07",
+      "name": "Daily Shampoo",
+      "variants": [
+        {
+          "price": 8.9,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "300 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 12.02,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "500 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 16.02,
+          "available": false,
+          "options": {
+            "category": "Household",
+            "Capacity": "750 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_01_08",
+      "name": "Gentle Body Wash",
+      "variants": [
+        {
+          "price": 6.9,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "300 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 9.32,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "500 mL"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        },
+        {
+          "price": 12.42,
+          "available": true,
+          "options": {
+            "category": "Household",
+            "Capacity": "1 L"
+          },
+          "discount_codes": {
+            "DAILY10": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_01",
+      "name": "Cotton Crewneck T-Shirt",
+      "variants": [
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": false,
+          "options": {
+            "category": "Clothing",
+            "Size": "XL",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_02",
+      "name": "Straight-Leg Jeans",
+      "variants": [
+        {
+          "price": 39.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "28",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 39.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "30",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 39.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "32",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_03",
+      "name": "Classic Hoodie",
+      "variants": [
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "S",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_04",
+      "name": "Lightweight Windbreaker",
+      "variants": [
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 49.9,
+          "available": false,
+          "options": {
+            "category": "Clothing",
+            "Size": "XL",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_05",
+      "name": "Casual Oxford Shirt",
+      "variants": [
+        {
+          "price": 32.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "S",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 32.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 32.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_06",
+      "name": "Quick-Dry Sports Shorts",
+      "variants": [
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "XL",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_07",
+      "name": "Soft Pajama Set",
+      "variants": [
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "S",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Size": "M",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 24.9,
+          "available": false,
+          "options": {
+            "category": "Clothing",
+            "Size": "L",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_02_08",
+      "name": "Everyday Cotton Socks",
+      "variants": [
+        {
+          "price": 9.9,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Pack": "3 pairs"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 13.37,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Pack": "5 pairs"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 17.82,
+          "available": true,
+          "options": {
+            "category": "Clothing",
+            "Pack": "7 pairs"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_01",
+      "name": "Everyday Sneakers",
+      "variants": [
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 39",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 49.9,
+          "available": false,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_02",
+      "name": "Cushioned Running Shoes",
+      "variants": [
+        {
+          "price": 79.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 79.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 79.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 42",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_03",
+      "name": "Low-Top Canvas Shoes",
+      "variants": [
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 38",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 39",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_04",
+      "name": "Lace-Up Dress Shoes",
+      "variants": [
+        {
+          "price": 89.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 89.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 89.9,
+          "available": false,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 42",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_05",
+      "name": "Chelsea Ankle Boots",
+      "variants": [
+        {
+          "price": 99.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 38",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 99.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 39",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 99.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_06",
+      "name": "Outdoor Sandals",
+      "variants": [
+        {
+          "price": 34.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 39",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 34.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 34.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_07",
+      "name": "Non-Slip House Slippers",
+      "variants": [
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 37–38",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 39–40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 12.9,
+          "available": false,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41–42",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_03_08",
+      "name": "Waterproof Hiking Shoes",
+      "variants": [
+        {
+          "price": 119.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 40",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 119.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 41",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 119.9,
+          "available": true,
+          "options": {
+            "category": "Shoes",
+            "Size": "EU 42",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_01",
+      "name": "Wireless Earbuds",
+      "variants": [
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 49.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 49.9,
+          "available": false,
+          "options": {
+            "category": "Electronics",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_02",
+      "name": "Portable Bluetooth Speaker",
+      "variants": [
+        {
+          "price": 39.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Power": "5 W"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 53.87,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Power": "10 W"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 71.82,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Power": "20 W"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_03",
+      "name": "USB-C Power Bank",
+      "variants": [
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Capacity": "5000 mAh",
+            "Output port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 26.86,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Capacity": "10000 mAh",
+            "Output port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 35.82,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Capacity": "20000 mAh",
+            "Output port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_04",
+      "name": "USB-C PD Charger",
+      "variants": [
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Power": "30 W",
+            "Port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 20.12,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Power": "65 W",
+            "Port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        },
+        {
+          "price": 26.82,
+          "available": false,
+          "options": {
+            "category": "Electronics",
+            "Power": "100 W",
+            "Port": "USB-C"
+          },
+          "discount_codes": {
+            "TECH15": 15
+          }
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_05",
+      "name": "USB-C to USB-C Charging Cable",
+      "variants": [
+        {
+          "price": 7.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Length": "1 m",
+            "Rated power": "100 W"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 10.67,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Length": "2 m",
+            "Rated power": "100 W"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.22,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Length": "3 m",
+            "Rated power": "100 W"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_06",
+      "name": "Wireless Office Keyboard",
+      "variants": [
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Connection": "Bluetooth"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Connection": "2.4 GHz"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Connection": "Bluetooth + 2.4 GHz"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_07",
+      "name": "Silent Wireless Mouse",
+      "variants": [
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": false,
+          "options": {
+            "category": "Electronics",
+            "Color": "Light Gray"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_04_08",
+      "name": "Desktop IPS Monitor",
+      "variants": [
+        {
+          "price": 129.9,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Specification": "24-inch · 1080p"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 175.37,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Specification": "27-inch · 1440p"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 233.82,
+          "available": true,
+          "options": {
+            "category": "Electronics",
+            "Specification": "27-inch · 4K"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_01",
+      "name": "Stainless Steel Travel Mug",
+      "variants": [
+        {
+          "price": 16.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "350 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 22.82,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "500 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 30.42,
+          "available": false,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "750 mL"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_02",
+      "name": "Nonstick Frying Pan",
+      "variants": [
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Diameter": "20 cm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 33.62,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Diameter": "24 cm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 44.82,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Diameter": "28 cm"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_03",
+      "name": "Divided Lunch Box",
+      "variants": [
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "700 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 17.42,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "1000 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 23.22,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "1400 mL"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_04",
+      "name": "Soft Bedding Set",
+      "variants": [
+        {
+          "price": 39.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Size": "Twin"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 53.87,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Size": "Queen"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 71.82,
+          "available": false,
+          "options": {
+            "category": "Home & Kitchen",
+            "Size": "King"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_05",
+      "name": "Support Pillow",
+      "variants": [
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Height": "Low · 8 cm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Height": "Medium · 11 cm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Height": "High · 14 cm"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_06",
+      "name": "Dimmable Reading Lamp",
+      "variants": [
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Cloud White"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 24.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Warm Gray"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_07",
+      "name": "Clear Storage Box",
+      "variants": [
+        {
+          "price": 9.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "15 L"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 13.37,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "30 L"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 17.82,
+          "available": false,
+          "options": {
+            "category": "Home & Kitchen",
+            "Capacity": "50 L"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_05_08",
+      "name": "Soft Cotton Bath Towel",
+      "variants": [
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Ivory"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Misty Blue"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Home & Kitchen",
+            "Color": "Light Gray"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_01",
+      "name": "Lightweight Everyday Backpack",
+      "variants": [
+        {
+          "price": 29.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "15 L"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 40.37,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "20 L"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 53.82,
+          "available": false,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "25 L"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_02",
+      "name": "Four-Wheel Suitcase",
+      "variants": [
+        {
+          "price": 69.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Size": "20-inch"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 94.37,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Size": "24-inch"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 125.82,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Size": "28-inch"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_03",
+      "name": "Non-Slip Yoga Mat",
+      "variants": [
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Thickness": "4 mm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 26.86,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Thickness": "6 mm"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 35.82,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Thickness": "8 mm"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_04",
+      "name": "Resistance Band Set",
+      "variants": [
+        {
+          "price": 9.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Resistance": "Light"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 9.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Resistance": "Medium"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 9.9,
+          "available": false,
+          "options": {
+            "category": "Sports & Travel",
+            "Resistance": "Heavy"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_05",
+      "name": "Compact Folding Umbrella",
+      "variants": [
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Color": "Navy"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Color": "Graphite Black"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 14.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Color": "Ivory"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_06",
+      "name": "Sports Water Bottle",
+      "variants": [
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "500 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 17.42,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "750 mL"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 23.22,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Capacity": "1 L"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_07",
+      "name": "Travel Packing Cubes",
+      "variants": [
+        {
+          "price": 12.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Pack": "3-piece set"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 17.42,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Pack": "5-piece set"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 23.22,
+          "available": false,
+          "options": {
+            "category": "Sports & Travel",
+            "Pack": "7-piece set"
+          },
+          "discount_codes": {}
+        }
+      ]
+    },
+    {
+      "key": "catalog_v1_06_08",
+      "name": "Portable Camping Lantern",
+      "variants": [
+        {
+          "price": 19.9,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Power source": "USB-C rechargeable"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 26.86,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Power source": "AA batteries"
+          },
+          "discount_codes": {}
+        },
+        {
+          "price": 35.82,
+          "available": true,
+          "options": {
+            "category": "Sports & Travel",
+            "Power source": "USB-C rechargeable + solar"
+          },
+          "discount_codes": {}
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "replaces": "catalog_v1.json (Chinese development fixture; retained for provenance)"
+}
